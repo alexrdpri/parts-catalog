@@ -1,0 +1,68 @@
+{
+  "order": 17,
+  "id": "tools",
+  "nameHe": "כלי עבודה",
+  "nameEn": "Vehicle tools",
+  "subAssemblies": [
+    {
+      "id": 203,
+      "nameHe": "כלי עבודה (1)",
+      "nameEn": "Vehicle tools (1)",
+      "diagram": "sub203.png",
+      "pages": "466-467",
+      "parts": [
+        { "sn": 1, "partNumber": "3901025-P2000/E-J003", "nameEn": "External tool bagging instantiation assembly", "nameHe": "מכלול אריזת תיק כלים חיצוני", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 204,
+      "nameHe": "כלי עבודה נלווים (2)",
+      "nameEn": "Accompanying Tools (2)",
+      "diagram": "sub204.png",
+      "pages": "468-469",
+      "parts": [
+        { "sn": 1, "partNumber": "7917430-98T-C00/I", "nameEn": "Reverse simulation high-definition camera assembly", "nameHe": "מכלול מצלמת רוורס באיכות גבוהה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "Q2360430", "nameEn": "Combination screw", "nameHe": "בורג משולב", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "CQ35004", "nameEn": "Hexagon Thin Nuts", "nameHe": "אום משושה דק", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "8203010-L90/A", "nameEn": "Ashtray Assembly", "nameHe": "מכלול מאפרה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "3916610-880AS-C00/A", "nameEn": "Parking wedge assembly", "nameHe": "מכלול יתד חניה", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 6, "partNumber": "3913030-50A/E", "nameEn": "20t manual vertical hydraulic jack assembly", "nameHe": "מכלול מגבה הידראולי אנכי ידני 20 טון", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "3724765-2262-C00/A", "nameEn": "Four core cable shielded connection assembly", "nameHe": "מכלול חיבור מסוכך לכבל ארבעה גידים", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "3724760-88P-C00/A", "nameEn": "Four core spiral cable connector socket assembly", "nameHe": "מכלול שקע מחבר לכבל סלילי ארבעה גידים", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "3724755-728A-C00/A", "nameEn": "Four core spiral cable wiring assembly", "nameHe": "מכלול חיווט כבל סלילי ארבעה גידים", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "2806010-1063/B", "nameEn": "Front towing hook assembly", "nameHe": "מכלול וו גרירה קדמי", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 205,
+      "nameHe": "אריזת ארגז כלים",
+      "nameEn": "Toolbox packing",
+      "diagram": "sub205.png",
+      "pages": "470-471",
+      "parts": [
+        { "sn": 1, "partNumber": "3901030-P2000/D-J004", "nameEn": "Toolbox boxing instantiation assembly", "nameHe": "מכלול אריזת ארגז כלים", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 206,
+      "nameHe": "מתקן גלגל חלופי",
+      "nameEn": "Spare tire mount",
+      "diagram": "sub206.png",
+      "pages": "472-473",
+      "parts": [
+        { "sn": 1, "partNumber": "3105130-2174/B", "nameEn": "Spare tire lifter and bracket assembly", "nameHe": "מכלול מרים גלגל חלופי ותושבת", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 207,
+      "nameHe": "שלט זיהוי משאית",
+      "nameEn": "Truck nameplate",
+      "diagram": "sub207.png",
+      "pages": "474-475",
+      "parts": [
+        { "sn": 1, "partNumber": "3904027-81W/A", "nameEn": "Nameplate Rivet", "nameHe": "מסמרת לשלט זיהוי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3904026-2260/A", "nameEn": "Nameplate", "nameHe": "שלט זיהוי", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    }
+  ]
+}

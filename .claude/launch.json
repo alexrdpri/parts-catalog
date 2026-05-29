@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "parts-catalog",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["C:\\Users\\User\\OneDrive - RDP Rani Dabush Priority Ltd\\AI\\PartsCatalog\\backend\\src\\server.js"],
+      "port": 3201
+    }
+  ]
+}

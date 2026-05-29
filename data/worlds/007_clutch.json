@@ -1,0 +1,23 @@
+{
+  "order": 7,
+  "id": "clutch",
+  "nameHe": "מצמד",
+  "nameEn": "Clutch",
+  "subAssemblies": [
+    {
+      "id": 55,
+      "nameHe": "מצמד",
+      "nameEn": "Clutch",
+      "diagram": "sub55.png",
+      "pages": "137-138",
+      "parts": [
+        { "sn": 1, "partNumber": "1601210B2001/C", "nameEn": "Clutch Driven Disc Assembly", "nameHe": "מכלול דיסקת מצמד מונעת", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "1601310B2001/B", "nameEn": "Clutch Cover Assy", "nameHe": "מכלול מכסה מצמד", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 3, "partNumber": "Q40310", "nameEn": "Spring Washer", "nameHe": "דסקית קפיצית", "qty": 24, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ1501080T", "nameEn": "Hexagon Head Bolt", "nameHe": "בורג ראש משושה", "qty": 12, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "Q40110", "nameEn": "Washer", "nameHe": "דסקית", "qty": 12, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "CQ34010", "nameEn": "Hexagon Nut", "nameHe": "אום משושה", "qty": 12, "availability": "Y", "noteHe": "" }
+      ]
+    }
+  ]
+}

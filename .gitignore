@@ -1,0 +1,33 @@
+# Secrets — never commit
+.env
+*.pem
+*.key
+credentials.json
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Large source PDF (keep out of git; extracted data lives in data/)
+extraction/*.pdf
+
+# Local launcher and OS files
+start-catalog.bat
+
+# Generated exports (regenerate with: node extraction/make-xlsx.js)
+*.xlsx
+
+# Editor / IDE / temp
+.vscode/
+*.tmp
+*.bak
+
+# package-locks are OK to commit (keep below); explicitly NOT excluded:
+# !package-lock.json

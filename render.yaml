@@ -1,0 +1,38 @@
+# Render Blueprint for Parts Catalog
+# https://render.com/docs/blueprint-spec
+#
+# After connecting the GitHub repo to Render, this file auto-creates the service.
+# Then set the SECRET env vars (sync:false below) manually in the Render dashboard.
+
+services:
+  - type: web
+    name: parts-catalog
+    runtime: node
+    plan: free
+    branch: main
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && node src/server.js
+    healthCheckPath: /api/catalog
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # The app runs over HTTPS on Render — secure cookies on.
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: ANTHROPIC_MODEL
+        value: claude-sonnet-4-6
+      # ---- Secrets — set these manually in the Render dashboard ----
+      - key: APP_USERNAME
+        sync: false
+      - key: APP_PASSWORD_HASH
+        sync: false
+      - key: SESSION_SECRET
+        sync: false
+      - key: PRIORITY_BASE_URL
+        sync: false
+      - key: PRIORITY_USER
+        sync: false
+      - key: PRIORITY_PASSWORD
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false

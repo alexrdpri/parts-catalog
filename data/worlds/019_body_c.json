@@ -1,0 +1,455 @@
+{
+  "order": 19,
+  "id": "body",
+  "nameHe": "מרכב",
+  "nameEn": "Body",
+  "subAssemblies": [
+    {
+      "id": 292,
+      "nameHe": "מכלול סורג אוורור אחורי",
+      "nameEn": "Rear ventilation grille assembly",
+      "diagram": "sub292.png",
+      "pages": "650-651",
+      "parts": [
+        { "sn": 1, "partNumber": "5610010-B45-C00/B", "nameEn": "Rear enclosure ventilation grille Assembly", "nameHe": "מכלול סורג אוורור מאחור", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 293,
+      "nameHe": "מכלול לוגי כנף אחורית (1)",
+      "nameEn": "Rear Wing Logic Assembly (1)",
+      "diagram": "sub293.png",
+      "pages": "652-653",
+      "parts": [
+        { "sn": 3, "partNumber": "Q1841445TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ32614F37K", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אומי נעילה אוגן ראש משושה", "qty": 12, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "8404225-2000/F", "nameEn": "Middle bridge left front mudguard assembly", "nameHe": "מכלול כנף קדמית שמאלית גשר אמצעי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "8404011-2000/D", "nameEn": "Intermediate Axle Front Fender", "nameHe": "כנף קדמית סרן אמצעי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "8404024-91W/D", "nameEn": "Blockages", "nameHe": "פקקים", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "CQ1500630", "nameEn": "Bolt - used to fasten the front bracket of the expansion water tank", "nameHe": "בורג - לחיזוק התושבת הקדמית של מיכל המים", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "CQ40106", "nameEn": "Gasket", "nameHe": "אטם", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "CQ2205522", "nameEn": "Cross recessed pan head tapping screw and flat washer assembly", "nameHe": "מכלול בורג חיתוך ראש פן עם חריץ צלב ודיסקית שטוחה", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "8404023-2000/B", "nameEn": "Hexagon Head Bolt", "nameHe": "בורג ראש משושה", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 14, "partNumber": "8404022-91W/F", "nameEn": "Clamp back support", "nameHe": "תושבת אחורית למהדק", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 15, "partNumber": "8404021-91W/E", "nameEn": "Clamping the front bracket", "nameHe": "תושבת קדמית למהדק", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 16, "partNumber": "Q40208", "nameEn": "Large Washer", "nameHe": "דיסקית גדולה", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 17, "partNumber": "CQ39608", "nameEn": "Hex Flange Nuts", "nameHe": "אומי אוגן משושה", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 18, "partNumber": "8404230-2000/F", "nameEn": "Middle bridge right front mudguard assembly", "nameHe": "מכלול כנף קדמית ימנית גשר אמצעי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 22, "partNumber": "8404135-2026/B", "nameEn": "Intermediate Axle Rear Fender Strut Assembly", "nameHe": "מכלול מוט תמיכה כנף אחורית סרן אמצעי", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 294,
+      "nameHe": "מכלול לוגי כנף אחורית (2)",
+      "nameEn": "Rear Wing Logic Assembly (2)",
+      "diagram": "sub294.png",
+      "pages": "654-655",
+      "parts": [
+        { "sn": 4, "partNumber": "CQ32614F37K", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אומי נעילה אוגן ראש משושה", "qty": 12, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "Q1841480TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "8404160-2026/D", "nameEn": "Lateral stabilizer bar right bracket assembly", "nameHe": "מכלול תושבת ימנית מוט מייצב רוחבי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "8404024-91W/D", "nameEn": "Blockages", "nameHe": "פקקים", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "8404023-2000/B", "nameEn": "Hexagon Head Bolt", "nameHe": "בורג ראש משושה", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 14, "partNumber": "8404022-91W/F", "nameEn": "Clamp back support", "nameHe": "תושבת אחורית למהדק", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 15, "partNumber": "8404021-91W/E", "nameEn": "Clamping the front bracket", "nameHe": "תושבת קדמית למהדק", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 16, "partNumber": "Q40208", "nameEn": "Large Washer", "nameHe": "דיסקית גדולה", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 17, "partNumber": "CQ39608", "nameEn": "Hex Flange Nuts", "nameHe": "אומי אוגן משושה", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 19, "partNumber": "8404155-2026/D", "nameEn": "Lateral stabilizer bar left bracket assembly", "nameHe": "מכלול תושבת שמאלית מוט מייצב רוחבי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 20, "partNumber": "8404250B2040/A", "nameEn": "Rear Axle Right Rear Fender Assembly", "nameHe": "מכלול כנף אחורית ימנית סרן אחורי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 21, "partNumber": "8404018-2040/E", "nameEn": "Rear Axle Right Rear Fender", "nameHe": "כנף אחורית ימנית סרן אחורי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 23, "partNumber": "8404245B2040/A", "nameEn": "Rear Axle Left Rear Fender Assembly", "nameHe": "מכלול כנף אחורית שמאלית סרן אחורי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 24, "partNumber": "8404012-2040/E", "nameEn": "Rear Axle Left Rear Fender Strut Assembly", "nameHe": "מכלול מוט תמיכה כנף אחורית שמאלית סרן אחורי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 27, "partNumber": "CQ2724822", "nameEn": "Cross recessed pan head tapping screws", "nameHe": "ברגי חיתוך ראש פן עם חריץ צלב", "qty": 4, "availability": "O", "noteHe": "" },
+        { "sn": 28, "partNumber": "CQ2244813F41", "nameEn": "Hexagon lobular pan head flange self tapping screws", "nameHe": "ברגי חיתוך עצמי אוגן ראש פן אונה משושה", "qty": 8, "availability": "O", "noteHe": "" },
+        { "sn": 29, "partNumber": "8404026-2040/B", "nameEn": "Rear tail light connection plate", "nameHe": "לוחית חיבור פנס אחורי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 30, "partNumber": "Q1840640", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 31, "partNumber": "8404118B2040/A", "nameEn": "Rainproof Curtain", "nameHe": "וילון מגן גשם", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 295,
+      "nameHe": "מכלול לוגי כנף אחורית (3)",
+      "nameEn": "Rear Wing Logic Assembly (3)",
+      "diagram": "sub295.png",
+      "pages": "656-657",
+      "parts": [
+        { "sn": 1, "partNumber": "8404015-771A/C", "nameEn": "Upper cover assembly", "nameHe": "מכלול מכסה עליון", "qty": 2, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 296,
+      "nameHe": "מכלול משענת יד",
+      "nameEn": "Armrest assembly",
+      "diagram": "sub296.png",
+      "pages": "658-659",
+      "parts": [
+        { "sn": 1, "partNumber": "5302125-B90/B", "nameEn": "Left armrest assembly", "nameHe": "מכלול משענת יד שמאלית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "5302130-B90/B", "nameEn": "Right armrest assembly", "nameHe": "מכלול משענת יד ימנית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "5302141-B45/A", "nameEn": "Left Rubber Pad A-Handrail", "nameHe": "כרית גומי שמאלית A-משענת יד", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "5302142-B45/A", "nameEn": "Right Rubber Pad A-Handrail", "nameHe": "כרית גומי ימנית A-משענת יד", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "5302143-B45/A", "nameEn": "Left Rubber Pad B-Handrail", "nameHe": "כרית גומי שמאלית B-משענת יד", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "5302144-B45/A", "nameEn": "Right Rubber Pad B-Handrail", "nameHe": "כרית גומי ימנית B-משענת יד", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "5302171-B45/A", "nameEn": "Left Handle Cover A", "nameHe": "מכסה ידית שמאלי A", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "5302172-B45/A", "nameEn": "Right Handle Cover A", "nameHe": "מכסה ידית ימני A", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "5302350-B90/E", "nameEn": "The Wind Window Lower The Trim Assembly", "nameHe": "מכלול קישוט תחתון חלון", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "CQ1460830", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "Q2360616F6", "nameEn": "Cross recessed round head combination screw", "nameHe": "בורג משולב ראש עגול עם חריץ צלב", "qty": 3, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 297,
+      "nameHe": "תא אחסון, ארגז כלים ולוח דרגש תחתון (1)",
+      "nameEn": "Storage box, toolbox, and lower bunk board (1)",
+      "diagram": "sub297.png",
+      "pages": "660-661",
+      "parts": [
+        { "sn": 1, "partNumber": "7007015CJ90/A", "nameEn": "Sleeper storage compartment assembly (left side)", "nameHe": "מכלול תא אחסון דרגש (צד שמאל)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "7007020AJ90/A", "nameEn": "Sleeper storage compartment assembly (right side)", "nameHe": "מכלול תא אחסון דרגש (צד ימין)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "7007101-B90/D", "nameEn": "Left tank port trim cover", "nameHe": "מכסה קישוט פתח מיכל שמאלי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "7007102-B90/D", "nameEn": "Right tank port trim cover", "nameHe": "מכסה קישוט פתח מיכל ימני", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "7007205-J90/A", "nameEn": "Support plate assembly (lower sleeper front support bracket assembly)", "nameHe": "מכלול לוחית תמיכה (מכלול תושבת תמיכה קדמית דרגש תחתון)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "7007210-B90/E", "nameEn": "Lower Sleeper Rear Support Bracket Assembly", "nameHe": "מכלול תושבת תמיכה אחורית דרגש תחתון", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "7007215-B90/E", "nameEn": "Tool box cover assembly", "nameHe": "מכלול מכסה ארגז כלים", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "7007219-B83/A", "nameEn": "Buffer button", "nameHe": "כפתור בולם", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "7007216AB90/D", "nameEn": "Drawer upper baffle", "nameHe": "לוח עליון מגירה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "CQ1460825F6", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 16, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "CQ2716322F6", "nameEn": "Cross recessed pan head tapping screws", "nameHe": "ברגי חיתוך ראש פן עם חריץ צלב", "qty": 10, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "Q2320816F6", "nameEn": "Cross recessed round head combination screw", "nameHe": "בורג משולב ראש עגול עם חריץ צלב", "qty": 6, "availability": "Y", "noteHe": "" },
+        { "sn": 14, "partNumber": "CQ2716332F6", "nameEn": "Cross recessed pan head tapping screws", "nameHe": "ברגי חיתוך ראש פן עם חריץ צלב", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 15, "partNumber": "Q2540612", "nameEn": "Cross recessed countersunk head screws", "nameHe": "ברגי ראש שקוע עם חריץ צלב", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 18, "partNumber": "Q2360620F6", "nameEn": "Cross recessed round head combination screw", "nameHe": "בורג משולב ראש עגול עם חריץ צלב", "qty": 7, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 298,
+      "nameHe": "תא אחסון, ארגז כלים ולוח דרגש תחתון (2)",
+      "nameEn": "Storage box, toolbox, and lower bunk board (2)",
+      "diagram": "sub298.png",
+      "pages": "662-663",
+      "parts": [
+        { "sn": 17, "partNumber": "7000210-B90-C00/B", "nameEn": "Put a locker Handrail Assy", "nameHe": "מכלול מאחז יד דרגש תחתון", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 18, "partNumber": "Q2360620F6", "nameEn": "Cross recessed round head combination screw", "nameHe": "בורג משולב ראש עגול עם חריץ צלב", "qty": 7, "availability": "Y", "noteHe": "" },
+        { "sn": 19, "partNumber": "5402271-B93/B", "nameEn": "Coat hook", "nameHe": "וו מעיל", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 20, "partNumber": "Q2140625F6", "nameEn": "Cross Recessed Pan Head Screw", "nameHe": "בורג ראש פן עם חריץ צלב", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 299,
+      "nameHe": "תושבת קפיץ גז ותושבת משענת יד",
+      "nameEn": "Gas spring bracket and armrest bracket",
+      "diagram": "sub299.png",
+      "pages": "664-665",
+      "parts": [
+        { "sn": 1, "partNumber": "5302300-B90/G", "nameEn": "Pneumatic Spring Lower Mounting Bracket Connecting Rod Assy", "nameHe": "מכלול מוט מחבר תושבת התקנה תחתונה קפיץ גז", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "5302311-B90/C", "nameEn": "Pneumatic Spring Lower Mounting Bracket Connecting Rod Install the seat", "nameHe": "מושב התקנה למוט מחבר תושבת התקנה תחתונה קפיץ גז", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "5302415-B90/F", "nameEn": "Left Handrail Bracket Assy", "nameHe": "מכלול תושבת משענת יד שמאלית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "5302420-B90/F", "nameEn": "Right Handrail Bracket Assy", "nameHe": "מכלול תושבת משענת יד ימנית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "CQ1460820", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "Q1840875F37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "5302430-B90/B", "nameEn": "Front right armrest reinforcement bracket assembly", "nameHe": "מכלול תושבת חיזוק משענת יד ימנית קדמית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "5302425-B90/C", "nameEn": "Front left armrest reinforcement bracket assembly", "nameHe": "מכלול תושבת חיזוק משענת יד שמאלית קדמית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "Q1840820F37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 5, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 300,
+      "nameHe": "סוכך שמש",
+      "nameEn": "Sunshade",
+      "diagram": "sub300.png",
+      "pages": "666-667",
+      "parts": [
+        { "sn": 1, "partNumber": "8204010-B90-C00/E", "nameEn": "Sunshade", "nameHe": "סוכך שמש", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "Q2360616F6", "nameEn": "Cross recessed round head combination screw", "nameHe": "בורג משולב ראש עגול עם חריץ צלב", "qty": 6, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 301,
+      "nameHe": "יריעה דביקה מכסה גג (1)",
+      "nameEn": "Top cover adhesive film (1)",
+      "diagram": "sub301.png",
+      "pages": "668-669",
+      "parts": [
+        { "sn": 2, "partNumber": "5701591-B90/B", "nameEn": "Top cover bonding sheet I", "nameHe": "יריעת הדבקה מכסה גג I", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "5701592-B90/B", "nameEn": "Front adhesive patch of the right top cover", "nameHe": "מדבקה קדמית מכסה גג ימני", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "5701593-B90/B", "nameEn": "Before the top", "nameHe": "יריעה קדמית מכסה גג", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "5701594-B90/B", "nameEn": "Adhesive strip at the rear of the top cover", "nameHe": "רצועה דביקה אחורית מכסה גג", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "5701596-B90/A", "nameEn": "Left top cover rear adhesive patch", "nameHe": "מדבקה אחורית מכסה גג שמאלי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 18, "partNumber": "5701601-B90/B", "nameEn": "Adhesive sheet A at the front of the top cover", "nameHe": "יריעה דביקה A קדמית מכסה גג", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 302,
+      "nameHe": "יריעה דביקה מכסה גג (2)",
+      "nameEn": "Top cover adhesive film (2)",
+      "diagram": "sub302.png",
+      "pages": "670-671",
+      "parts": [
+        { "sn": 1, "partNumber": "5701589-B90/A", "nameEn": "Middle top cover adhesive sheet", "nameHe": "יריעה דביקה אמצעית מכסה גג", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "5701597-B90/B", "nameEn": "Adhesive sheet for left rear roof cover", "nameHe": "יריעה דביקה מכסה גג אחורי שמאלי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "5701598-B90/B", "nameEn": "Right rear roof adhesive sheet", "nameHe": "יריעה דביקה גג אחורי ימני", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "5701599-B90/B", "nameEn": "Rear cover adhesive sheet", "nameHe": "יריעה דביקה מכסה אחורי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "5601581-B90/A", "nameEn": "Adhesive sheet on the rear bumper", "nameHe": "יריעה דביקה על פגוש אחורי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "5601583-B90/A", "nameEn": "Adhesive sheet under the rear perimeter", "nameHe": "יריעה דביקה מתחת להיקף אחורי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "5601586-B90/A", "nameEn": "Adhesive sheet in the lower part of the rear circumference", "nameHe": "יריעה דביקה בחלק התחתון של ההיקף האחורי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 18, "partNumber": "5704010-B45/A", "nameEn": "Rear cover blockage assembly", "nameHe": "מכלול פקק מכסה אחורי", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 303,
+      "nameHe": "יריעה דביקה מכסה גג (3)",
+      "nameEn": "Top cover adhesive film (3)",
+      "diagram": "sub303.png",
+      "pages": "672-673",
+      "parts": [
+        { "sn": 13, "partNumber": "5401596-B90/C", "nameEn": "Side sealing film A", "nameHe": "יריעת אטימה צדדית A", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 14, "partNumber": "5401597-B90/C", "nameEn": "Side sealing film B", "nameHe": "יריעת אטימה צדדית B", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 15, "partNumber": "5401598-B90/C", "nameEn": "Side sealing film C", "nameHe": "יריעת אטימה צדדית C", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 304,
+      "nameHe": "יריעה דביקה מכסה גג (4)",
+      "nameEn": "Top cover adhesive film (4)",
+      "diagram": "sub304.png",
+      "pages": "674-675",
+      "parts": [
+        { "sn": 16, "partNumber": "5601591-B90/C", "nameEn": "Rear sealing film A", "nameHe": "יריעת אטימה אחורית A", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 17, "partNumber": "5601592-B90/C", "nameEn": "Rear sealing film B", "nameHe": "יריעת אטימה אחורית B", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 305,
+      "nameHe": "חלון גג",
+      "nameEn": "Skylight",
+      "diagram": "sub305.png",
+      "pages": "676-677",
+      "parts": [
+        { "sn": 1, "partNumber": "5703010-B90-C00/I", "nameEn": "Electric sunroof assembly", "nameHe": "מכלול חלון גג חשמלי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 2, "partNumber": "5703020-B90-C00/F", "nameEn": "Electric sunroof decorative cover assembly", "nameHe": "מכלול מכסה קישוט חלון גג חשמלי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 3, "partNumber": "5703030-B90-C00/F", "nameEn": "Electric sunroof water pipe assembly", "nameHe": "מכלול צינור מים חלון גג חשמלי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ1460616", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "Q2360616F6", "nameEn": "Cross recessed round head combination screw", "nameHe": "בורג משולב ראש עגול עם חריץ צלב", "qty": 4, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 306,
+      "nameHe": "שילוט מרכב",
+      "nameEn": "Body identification",
+      "diagram": "sub306.png",
+      "pages": "678-679",
+      "parts": [
+        { "sn": 2, "partNumber": "3921011-B90/A", "nameEn": "Front bumper EAGLE logo", "nameHe": "סמל EAGLE פגוש קדמי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "3921017-A02/B", "nameEn": "Upper Label", "nameHe": "שילוט עליון", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 307,
+      "nameHe": "רצועת קישוט מכסה גג",
+      "nameEn": "Top cover decorative strip",
+      "diagram": "sub307.png",
+      "pages": "680-681",
+      "parts": [
+        { "sn": 1, "partNumber": "5704085-B90/A", "nameEn": "Top cover left decorative strip assembly", "nameHe": "מכלול רצועת קישוט שמאלית מכסה גג", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 2, "partNumber": "5704090-B90/A", "nameEn": "Top cover right decorative strip assembly", "nameHe": "מכלול רצועת קישוט ימנית מכסה גג", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 3, "partNumber": "5704083-B90/C", "nameEn": "Top cover side trim strip rear cover", "nameHe": "מכסה אחורי רצועת קישוט צדדית מכסה גג", "qty": 6, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ2714816F6", "nameEn": "Cross recessed pan head tapping screws", "nameHe": "ברגי חיתוך ראש פן עם חריץ צלב", "qty": 10, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "Q39805", "nameEn": "Plastic Nut", "nameHe": "אום פלסטיק", "qty": 10, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "Q40105F6", "nameEn": "Washer", "nameHe": "דיסקית", "qty": 10, "availability": "Y", "noteHe": "" },
+        { "sn": "", "partNumber": "5704249-A86/B", "nameEn": "Air Deflector Hinge Gasket", "nameHe": "אטם ציר מסיט אוויר", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": "", "partNumber": "5704247-B45/A", "nameEn": "Air Deflector Hinge Gasket", "nameHe": "אטם ציר מסיט אוויר", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" }
+      ]
+    },
+    {
+      "id": 308,
+      "nameHe": "סוכך שמש מכסה גג",
+      "nameEn": "Top cover sunshade",
+      "diagram": "sub308.png",
+      "pages": "682-683",
+      "parts": [
+        { "sn": 1, "partNumber": "5704011-B90/G", "nameEn": "Top cover sunshade", "nameHe": "סוכך שמש מכסה גג", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "5704021-B90/E", "nameEn": "Top Cover Sun Visor Bracket 1", "nameHe": "תושבת סוכך שמש מכסה גג 1", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "5704031-B90/E", "nameEn": "Top Cover Sun Visor Bracket 2", "nameHe": "תושבת סוכך שמש מכסה גג 2", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "5704041-B90/B", "nameEn": "Top Cover Sun Visor Washer", "nameHe": "דיסקית סוכך שמש מכסה גג", "qty": 16, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "5704051-B90/C", "nameEn": "Rubber pad - top cover sunshade", "nameHe": "כרית גומי - סוכך שמש מכסה גג", "qty": 16, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "5704061-B90/B", "nameEn": "Top cover sunshade fixing gasket", "nameHe": "אטם קיבוע סוכך שמש מכסה גג", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "Q2140620F6", "nameEn": "Cross Recessed Pan Head Screw", "nameHe": "בורג ראש פן עם חריץ צלב", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "Q2360620F6", "nameEn": "Cross recessed round head combination screw", "nameHe": "בורג משולב ראש עגול עם חריץ צלב", "qty": 16, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 309,
+      "nameHe": "מושב נהג",
+      "nameEn": "Driver's seat",
+      "diagram": "sub309.png",
+      "pages": "684-685",
+      "parts": [
+        { "sn": 1, "partNumber": "6800010JB90-C00/A", "nameEn": "Driver S Seat Assembly", "nameHe": "מכלול מושב נהג", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "CQ2180830F6", "nameEn": "Hexagon socket head cap screws", "nameHe": "ברגי ראש שקע משושה", "qty": 6, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "6800015-B90/E", "nameEn": "Intake Pipe Assy-Driver Seat", "nameHe": "מכלול צינור יניקה - מושב נהג", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ34005", "nameEn": "Hexagon Nut", "nameHe": "אום משושה", "qty": 6, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "6800016AA01/C", "nameEn": "Air pipe clamp-Driver's seat", "nameHe": "מהדק צינור אוויר - מושב נהג", "qty": 6, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "6800025-B90/B", "nameEn": "Air intake hose assembly-Cowl", "nameHe": "מכלול צינור יניקת אוויר - מכסה מנוע", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 310,
+      "nameHe": "תת-מכלול מושב נהג (LBC01)",
+      "nameEn": "Driver's seat sub assembly (LBC01)",
+      "diagram": "sub310.png",
+      "pages": "686-688",
+      "parts": [
+        { "sn": 1, "partNumber": "GLM1603480", "nameEn": "ECU Control Module - Ventilation and Heating", "nameHe": "מודול בקרה ECU - אוורור וחימום", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "GLM1451085", "nameEn": "Seat Belt Retractor Assembly (Main)", "nameHe": "מכלול גלגלת חגורת בטיחות (ראשי)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "GLM1603196", "nameEn": "68-JB90 seat cushion assembly", "nameHe": "מכלול כרית מושב 68-JB90", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "GLM1451088", "nameEn": "Seat depth and angle adjustment handle", "nameHe": "ידית כיוון עומק וזווית מושב", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "GLM1451092", "nameEn": "Backrest adjustment handle (main)", "nameHe": "ידית כיוון משענת גב (ראשי)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "GLM1451091", "nameEn": "Height adjustment handle", "nameHe": "ידית כיוון גובה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "GLM1451076", "nameEn": "Left side guard plate - double valve gap", "nameHe": "לוחית מגן צד שמאל - מרווח שסתום כפול", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "GLM1451078", "nameEn": "Right side panel", "nameHe": "לוחית צד ימין", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "GLM1451082", "nameEn": "front side panel", "nameHe": "לוחית צד קדמית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "GLM1451080", "nameEn": "Rear side guard", "nameHe": "מגן צד אחורי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "GLM1603483", "nameEn": "Fan cover plate - spare parts", "nameHe": "לוחית מכסה מאוורר - חלקי חילוף", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 12, "partNumber": "GLM1552411", "nameEn": "Seat belt buckle (with grounding wire)", "nameHe": "אבזם חגורת בטיחות (עם חוט הארקה)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "GLM1601014", "nameEn": "Backrest unlocking cable (long+short cable)", "nameHe": "כבל שחרור משענת גב (כבל ארוך+קצר)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 14, "partNumber": "GLM1530853", "nameEn": "Right armrest of the seat", "nameHe": "משענת יד ימנית מושב", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 15, "partNumber": "GLM1603232", "nameEn": "Left armrest of seat", "nameHe": "משענת יד שמאלית מושב", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 16, "partNumber": "GLM1552407", "nameEn": "Waist support double valve - gray", "nameHe": "תמיכת מותן שסתום כפול - אפור", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 17, "partNumber": "GLM1451116", "nameEn": "Ventilation and heating switch (with ECU) - dual valve", "nameHe": "מתג אוורור וחימום (עם ECU) - שסתום כפול", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 18, "partNumber": "GLM1450938", "nameEn": "Vehicle body air pipe Fushi joint", "nameHe": "מחבר Fushi צינור אוויר מרכב", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 19, "partNumber": "GLM1451288", "nameEn": "J7 Slide Assembly - Spare Parts", "nameHe": "מכלול מסילה J7 - חלקי חילוף", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 20, "partNumber": "GLM1450935", "nameEn": "Shock absorber (excluding slide rail and dust cover) - spare parts", "nameHe": "בולם זעזועים (ללא מסילה ומכסה אבק) - חלקי חילוף", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 21, "partNumber": "GLM1451103", "nameEn": "Dampers - Spare Parts", "nameHe": "בולמים - חלקי חילוף", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 22, "partNumber": "GLM1451105", "nameEn": "90.6 Gas Spring - Spare Parts", "nameHe": "קפיץ גז 90.6 - חלקי חילוף", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 23, "partNumber": "GLM1451106", "nameEn": "90.6 Air Valve Accessories Package", "nameHe": "ערכת אביזרי שסתום אוויר 90.6", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 24, "partNumber": "GLM1451086", "nameEn": "Left rudder handle bracket assembly - spare parts", "nameHe": "מכלול תושבת ידית הגה שמאלי - חלקי חילוף", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 25, "partNumber": "GLM1451095", "nameEn": "MSG90.6 inclination cable", "nameHe": "כבל הטיה MSG90.6", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 26, "partNumber": "GLM1451099", "nameEn": "Damping adjustment cable - left-hand drive - spare parts", "nameHe": "כבל כיוון בלימה - הגה שמאלי - חלקי חילוף", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 27, "partNumber": "GLM1451100", "nameEn": "Quick descent cable - spare parts", "nameHe": "כבל ירידה מהירה - חלקי חילוף", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 28, "partNumber": "GLM1451087", "nameEn": "Tilt angle adjustment mechanism - spare parts", "nameHe": "מנגנון כיוון זווית הטיה - חלקי חילוף", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 29, "partNumber": "GLM1451083", "nameEn": "Black plastic slider - spare parts", "nameHe": "מחליק פלסטיק שחור - חלקי חילוף", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 30, "partNumber": "GLM1601815", "nameEn": "Tilt angle rotation axis fixing component", "nameHe": "רכיב קיבוע ציר סיבוב זווית הטיה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": "", "partNumber": "1603482", "nameEn": "Dust cover assembly - spare parts", "nameHe": "מכלול מכסה אבק - חלקי חילוף", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": "", "partNumber": "GLM1600544", "nameEn": "J7- Wiring harness connected to the vehicle body - Luxury Edition", "nameHe": "J7- צרור חיווט מחובר למרכב - מהדורת יוקרה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": "", "partNumber": "GLM1451096", "nameEn": "High profile cable - left-hand drive - spare parts", "nameHe": "כבל פרופיל גבוה - הגה שמאלי - חלקי חילוף", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 311,
+      "nameHe": "מושב קדמי",
+      "nameEn": "Front seat",
+      "diagram": "sub311.png",
+      "pages": "689-690",
+      "parts": [
+        { "sn": 1, "partNumber": "6900010KB90-C00/A", "nameEn": "Front seat assembly", "nameHe": "מכלול מושב קדמי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "CQ1460825F6", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 6, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 312,
+      "nameHe": "תת-מכלול מושב קדמי (LBC01)",
+      "nameEn": "Front seat sub assembly (LBC01)",
+      "diagram": "sub312.png",
+      "pages": "691-692",
+      "parts": [
+        { "sn": 1, "partNumber": "GLM1601010", "nameEn": "Backrest assembly", "nameHe": "מכלול משענת גב", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "GLM1601011", "nameEn": "Seat cushion assembly", "nameHe": "מכלול כרית מושב", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 3, "partNumber": "GLM1451082", "nameEn": "front side panel", "nameHe": "לוחית צד קדמית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "GLM1455832", "nameEn": "Backrest adjustment handle", "nameHe": "ידית כיוון משענת גב", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "GLM1451080", "nameEn": "Rear side guard", "nameHe": "מגן צד אחורי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "GLM1451077", "nameEn": "left side panel", "nameHe": "לוחית צד שמאל", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "GLM1451079", "nameEn": "Right side panel", "nameHe": "לוחית צד ימין", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "GLM1451074", "nameEn": "Backrest large protective plate", "nameHe": "לוחית מגן גדולה משענת גב", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "GLM1454553", "nameEn": "Seat belt buckle", "nameHe": "אבזם חגורת בטיחות", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "GLM1451097", "nameEn": "Backrest unlocking cable", "nameHe": "כבל שחרור משענת גב", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "GLM1451288", "nameEn": "Sliding rail component", "nameHe": "רכיב מסילת החלקה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "GLM1601015", "nameEn": "Front passenger frame electrophoresis assembly", "nameHe": "מכלול אלקטרופורזה מסגרת נוסע קדמי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 13, "partNumber": "GLM1451083", "nameEn": "Black plastic slider", "nameHe": "מחליק פלסטיק שחור", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 313,
+      "nameHe": "מכלול חגורת בטיחות",
+      "nameEn": "Seat belt assembly",
+      "diagram": "sub313.png",
+      "pages": "693-694",
+      "parts": [
+        { "sn": 1, "partNumber": "8212030-B90-C00/E", "nameEn": "Right Safety Belt Assembly", "nameHe": "מכלול חגורת בטיחות ימנית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "8212057-B90/B", "nameEn": "Decorative hood, seat belt", "nameHe": "מכסה קישוט חגורת בטיחות", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 314,
+      "nameHe": "דרגש עליון (1)",
+      "nameEn": "Upper sleeper (1)",
+      "diagram": "sub314.png",
+      "pages": "695-696",
+      "parts": [
+        { "sn": 1, "partNumber": "7000241-B90/F", "nameEn": "Gas strut bracket", "nameHe": "תושבת קפיץ גז", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "CQ1460820F40", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 315,
+      "nameHe": "דרגש עליון (2)",
+      "nameEn": "Upper sleeper (2)",
+      "diagram": "sub315.png",
+      "pages": "697-698",
+      "parts": [
+        { "sn": 1, "partNumber": "7000130-B90/B", "nameEn": "Sleeper Hinge Assembly", "nameHe": "מכלול ציר דרגש", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "Q2320820F40", "nameEn": "Cross recessed round head combination screw", "nameHe": "בורג משולב ראש עגול עם חריץ צלב", "qty": 4, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 316,
+      "nameHe": "דרגש עליון (3)",
+      "nameEn": "Upper sleeper (3)",
+      "diagram": "sub316.png",
+      "pages": "699-700",
+      "parts": [
+        { "sn": 1, "partNumber": "7000130-B90/B", "nameEn": "Sleeper Hinge Assembly", "nameHe": "מכלול ציר דרגש", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "Q2320820F40", "nameEn": "Cross recessed round head combination screw", "nameHe": "בורג משולב ראש עגול עם חריץ צלב", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "7000241-B90/F", "nameEn": "Gas strut bracket", "nameHe": "תושבת קפיץ גז", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "7000220-B45-C00/C", "nameEn": "Upper Sleeper Air Strut Rod Assy.", "nameHe": "מכלול מוט קפיץ אוויר דרגש עליון", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "7000110-B90-C00/O", "nameEn": "Upper Sleeper Assy", "nameHe": "מכלול דרגש עליון", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 317,
+      "nameHe": "דרגש תחתון",
+      "nameEn": "Lower berth",
+      "diagram": "sub317.png",
+      "pages": "701-702",
+      "parts": [
+        { "sn": 1, "partNumber": "7000010AB90/H", "nameEn": "Lower Sleeper Assy", "nameHe": "מכלול דרגש תחתון", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 318,
+      "nameHe": "מראה צד שמאלית חיצונית",
+      "nameEn": "Left exterior rearview mirror",
+      "diagram": "sub318.png",
+      "pages": "703-704",
+      "parts": [
+        { "sn": 1, "partNumber": "8202015-B90-C00/J", "nameEn": "Left Outer Rearview Mirror Assembly", "nameHe": "מכלול מראה צד שמאלית חיצונית", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "T2180625F6", "nameEn": "Hexagon socket head combination screw", "nameHe": "בורג משולב ראש שקע משושה", "qty": 5, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "8202061AB90/D", "nameEn": "Decorative cover for the fixed seat under the left exterior rearview mirror", "nameHe": "מכסה קישוט למושב הקבוע מתחת למראה הצד השמאלית החיצונית", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 319,
+      "nameHe": "מראה צד ימנית חיצונית",
+      "nameEn": "Right exterior rear-view mirror",
+      "diagram": "sub319.png",
+      "pages": "705-706",
+      "parts": [
+        { "sn": 1, "partNumber": "8202062AB90/D", "nameEn": "Right exterior rearview mirror lower fixed seat decorative cover", "nameHe": "מכסה קישוט מושב קבוע תחתון מראה צד ימנית חיצונית", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "T2180625F6", "nameEn": "Hexagon socket head combination screw", "nameHe": "בורג משולב ראש שקע משושה", "qty": 5, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "8202020-B90-C00/I", "nameEn": "Right Outer Rearview Mirror Assembly", "nameHe": "מכלול מראה צד ימנית חיצונית", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 4, "partNumber": "CQ2714213", "nameEn": "Cross recessed pan head tapping screws", "nameHe": "ברגי חיתוך ראש פן עם חריץ צלב", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "8219010-B90-C00/E", "nameEn": "Overhead Mirror Assembly", "nameHe": "מכלול מראה עילית", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 6, "partNumber": "CQ2714216", "nameEn": "Cross recessed pan head tapping screws", "nameHe": "ברגי חיתוך ראש פן עם חריץ צלב", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "8219020-B90-C00/E", "nameEn": "Front Lower View Mirror Assy", "nameHe": "מכלול מראת מבט תחתון קדמית", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "order": 20,
+  "id": "air-conditioner",
+  "nameHe": "מיזוג אוויר",
+  "nameEn": "Air conditioner - whole vehicle",
+  "subAssemblies": [
+    {
+      "id": 320,
+      "nameHe": "מכלול מנגנון בקרת מיזוג אוויר אוטומטי",
+      "nameEn": "Automatic air conditioning control mechanism assembly device logic assembly",
+      "diagram": "sub320.png",
+      "pages": "708-709",
+      "parts": [
+        { "sn": 1, "partNumber": "8112010MB90-C00/A", "nameEn": "Air conditioning control mechanism assembly (with auxiliary heating)", "nameHe": "מכלול מנגנון בקרת מיזוג אוויר (עם חימום עזר)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "CQ2234213", "nameEn": "Hexagon lobular pan head flange self tapping screws", "nameHe": "בורג", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 321,
+      "nameHe": "מכלול ציוד מיזוג אוויר (1)",
+      "nameEn": "Air conditioning equipment logic assembly (1)",
+      "diagram": "sub321.png",
+      "pages": "710-711",
+      "parts": [
+        { "sn": 1, "partNumber": "8101010KB90-C00/B-LVB10", "nameEn": "A box of air conditioning assembly", "nameHe": "מכלול מיזוג אוויר בארגז", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "CQ1460820", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 322,
+      "nameHe": "מכלול ציוד מיזוג אוויר (2)",
+      "nameEn": "Air conditioning equipment logic assembly (2)",
+      "diagram": "sub322.png",
+      "pages": "712-713",
+      "parts": [
+        { "sn": 3, "partNumber": "8107010-B90-C00/G-LVB10", "nameEn": "Refrigeration and purification module assembly", "nameHe": "מכלול מודול קירור וטיהור", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ1460840", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "8100401-B90/A", "nameEn": "Seal Plate", "nameHe": "לוח אטימה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "CQ2714219F6", "nameEn": "Cross recessed round head combination screw", "nameHe": "בורג", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "8100301-B90/B", "nameEn": "Front Defroster Sponge Strip", "nameHe": "רצועת ספוג להסרת קרח קדמית", "qty": 8, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 323,
+      "nameHe": "מכלול ציוד מיזוג אוויר (3)",
+      "nameEn": "Air conditioning equipment logic assembly (3)",
+      "diagram": "sub323.png",
+      "pages": "714-715",
+      "parts": [
+        { "sn": 1, "partNumber": "8101010KB90-C00/B-LVB10", "nameEn": "A box of air conditioning assembly", "nameHe": "מכלול מיזוג אוויר בארגז", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 3, "partNumber": "8107010-B90-C00/G-LVB10", "nameEn": "Refrigeration and purification module assembly", "nameHe": "מכלול מודול קירור וטיהור", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 8, "partNumber": "H612177-71", "nameEn": "Internal And External Circulation Steering Gear Assembly", "nameHe": "מכלול גלגל הגה מחזור פנימי וחיצוני", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "H611609-71", "nameEn": "Expansion Valve Assembly", "nameHe": "מכלול שסתום התפשטות", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 10, "partNumber": "H110675-71", "nameEn": "Evaporator Assembly", "nameHe": "מכלול מאייד", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 11, "partNumber": "H612192-71", "nameEn": "Discharge Hose-Refrigrator", "nameHe": "צינור גמיש ניקוז - מקרר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "H616999-01", "nameEn": "Air conditioning wiring harness 1 assembly", "nameHe": "מכלול צרור חיווט מיזוג אוויר 1", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 13, "partNumber": "H612191-71", "nameEn": "Air conditioning filter assembly", "nameHe": "מכלול מסנן מיזוג אוויר", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 14, "partNumber": "H616260-01", "nameEn": "Evaporator Temperature Sensor", "nameHe": "חיישן טמפרטורת מאייד", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 15, "partNumber": "H612275-71", "nameEn": "Status control steering gear assembly", "nameHe": "מכלול גלגל הגה בקרת מצב", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 16, "partNumber": "H611231-01", "nameEn": "Air Conditioner Wiring Harness Assembly", "nameHe": "מכלול צרור חיווט מזגן", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 17, "partNumber": "H613034-70", "nameEn": "Heater Core Assembly", "nameHe": "מכלול ליבת מחמם", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 18, "partNumber": "H612294-71", "nameEn": "Fan Assembly", "nameHe": "מכלול מפוח", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 19, "partNumber": "H613223-71", "nameEn": "Speed regulating resistor assembly", "nameHe": "מכלול נגד ויסות מהירות", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" }
+      ]
+    },
+    {
+      "id": 324,
+      "nameHe": "מכלול מתקן צנרת מיזוג אוויר וחימום (רכב מלא)",
+      "nameEn": "Air conditioning and heating pipeline device logic assembly (whole vehicle)",
+      "diagram": "sub324.png",
+      "pages": "716-717",
+      "parts": [
+        { "sn": 1, "partNumber": "8116711-2001/E", "nameEn": "Water Inlet Hose A", "nameHe": "צינור גמיש כניסת מים A", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "8116721-2000/E", "nameEn": "Water Outlet Hose A", "nameHe": "צינור גמיש יציאת מים A", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "8116712-2000/E", "nameEn": "Water inlet hose B", "nameHe": "צינור גמיש כניסת מים B", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "8116722-2000/D", "nameEn": "Water outlet hose B", "nameHe": "צינור גמיש יציאת מים B", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "8116070-2000-C00/C", "nameEn": "Four way pressure valve assembly", "nameHe": "מכלול שסתום לחץ ארבעה כיוונים", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 6, "partNumber": "8116075-2000/A", "nameEn": "Bracket Assy", "nameHe": "מכלול תושבת", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "CQ1461025", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "8116725-2000/E", "nameEn": "Heater Metal Tube Welded Assy", "nameHe": "מכלול ריתוך צינור מתכת חימום", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 9, "partNumber": "CQ1460616", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "8116019-B90/A", "nameEn": "Single ear infinite clamp", "nameHe": "תפס אוזן בודדת אינסופי", "qty": 10, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 325,
+      "nameHe": "מכלול מתקן צנרת מיזוג אוויר וחימום (תא נהג)",
+      "nameEn": "Air conditioning and heating pipeline device logic assembly (cab)",
+      "diagram": "sub325.png",
+      "pages": "718-719",
+      "parts": [
+        { "sn": 1, "partNumber": "8116731-B90/D", "nameEn": "Water Inlet Hose A", "nameHe": "צינור גמיש כניסת מים A", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "8116732-B90/D", "nameEn": "Water Outlet Hose A", "nameHe": "צינור גמיש יציאת מים A", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "8116010-B90/F", "nameEn": "Water valve with bracket assembly", "nameHe": "שסתום מים עם מכלול תושבת", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 4, "partNumber": "CQ1460616", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "CQ32606", "nameEn": "Hex Heating Flange Lock Nuts", "nameHe": "אום", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "8116733-B90/D", "nameEn": "Water outlet hose B", "nameHe": "צינור גמיש יציאת מים B", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "8116715-B90/D", "nameEn": "Heater Metal Tube Welded Assy", "nameHe": "מכלול ריתוך צינור מתכת חימום", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "8116741-B90/H", "nameEn": "Water inlet hose B", "nameHe": "צינור גמיש כניסת מים B", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "8116742-B90/H", "nameEn": "Water outlet hose C", "nameHe": "צינור גמיש יציאת מים C", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "8116019-B90/A", "nameEn": "Single ear infinite clamp", "nameHe": "תפס אוזן בודדת אינסופי", "qty": 8, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 326,
+      "nameHe": "מכלול מתקן צנרת העברת פראון של מיזוג אוויר",
+      "nameEn": "Logic assembly of air conditioning fluorine transmission pipeline device",
+      "diagram": "sub326.png",
+      "pages": "720-721",
+      "parts": [
+        { "sn": 1, "partNumber": "8108010-2000-C00/H", "nameEn": "IHX Regenerative Pipe Assembly", "nameHe": "מכלול צינור התחדשות IHX", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "CQ1460625", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "8108060-2096-C00/A", "nameEn": "Flexible High Pressure Tube - Refrigerator to Compressor", "nameHe": "צינור לחץ גבוה גמיש - מקרר למדחס", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "8108080-2096-C00/A", "nameEn": "Flexible High Pressure Tube-Compressor to Condenser", "nameHe": "צינור לחץ גבוה גמיש - מדחס למעבה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "CQ1460616", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "3406028-1063/B", "nameEn": "Double Pipe Clamp Cover", "nameHe": "מכסה תפס צינור כפול", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "CQ1460640", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "CQ1460630", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "8108095-2000/D", "nameEn": "Clamp A", "nameHe": "תפס A", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "CQ1460620", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "3406029-1063/B", "nameEn": "Double Pipe Clamp Holder", "nameHe": "מחזיק תפס צינור כפול", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 327,
+      "nameHe": "מכלול ציוד תעלת אוויר של מיזוג אוויר",
+      "nameEn": "Air conditioning duct equipment logic assembly",
+      "diagram": "sub327.png",
+      "pages": "722-723",
+      "parts": [
+        { "sn": 1, "partNumber": "8101151-B90/C", "nameEn": "Foot Air Duct A-Passenger", "nameHe": "תעלת אוויר רגליים A - נוסע", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "8101156-B90/D", "nameEn": "Blowing the driver's foot air duct B", "nameHe": "תעלת אוויר נשיפה לרגלי נהג B", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "8101152-B90/B", "nameEn": "Foot Air Duct A-Passenger", "nameHe": "תעלת אוויר רגליים A - נוסע", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "8101166-B90/C", "nameEn": "Blowing the occupant's foot air duct B", "nameHe": "תעלת אוויר נשיפה לרגלי נוסע B", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "8101141-B90/C", "nameEn": "Left side face blowing", "nameHe": "נשיפה לפנים בצד שמאל", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "8101131-B90/C", "nameEn": "Left side face blowing", "nameHe": "נשיפה לפנים בצד שמאל", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "8101142-B90/C", "nameEn": "Right side blowing/defrosting air duct A", "nameHe": "תעלת אוויר נשיפה/הסרת קרח בצד ימין A", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "8101132-B90/C", "nameEn": "Right side face blowing", "nameHe": "נשיפה לפנים בצד ימין", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "8101121-B90/D", "nameEn": "Central face blowing air duct", "nameHe": "תעלת אוויר נשיפה מרכזית לפנים", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "8101122-B90/C", "nameEn": "Passenger's left side face blowing air duct", "nameHe": "תעלת אוויר נשיפה לפני נוסע בצד שמאל", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "CQ1460616", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "CQ2234213", "nameEn": "Hexagon lobular pan head flange self tapping screws", "nameHe": "בורג", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "CQ32606", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אום", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 14, "partNumber": "8101143-B90/C", "nameEn": "Passenger's right face blowing air duct", "nameHe": "תעלת אוויר נשיפה לפני נוסע בצד ימין", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 15, "partNumber": "CQ2714216", "nameEn": "Cross recessed pan head tapping screws", "nameHe": "בורג", "qty": 4, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 328,
+      "nameHe": "מכלול חימום עצמאי חימום אוויר (תא נהג) (1)",
+      "nameEn": "Air heated independent heating(cab) logic assembly(1)",
+      "diagram": "sub328.png",
+      "pages": "724-725",
+      "parts": [
+        { "sn": 1, "partNumber": "8115505AB90/B", "nameEn": "Heater Assembly", "nameHe": "מכלול מחמם", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "8115611-H63/A", "nameEn": "Style grille", "nameHe": "סבכת אוויר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "CQ2714816F6", "nameEn": "Cross recessed pan head tapping screws", "nameHe": "בורג", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "8115601AB90/B", "nameEn": "Heat-resistant air duct", "nameHe": "תעלת אוויר עמידה בחום", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "8115016AB90/B", "nameEn": "Transition air duct for rear sleeper", "nameHe": "תעלת אוויר מעבר לתא שינה אחורי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "8115052-B90/C", "nameEn": "Driver's side wind channel A", "nameHe": "תעלת אוויר בצד הנהג A", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "8115053-B90/E", "nameEn": "Driver's side wind channel B", "nameHe": "תעלת אוויר בצד הנהג B", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "8115054-B90/D", "nameEn": "Passenger side air duct", "nameHe": "תעלת אוויר בצד הנוסע", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "CQ676100B", "nameEn": "Worm Drive Hose Clamp Type B", "nameHe": "תפס צינור גמיש מסוג B", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "CQ39606", "nameEn": "Hex Flange Nuts", "nameHe": "אום", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "CQ2714213F6", "nameEn": "Cross recessed pan head tapping screws", "nameHe": "בורג", "qty": 6, "availability": "Y", "noteHe": "" },
+        { "sn": 14, "partNumber": "8115611-B90/A", "nameEn": "Style grille", "nameHe": "סבכת אוויר", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 15, "partNumber": "8115612-B82/A", "nameEn": "Air grille", "nameHe": "סבכת אוויר", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 16, "partNumber": "CQ2214216F6", "nameEn": "Cross recessed pan head tapping screw and flat washer assembly", "nameHe": "בורג עם דסקית שטוחה", "qty": 4, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 329,
+      "nameHe": "מכלול חימום עצמאי חימום אוויר (תא נהג) (2)",
+      "nameEn": "Air heated independent heating(cab) logic assembly(2)",
+      "diagram": "sub329.png",
+      "pages": "726-727",
+      "parts": [
+        { "sn": 12, "partNumber": "CQ34006", "nameEn": "Hexagon Nut", "nameHe": "אום", "qty": 6, "availability": "Y", "noteHe": "" },
+        { "sn": 17, "partNumber": "8115631AB90/A", "nameEn": "Air Intake Pipe", "nameHe": "צינור כניסת אוויר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 18, "partNumber": "8115621AB90/A", "nameEn": "exhaust pipe", "nameHe": "צינור פליטה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 19, "partNumber": "8115562-2197/A", "nameEn": "Oil pipe (from fuel filter to fuel pump)", "nameHe": "צינור דלק (ממסנן הדלק למשאבת הדלק)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 20, "partNumber": "CQ67630B", "nameEn": "Worm Drive Hose Clamp Type B", "nameHe": "תפס צינור גמיש מסוג B", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 21, "partNumber": "8115625AB90/A", "nameEn": "Exhaust pipe fixing clamp assembly", "nameHe": "מכלול תפס קיבוע צינור פליטה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 22, "partNumber": "8115598-62U/B", "nameEn": "Right angle soft connection", "nameHe": "חיבור גמיש בזווית ישרה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 23, "partNumber": "8115595AB90/A", "nameEn": "Clamp assembly", "nameHe": "מכלול תפס", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 24, "partNumber": "8115656-B82/A", "nameEn": "Bracket", "nameHe": "תושבת", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 25, "partNumber": "Q68830", "nameEn": "Single tube clamp", "nameHe": "תפס צינור בודד", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 26, "partNumber": "CQ1460616", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 27, "partNumber": "8115627AB90/A", "nameEn": "Exhaust pipe fixing clip", "nameHe": "תפס קיבוע צינור פליטה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 28, "partNumber": "Q68606", "nameEn": "Single tube clamp", "nameHe": "תפס צינור בודד", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 29, "partNumber": "T67427946", "nameEn": "Plastic band", "nameHe": "רצועת פלסטיק", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 330,
+      "nameHe": "מכלול חימום אוויר עצמאי (תא נהג) (3)",
+      "nameEn": "Air heated independent warm air (cab) logic assembly (3)",
+      "diagram": "sub330.png",
+      "pages": "728-729",
+      "parts": [
+        { "sn": 1, "partNumber": "8115805-D04-C00/C", "nameEn": "Independent heating oil tank assembly", "nameHe": "מכלול מיכל דלק חימום עצמאי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "8115595-2262/A", "nameEn": "Clamp assembly", "nameHe": "מכלול תפס", "qty": 9, "availability": "O", "noteHe": "" },
+        { "sn": 3, "partNumber": "8115598-62U/B", "nameEn": "Right angle soft connection", "nameHe": "חיבור גמיש בזווית ישרה", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "8115561-H32/C", "nameEn": "Oil Pipe", "nameHe": "צינור דלק", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 6, "partNumber": "8115566-H43/B", "nameEn": "Oil pipe clamp", "nameHe": "תפס צינור דלק", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "8115575-13A/B", "nameEn": "Fuel Filter Assembly - Independent Warm Air", "nameHe": "מכלול מסנן דלק - חימום עצמאי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 8, "partNumber": "8115596-B82/A", "nameEn": "Standard soft connection", "nameHe": "חיבור גמיש תקני", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "8115585-81U/A", "nameEn": "Oil pump fixing clamp assembly", "nameHe": "מכלול תפס קיבוע משאבת דלק", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "8115580-2262/A", "nameEn": "Oil pump assembly", "nameHe": "מכלול משאבת דלק", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 11, "partNumber": "8115790-H32/A", "nameEn": "Bracket assembly (fixed oil pump)", "nameHe": "מכלול תושבת (קיבוע משאבת דלק)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 12, "partNumber": "CQ1460820F6", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "8115563-J90/A", "nameEn": "Oil pipe (from oil pump to heater)", "nameHe": "צינור דלק (ממשאבת הדלק למחמם)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 14, "partNumber": "8115596-13A/A", "nameEn": "Special soft connection", "nameHe": "חיבור גמיש מיוחד", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 15, "partNumber": "8115659-J90/B", "nameEn": "Fixing Bracket", "nameHe": "תושבת קיבוע", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 331,
+      "nameHe": "מכלול חימום אוויר עצמאי (תא נהג) (4)",
+      "nameEn": "Air heated independent warm air (cab) logic assembly (4)",
+      "diagram": "sub331.png",
+      "pages": "730-731",
+      "parts": [
+        { "sn": 1, "partNumber": "8115750-J90/C", "nameEn": "Bracket welding assembly (independent heating oil tank)", "nameHe": "מכלול ריתוך תושבת (מיכל דלק חימום עצמאי)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "5704249-B90/C", "nameEn": "Air Deflector Hinge Gasket", "nameHe": "אטם ציר מסיט אוויר", "qty": 6, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 3, "partNumber": "5704247-B45/A", "nameEn": "Air Deflector Hinge Gasket", "nameHe": "אטם ציר מסיט אוויר", "qty": 6, "availability": "Y", "noteHe": "פריט מלאי חובה" }
+      ]
+    },
+    {
+      "id": 332,
+      "nameHe": "תת-מכלול מחמם",
+      "nameEn": "Heater sub assembly",
+      "diagram": "sub332.png",
+      "pages": "732-733",
+      "parts": [
+        { "sn": 1, "partNumber": "8115510AB90", "nameEn": "Host shell assembly", "nameHe": "מכלול מעטפת היחידה הראשית", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "8115515DD04", "nameEn": "Fan Assembly", "nameHe": "מכלול מפוח", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 3, "partNumber": "8115533DD04", "nameEn": "Combustion chamber filter screen", "nameHe": "רשת מסנן תא בעירה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "8115520DD04", "nameEn": "Combustion chamber assembly", "nameHe": "מכלול תא בעירה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 5, "partNumber": "8115531DD04", "nameEn": "Temperature sensor clamp spring", "nameHe": "קפיץ תפס חיישן טמפרטורה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 6, "partNumber": "8115518DD04", "nameEn": "heat exchanger", "nameHe": "מחליף חום", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "8115512AB90", "nameEn": "Host ECU", "nameHe": "יחידת בקרה ראשית ECU", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 8, "partNumber": "8115530DD04", "nameEn": "Temperature Sensor Assembly", "nameHe": "מכלול חיישן טמפרטורה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 9, "partNumber": "8115525DD04", "nameEn": "Ceramic ignition plug assembly", "nameHe": "מכלול מצת הצתה קרמי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 10, "partNumber": "8115532AB90", "nameEn": "Host sealing gasket", "nameHe": "אטם היחידה הראשית", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 333,
+      "nameHe": "מכלול חימום עצמאי חימום אוויר (רכב מלא)",
+      "nameEn": "Air heated independent heating(whole vehicle) logic assembly",
+      "diagram": "sub333.png",
+      "pages": "734-735",
+      "parts": [
+        { "sn": 1, "partNumber": "8115595AB90/A", "nameEn": "Clamp assembly", "nameHe": "מכלול תפס", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "8115555-2197/B", "nameEn": "Oil pipe assembly assembly", "nameHe": "מכלול צינור דלק", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": "2.1", "partNumber": "8115570-13A/A", "nameEn": "Oil extraction joint assembly", "nameHe": "מכלול מחבר שאיבת דלק", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": "2.2", "partNumber": "8115561-2262/A", "nameEn": "Oil pipe (from oil inlet to fuel filter)", "nameHe": "צינור דלק (מכניסת הדלק למסנן הדלק)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": "2.3", "partNumber": "8115596-13A/A", "nameEn": "Special soft connection", "nameHe": "חיבור גמיש מיוחד", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": "2.4", "partNumber": "8115595-2262/A", "nameEn": "Clamp assembly", "nameHe": "מכלול תפס", "qty": 9, "availability": "O", "noteHe": "" },
+        { "sn": "2.5", "partNumber": "8115575-13A/B", "nameEn": "Fuel Filter Assembly - Independent Warm Air", "nameHe": "מכלול מסנן דלק - חימום עצמאי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": "2.6", "partNumber": "8115596-B82/A", "nameEn": "Standard soft connection", "nameHe": "חיבור גמיש תקני", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": "2.7", "partNumber": "8115562-2197/A", "nameEn": "Oil pipe (from fuel filter to fuel pump)", "nameHe": "צינור דלק (ממסנן הדלק למשאבת הדלק)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": "2.8", "partNumber": "8115580-2262/A", "nameEn": "Oil pump assembly", "nameHe": "מכלול משאבת דלק", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": "2.9", "partNumber": "8115563-2197/B", "nameEn": "Oil pipe (from oil pump to upper oil pipe)", "nameHe": "צינור דלק (ממשאבת הדלק לצינור הדלק העליון)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 3, "partNumber": "T67427946", "nameEn": "Plastic band", "nameHe": "רצועת פלסטיק", "qty": 7, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ1460835", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "Q40208", "nameEn": "Large Washer", "nameHe": "דסקית גדולה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "CQ34008", "nameEn": "Hexagon Nut", "nameHe": "אום", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "8115585-81U/A", "nameEn": "Oil pump fixing clamp assembly", "nameHe": "מכלול תפס קיבוע משאבת דלק", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 334,
+      "nameHe": "מכלול מתקן מעבה",
+      "nameEn": "Logic assembly of condenser device",
+      "diagram": "sub334.png",
+      "pages": "736-737",
+      "parts": [
+        { "sn": 1, "partNumber": "CQ1460830B", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "8105010-2000-C00/E", "nameEn": "Condenser with storage tank assembly", "nameHe": "מכלול מעבה עם מיכל אגירה", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 3, "partNumber": "CQ1460830", "nameEn": "Assembling Bolt", "nameHe": "בורג", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ31008", "nameEn": "Square nut", "nameHe": "אום מרובע", "qty": 4, "availability": "Y", "noteHe": "" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "order": 3,
+  "id": "urea",
+  "nameHe": "מערכת אוריאה (AdBlue)",
+  "nameEn": "Urea system",
+  "subAssemblies": [
+    {
+      "id": 45,
+      "nameHe": "מיכל אוריאה וצנרת אוריאה (1)",
+      "nameEn": "Urea tank and urea pipeline (1)",
+      "diagram": "sub45.png",
+      "pages": "111-112",
+      "parts": [
+        { "sn": 1, "partNumber": "1160035-71U/F", "nameEn": "AdBlue tank filler cap assembly", "nameHe": "מכלול מכסה פתח מילוי מיכל AdBlue", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "1160100A4116/B", "nameEn": "Urea tank integrated module assembly assembly", "nameHe": "מכלול מודול משולב של מיכל אוריאה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 3, "partNumber": "Q1841440TF37", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 6, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "1160240-2195/A", "nameEn": "Urea heating return pipe assembly", "nameHe": "מכלול צינור החזרה לחימום אוריאה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 5, "partNumber": "1160220-2089/A", "nameEn": "Urea heating inlet pipe assembly (engine to solenoid valve)", "nameHe": "מכלול צינור כניסה לחימום אוריאה (ממנוע אל שסתום סולנואיד)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 6, "partNumber": "1160310A60P/B", "nameEn": "Urea nozzle cooling return pipe assembly", "nameHe": "מכלול צינור החזרה לקירור נחיר אוריאה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "1160315-2195/A", "nameEn": "Cooling inlet pipe (from engine to urea nozzle)", "nameHe": "צינור כניסה לקירור (ממנוע אל נחיר אוריאה)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "1104021-71G/B", "nameEn": "Fuel pipeline fixing bracket", "nameHe": "תושבת קיבוע לצנרת דלק", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "Q1841440F37", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 10, "partNumber": "CQ39614F37", "nameEn": "Hex Flange Nuts", "nameHe": "אומי אוגן משושים", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 11, "partNumber": "1160126-74Q/B", "nameEn": "Urea Tube Bracket", "nameHe": "תושבת צינור אוריאה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 12, "partNumber": "CQ1460820F37", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 13, "partNumber": "1161210-54F-C00/A", "nameEn": "Urea Nozzle Assembly", "nameHe": "מכלול נחיר אוריאה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 14, "partNumber": "Q1840616T30", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 15, "partNumber": "1161219-24P/B", "nameEn": "Urea nozzle heat shield", "nameHe": "מגן חום לנחיר אוריאה", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 46,
+      "nameHe": "מיכל אוריאה וצנרת אוריאה (2)",
+      "nameEn": "Urea tank and urea pipeline (2)",
+      "diagram": "sub46.png",
+      "pages": "113-114",
+      "parts": [
+        { "sn": 4, "partNumber": "1160130-2195/B", "nameEn": "Electric heating urea supply pipe", "nameHe": "צינור הזנת אוריאה בחימום חשמלי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 5, "partNumber": "1160350A2100/B", "nameEn": "Exhaust pipe assembly", "nameHe": "מכלול צינור פליטה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 6, "partNumber": "1160340A2100/B", "nameEn": "Intake Pipe Assembly", "nameHe": "מכלול צינור יניקה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "1160010A4116/B", "nameEn": "Urea tank assembly assembly", "nameHe": "מכלול הרכבת מיכל אוריאה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 8, "partNumber": "1158010A84Q/A", "nameEn": "Compressed gas filter assembly", "nameHe": "מכלול מסנן גז דחוס", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "1158121-2100/A", "nameEn": "Compressed gas filter bracket", "nameHe": "תושבת מסנן גז דחוס", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 10, "partNumber": "Q1840825F37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "CQ32608", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אומי אוגן משושים נועלים", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "1160360A2100/B", "nameEn": "Air intake three-way pipe assembly", "nameHe": "מכלול צינור תלת-דרכי ליניקת אוויר", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 13, "partNumber": "3724390-4101/A", "nameEn": "Urea tank wire harness assembly", "nameHe": "מכלול צרור חוטים של מיכל אוריאה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 14, "partNumber": "3724654-2195/B", "nameEn": "Wire harness bracket", "nameHe": "תושבת צרור חוטים", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 47,
+      "nameHe": "מיכל אוריאה וצנרת אוריאה (3)",
+      "nameEn": "Urea tank and urea pipeline (3)",
+      "diagram": "sub47.png",
+      "pages": "115-116",
+      "parts": [
+        { "sn": 1, "partNumber": "1160221-16H/A", "nameEn": "AdBlue tank upper cover", "nameHe": "מכסה עליון של מיכל AdBlue", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "1160222-71U/C", "nameEn": "Cushion block - AdBlue tank upper cover", "nameHe": "בלוק ריפוד - מכסה עליון של מיכל AdBlue", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "1160014-71U/E", "nameEn": "AdBlue tank upper cover bolt", "nameHe": "בורג מכסה עליון של מיכל AdBlue", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "1160035-71U/F", "nameEn": "AdBlue tank filler cap assembly", "nameHe": "מכלול מכסה פתח מילוי מיכל AdBlue", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "CQ34010", "nameEn": "Hexagon Nut", "nameHe": "אום משושה", "qty": 10, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "1160053-2060/B", "nameEn": "Strap set pin", "nameHe": "פין קיבוע לרצועה", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "CQ21812100F37", "nameEn": "Hexagon socket head cap screws", "nameHe": "ברגי ראש שקע משושה", "qty": 6, "availability": "O", "noteHe": "" },
+        { "sn": 8, "partNumber": "CQ7345925J", "nameEn": "O-ring rubber seal for hydropneumatic", "nameHe": "טבעת O אטם גומי להידרו-פנאומטי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "Q40312", "nameEn": "Spring Washer", "nameHe": "דסקית קפיצית", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "1160020-84Q/D", "nameEn": "Urea tank welding assembly", "nameHe": "מכלול ריתוך מיכל אוריאה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 11, "partNumber": "1160056-71U/C", "nameEn": "Rope - AdBlue tank filler cap", "nameHe": "חבל - מכסה פתח מילוי מיכל AdBlue", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "1160016-71U/C", "nameEn": "O-ring - for AdBlue tank filler port sealing", "nameHe": "טבעת O - לאטימת פתח מילוי מיכל AdBlue", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 14, "partNumber": "Q1840612", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 16, "partNumber": "1160210-2100/C", "nameEn": "Welding assembly of urea tank bracket", "nameHe": "מכלול ריתוך של תושבת מיכל אוריאה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 17, "partNumber": "1160057-2035/B", "nameEn": "Strap nut", "nameHe": "אום רצועה", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 18, "partNumber": "1160053-2035/C", "nameEn": "Strap set pin", "nameHe": "פין קיבוע לרצועה", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 19, "partNumber": "1160203-2050/E", "nameEn": "AdBlue tank bracket backboard", "nameHe": "לוח גב לתושבת מיכל AdBlue", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 20, "partNumber": "1161010-2060-C00/D", "nameEn": "Urea supply module assembly", "nameHe": "מכלול מודול הזנת אוריאה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 21, "partNumber": "Q1841030", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 22, "partNumber": "1160134-2035/B", "nameEn": "Cushion-Urea Tank Band", "nameHe": "ריפוד - חבק מיכל אוריאה", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 23, "partNumber": "1160051-2060/A", "nameEn": "Urea tank strap", "nameHe": "רצועת מיכל אוריאה", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 24, "partNumber": "1157050-11N/D", "nameEn": "AdBlue filter element assembly", "nameHe": "מכלול גלעין מסנן AdBlue", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 25, "partNumber": "3602560-72U-C00/E", "nameEn": "Urea pressure sensor assembly", "nameHe": "מכלול חיישן לחץ אוריאה", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" }
+      ]
+    }
+  ]
+}

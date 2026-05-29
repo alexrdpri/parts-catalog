@@ -1,0 +1,168 @@
+{
+  "order": 10,
+  "id": "rear-axle",
+  "nameHe": "סרן אחורי",
+  "nameEn": "Rear axle",
+  "subAssemblies": [
+    {
+      "id": 99,
+      "nameHe": "מכלול לוגי של בית הסרן האחורי וחצי-הציר",
+      "nameEn": "Rear axle housing and half shaft logic assembly",
+      "diagram": "sub99.png",
+      "pages": "242-243",
+      "parts": [
+        { "sn": 1, "partNumber": "2400010-2197/D-J010", "nameEn": "Rear Axle Assembly", "nameHe": "מכלול סרן אחורי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "2403082-A6T/E", "nameEn": "Rear Axle Right Half-Shaft", "nameHe": "חצי-ציר ימני של הסרן האחורי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 3, "partNumber": "2401015AA9T/A", "nameEn": "Rear axle housing body assembly", "nameHe": "מכלול גוף בית הסרן האחורי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "T905", "nameEn": "Breather Plug", "nameHe": "פקק נשימה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "T62104M", "nameEn": "Hexagon socket cone magnetic screw plug", "nameHe": "פקק בורג מגנטי חרוטי משושה שקוע", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "2401045-A6T/F", "nameEn": "Rear cover assembly", "nameHe": "מכלול מכסה אחורי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "Q61906M", "nameEn": "Cone Plug,Socket Head Cap", "nameHe": "פקק חרוטי, ראש שקע", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "2403081-A6T/E", "nameEn": "Rear Axle Left Half-Shaft", "nameHe": "חצי-ציר שמאלי של הסרן האחורי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 9, "partNumber": "2401052-A9T/E", "nameEn": "Magnet inside axle housing cavity", "nameHe": "מגנט בתוך חלל בית הסרן", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "2919211-2000/D", "nameEn": "Bracket - upper reaction rod connected to bridge", "nameHe": "תושבת - מוט תגובה עליון המחובר לגשר", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 11, "partNumber": "2912417-2001/G", "nameEn": "Lower support plate - left side of rear axle", "nameHe": "לוחית תמיכה תחתונה - צד שמאל של הסרן האחורי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "2912418-2001/E", "nameEn": "Lower support plate - right side of rear axle", "nameHe": "לוחית תמיכה תחתונה - צד ימין של הסרן האחורי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "Q1851650TF2K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "ברגי אוגן משושים גזע עבה (סוג תקני)", "qty": 30, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 100,
+      "nameHe": "מכלול לוגי של מפחית הסרן האחורי",
+      "nameEn": "Rear axle reducer logic assembly",
+      "diagram": "sub100.png",
+      "pages": "244-246",
+      "parts": [
+        { "sn": 1, "partNumber": "2402010A2197/A", "nameEn": "Rear Reducer Assy", "nameHe": "מכלול מפחית אחורי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "2402077-A6A/B", "nameEn": "O ring – driving bevel gear flange", "nameHe": "טבעת O – אוגן גלגל שיניים חרוטי מניע", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 3, "partNumber": "2402066ZA9T/A", "nameEn": "Rear axle input flange", "nameHe": "אוגן כניסה של הסרן האחורי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "2402055-A9T-C00/B", "nameEn": "Driving bevel gear oil seal assembly", "nameHe": "מכלול אטם שמן של גלגל שיניים חרוטי מניע", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 5, "partNumber": "2402060-A9T-C00/A", "nameEn": "Cylindrical Roller Bearing", "nameHe": "מיסב גלילי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 6, "partNumber": "2402081-A0E/B", "nameEn": "Adjusting Gasket - Driving Cone Gear Bear", "nameHe": "אטם כוונון - מיסב גלגל שיניים חרוטי מניע", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "Q1851640TF2K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "ברגי אוגן משושים גזע עבה (סוג תקני)", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "2402049-A9T/N", "nameEn": "Rear axle driving pinion gear bearing seat", "nameHe": "מושב מיסב של גלגל שיניים מניע של הסרן האחורי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 10, "partNumber": "200X2.65-A-N-GB/T 3452.1-2005", "nameEn": "O-ring", "nameHe": "טבעת O", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "2402097-A6T/E", "nameEn": "Driving Gear Bearing Seat Adjusting Gasket", "nameHe": "אטם כוונון של מושב מיסב גלגל שיניים מניע", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 11, "partNumber": "2402098-A6T/C", "nameEn": "Adjusting shim-Drive bevel gear bearing seat t=0.15", "nameHe": "אטם כוונון - מושב מיסב גלגל שיניים חרוטי מניע t=0.15", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 11, "partNumber": "2402099-A6T/C", "nameEn": "Adjusting Washer - Driving Conical Gear Bearing Seat", "nameHe": "דסקית כוונון - מושב מיסב גלגל שיניים חרוטי מניע", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 12, "partNumber": "2402050-A9T-C00/B", "nameEn": "Conical Roller Bearing Assembly", "nameHe": "מכלול מיסב גלילי חרוטי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 13, "partNumber": "2402036DA9T/B", "nameEn": "Rear axle driving bevel gear", "nameHe": "גלגל שיניים חרוטי מניע של הסרן האחורי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 14, "partNumber": "2402075-B4A-C00/C", "nameEn": "Cylindrical roller bearing-Differential assembly", "nameHe": "מיסב גלילי - מכלול דיפרנציאל", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 15, "partNumber": "2402017-A6A/B", "nameEn": "Bolt - for tightening the reducer", "nameHe": "בורג - להידוק המפחית", "qty": 5, "availability": "Y", "noteHe": "" },
+        { "sn": 16, "partNumber": "Q1851640TF2KS", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "ברגי אוגן משושים גזע עבה (סוג תקני)", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 17, "partNumber": "2403071-A9T/E", "nameEn": "Adjusting Ring", "nameHe": "טבעת כוונון", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 17, "partNumber": "2403072-A9T/A", "nameEn": "Lock Plate-Adjustment Ring", "nameHe": "לוחית נעילה - טבעת כוונון", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 17, "partNumber": "2403073-A6T/A", "nameEn": "Locking plate - differential adjustment ring", "nameHe": "לוחית נעילה - טבעת כוונון דיפרנציאל", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 18, "partNumber": "2403074-A9T/D", "nameEn": "Adjusting Ring-Differential Bearing", "nameHe": "טבעת כוונון - מיסב דיפרנציאל", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 19, "partNumber": "2403020A2197BP/A", "nameEn": "Rear differential assembly", "nameHe": "מכלול דיפרנציאל אחורי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 22, "partNumber": "3834050-A0E/F", "nameEn": "Differential Lock Switch Assy", "nameHe": "מכלול מתג נעילת דיפרנציאל", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 23, "partNumber": "CQ61716M", "nameEn": "Hexagon-headed plug", "nameHe": "פקק ראש משושה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 24, "partNumber": "CQ72316", "nameEn": "Washer", "nameHe": "דסקית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 25, "partNumber": "2406035-A9T/A", "nameEn": "End Joint Assembly", "nameHe": "מכלול חיבור קצה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 26, "partNumber": "2406018-A0E/D", "nameEn": "Blot-Fixing Cylinder Cap of Differential Lock", "nameHe": "בורג קיבוע מכסה גליל של נעילת דיפרנציאל", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 27, "partNumber": "2406016-A6T/C", "nameEn": "Cylinderhead", "nameHe": "ראש גליל", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 28, "partNumber": "2406017-A0E/C", "nameEn": "Gasket - Cylinder Cap", "nameHe": "אטם - מכסה גליל", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 29, "partNumber": "2406011-A0E/B", "nameEn": "Cylinder-Differential Lock", "nameHe": "גליל - נעילת דיפרנציאל", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 30, "partNumber": "2406019-B4A/A", "nameEn": "Gasket-Air Cylinder", "nameHe": "אטם - גליל אוויר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 31, "partNumber": "2406013-A0E/E", "nameEn": "Piston-Differential Lock", "nameHe": "בוכנה - נעילת דיפרנציאל", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 32, "partNumber": "2406014-A0E/A", "nameEn": "O-Ring", "nameHe": "טבעת O", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 33, "partNumber": "2406035-A3C/A", "nameEn": "Fork Shaft Assembly", "nameHe": "מכלול גל מזלג", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 34, "partNumber": "2406024-A9T/E", "nameEn": "Shift Fork", "nameHe": "מזלג העברה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 35, "partNumber": "2406032AA6T/B", "nameEn": "Inter-wheel differential lock moving toothed sleeve", "nameHe": "תותב משונן נע של נעילת דיפרנציאל בין-גלגלי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 36, "partNumber": "2406028-A0E/C", "nameEn": "Return Spring-Intershaft Diferential Lock", "nameHe": "קפיץ החזרה - נעילת דיפרנציאל בין-צירית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 37, "partNumber": "2402015-A9T/I", "nameEn": "Rear axle reducer housing assembly", "nameHe": "מכלול בית מפחית של הסרן האחורי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 38, "partNumber": "2402069-A0E/E", "nameEn": "Nut-Drive Bevel Gear Flange", "nameHe": "אום - אוגן גלגל שיניים חרוטי מניע", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 101,
+      "nameHe": "מכלול דיפרנציאל הסרן האחורי",
+      "nameEn": "Rear axle differential assembly",
+      "diagram": "sub101.png",
+      "pages": "247-248",
+      "parts": [
+        { "sn": 1, "partNumber": "2403060-A9T-C00/A", "nameEn": "Conical Roller Bearing Assembly", "nameHe": "מכלול מיסב גלילי חרוטי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 2, "partNumber": "2402037DA6T/E", "nameEn": "Rear axle driven bevel gear", "nameHe": "גלגל שיניים חרוטי מונע של הסרן האחורי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "2403053D1H/C", "nameEn": "Washer-Half Axle Gear", "nameHe": "דסקית - גלגל שיניים חצי-ציר", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 5, "partNumber": "2403051D1HB1/C", "nameEn": "Axle Shaft Gear", "nameHe": "גלגל שיניים של ציר הסרן", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "2403058-A9T/C", "nameEn": "Washer-Planet Gear", "nameHe": "דסקית - גלגל שיניים פלנטרי", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "2403056D1H/D", "nameEn": "Planetary gear", "nameHe": "גלגל שיניים פלנטרי", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "2403061-2197/A", "nameEn": "Cross shaft", "nameHe": "גל צלב", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "2403062-2197/A", "nameEn": "Short Planetary Gear Shaft", "nameHe": "גל קצר של גלגל שיניים פלנטרי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "Q1851845TF2KS", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "ברגי אוגן משושים גזע עבה (סוג תקני)", "qty": 16, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "2403070-A9T-C00/A", "nameEn": "Conical Roller Bearing Assembly", "nameHe": "מכלול מיסב גלילי חרוטי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 13, "partNumber": "2403015FA9T/D", "nameEn": "Differential case assembly (matching)", "nameHe": "מכלול בית דיפרנציאל (תואם)", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 102,
+      "nameHe": "טבור גלגל אחורי ודיסקת בלם",
+      "nameEn": "Rear wheel hub and brake disc",
+      "diagram": "sub102.png",
+      "pages": "249-250",
+      "parts": [
+        { "sn": 1, "partNumber": "3104010-A9T-C00/A", "nameEn": "Rear Hub Assy", "nameHe": "מכלול טבור אחורי", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "10020540", "nameEn": "Wheel bolts", "nameHe": "ברגי גלגל", "qty": 20, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 3, "partNumber": "3103070-828-C00/B", "nameEn": "Wheel nut and washer assembly", "nameHe": "מכלול אום גלגל ודסקית", "qty": 20, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 4, "partNumber": "10045313", "nameEn": "Bearing Assembly - Inner Side (Outer Ring of Bearing)", "nameHe": "מכלול מיסב - צד פנימי (טבעת חיצונית של המיסב)", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 5, "partNumber": "10045314", "nameEn": "Bearing Assembly - Inner Side (Bearing Inner Ring)", "nameHe": "מכלול מיסב - צד פנימי (טבעת פנימית של המיסב)", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 6, "partNumber": "10080114", "nameEn": "Seal, Oil", "nameHe": "אטם שמן", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 7, "partNumber": "10045483", "nameEn": "Bearing Assembly - Outer Side (Outer Ring of Bearing)", "nameHe": "מכלול מיסב - צד חיצוני (טבעת חיצונית של המיסב)", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 8, "partNumber": "10045759", "nameEn": "Bearing Assembly - Outer Side (Inner Ring of Bearing)", "nameHe": "מכלול מיסב - צד חיצוני (טבעת פנימית של המיסב)", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 9, "partNumber": "10031008", "nameEn": "Brake Disc - Camry", "nameHe": "דיסקת בלם - Camry", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 10, "partNumber": "10026080", "nameEn": "ABS ring gear", "nameHe": "גלגל שיניים טבעתי ABS", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 11, "partNumber": "3103081-2100/A", "nameEn": "Wheel bolt decorative cover", "nameHe": "מכסה דקורטיבי לברגי גלגל", "qty": 20, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "3104066-A6T-C00/B", "nameEn": "O-Ring", "nameHe": "טבעת O", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "3104044-A6T/D", "nameEn": "Oil Seal Seat Ring", "nameHe": "טבעת מושב אטם שמן", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 103,
+      "nameHe": "בלם הסרן האחורי",
+      "nameEn": "Rear axle brake",
+      "diagram": "sub103.png",
+      "pages": "251-252",
+      "parts": [
+        { "sn": 1, "partNumber": "3501025-81T/B", "nameEn": "Left front brake caliper assembly", "nameHe": "מכלול קליבר בלם קדמי שמאלי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 1, "partNumber": "3501030-81T/B", "nameEn": "Front right brake caliper assembly", "nameHe": "מכלול קליבר בלם קדמי ימני", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "3530010-1400Z-C00/A", "nameEn": "Spring brake cylinder with connector assembly", "nameHe": "גליל בלם קפיצי עם מכלול מחבר", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 5, "partNumber": "3502881-2001/A", "nameEn": "Rear left brake connecting plate", "nameHe": "לוחית חיבור בלם אחורית שמאלית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "3502882-2001/A", "nameEn": "Rear right brake connecting plate", "nameHe": "לוחית חיבור בלם אחורית ימנית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "3502038-487/B", "nameEn": "Locking bolt for brake bracket", "nameHe": "בורג נעילה לתושבת בלם", "qty": 16, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "3501038-A4S/B", "nameEn": "Lock bolt - rear brake", "nameHe": "בורג נעילה - בלם אחורי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "3501405-81T/A", "nameEn": "Friction pad assembly - front brake caliper", "nameHe": "מכלול רפידת חיכוך - קליבר בלם קדמי", "qty": 4, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 9, "partNumber": "3605385-2000/B", "nameEn": "Left rear sensor harness bracket assembly", "nameHe": "מכלול תושבת צרור חוטים של חיישן אחורי שמאלי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 9, "partNumber": "3605390-2000/C", "nameEn": "Right rear sensor harness bracket assembly", "nameHe": "מכלול תושבת צרור חוטים של חיישן אחורי ימני", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 10, "partNumber": "3724395-79H/A", "nameEn": "Shoe wear alarm transition wire harness assembly", "nameHe": "מכלול צרור חוטים מעבר להתרעת שחיקת רפידה", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 11, "partNumber": "3502015-1400Z/A", "nameEn": "Left rear brake assembly", "nameHe": "מכלול בלם אחורי שמאלי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 11, "partNumber": "3502020-1400Z/A", "nameEn": "R.R. Brake Assy", "nameHe": "מכלול בלם אחורי ימני", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 104,
+      "nameHe": "חיישן מהירות גלגל של הסרן האחורי",
+      "nameEn": "Rear axle wheel speed sensor",
+      "diagram": "sub104.png",
+      "pages": "253-254",
+      "parts": [
+        { "sn": 1, "partNumber": "3605366-1050/B", "nameEn": "Middle rear wheel speed sensor bracket", "nameHe": "תושבת חיישן מהירות גלגל אמצעי-אחורי", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "3550361-6S/C", "nameEn": "Front wheel speed sensor sleeve", "nameHe": "תותב חיישן מהירות גלגל קדמי", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 3, "partNumber": "3550360-6S/F", "nameEn": "Front wheel speed sensor assembly", "nameHe": "מכלול חיישן מהירות גלגל קדמי", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 4, "partNumber": "3605375-2000/B", "nameEn": "Left rear wheel speed sensor wire bracket assembly", "nameHe": "מכלול תושבת חוט של חיישן מהירות גלגל אחורי שמאלי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "3605380-2000/B", "nameEn": "Right rear wheel speed sensor wire bracket assembly", "nameHe": "מכלול תושבת חוט של חיישן מהירות גלגל אחורי ימני", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "3724116-2000-C00/B", "nameEn": "Plastic tie", "nameHe": "אזיקון פלסטיק", "qty": 10, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "CQ1461035", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 6, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 105,
+      "nameHe": "מכלול לוגי של צנרת סרן ההינע",
+      "nameEn": "Drive axle pipeline logic assembly",
+      "diagram": "sub105.png",
+      "pages": "255-256",
+      "parts": [
+        { "sn": 1, "partNumber": "2408205-2005/C", "nameEn": "Air Pipe Assembly", "nameHe": "מכלול צינור אוויר", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    }
+  ]
+}

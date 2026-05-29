@@ -1,0 +1,39 @@
+{
+  "order": 9,
+  "id": "propeller-shaft",
+  "nameHe": "גל הינע",
+  "nameEn": "Propeller shaft",
+  "subAssemblies": [
+    {
+      "id": 97,
+      "nameHe": "גל הינע ומכלול מפרק צלב של הסרן האחורי (1)",
+      "nameEn": "Rear axle drive shaft and universal joint assembly (1)",
+      "diagram": "sub97.png",
+      "pages": "237-238",
+      "parts": [
+        { "sn": 1, "partNumber": "Q1851455TF38K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "ברגי אוגן משושים גזע עבה (סוג תקני)", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "Q32914TF38K", "nameEn": "Type 1 Non-Metalic Insert Hex Lock Nuts", "nameHe": "אומי נעילה משושים עם תוספת לא-מתכתית סוג 1", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "2205010-2001Z/A", "nameEn": "Middle axle transmission shaft and universal joint assembly", "nameHe": "גל תמסורת ומכלול מפרק צלב של הסרן האמצעי", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 98,
+      "nameHe": "גל הינע ומכלול מפרק צלב של הסרן האחורי (2)",
+      "nameEn": "Rear axle drive shaft and universal joint assembly (2)",
+      "diagram": "sub98.png",
+      "pages": "239-240",
+      "parts": [
+        { "sn": 4, "partNumber": "2205010-2001Z/A", "nameEn": "Middle axle transmission shaft and universal joint assembly", "nameHe": "גל תמסורת ומכלול מפרק צלב של הסרן האמצעי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 5, "partNumber": "2205023-2000/D", "nameEn": "Lug fork", "nameHe": "מזלג חיבור", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 6, "partNumber": "2205030B761/C", "nameEn": "Cross Shaft And Needle Bearing Assembly", "nameHe": "מכלול גל צלב ומיסב מחטים", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 7, "partNumber": "2205041-A0M/C", "nameEn": "Circlip", "nameHe": "טבעת קפיצית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "2205042-A0M/C", "nameEn": "Circlip", "nameHe": "טבעת קפיצית", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "2205043-A0M/C", "nameEn": "Circlip", "nameHe": "טבעת קפיצית", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "2205044-A0M/C", "nameEn": "Circlip", "nameHe": "טבעת קפיצית", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "2205046-A0M/C", "nameEn": "Circlip", "nameHe": "טבעת קפיצית", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "2205047-A0M/C", "nameEn": "Circlip", "nameHe": "טבעת קפיצית", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "2205048-A0M/C", "nameEn": "Circlip", "nameHe": "טבעת קפיצית", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    }
+  ]
+}

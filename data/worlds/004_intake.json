@@ -1,0 +1,51 @@
+{
+  "order": 4,
+  "id": "intake",
+  "nameHe": "יניקה",
+  "nameEn": "Intake",
+  "subAssemblies": [
+    {
+      "id": 48,
+      "nameHe": "מכלול לוגי של מערכת היניקה",
+      "nameEn": "Intake system logic assembly",
+      "diagram": "sub48.png",
+      "pages": "118-120",
+      "parts": [
+        { "sn": 1, "partNumber": "1109250-2008-C00/B", "nameEn": "Air Inlet Passage Assembly", "nameHe": "מכלול מעבר כניסת אוויר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "1109225-2000/C", "nameEn": "Air pipe bracket", "nameHe": "תושבת צינור אוויר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "1109220A242/D", "nameEn": "Shock absorber bracket assembly", "nameHe": "מכלול תושבת בולם זעזועים", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ32610F37K", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אומי אוגן משושים נועלים", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "Q40210F37", "nameEn": "Large Washer", "nameHe": "דסקית גדולה", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "1109210-2017/A", "nameEn": "Worm Drive Type Hose Clamp Type Assembly", "nameHe": "מכלול חבק צינור מסוג הנעת תולעת", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "1109260-2017/D", "nameEn": "Connecting hose assembly", "nameHe": "מכלול צינור גמיש מחבר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "1109270-2008/B", "nameEn": "Base assembly", "nameHe": "מכלול בסיס", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "1109276-4182/A", "nameEn": "Bracket", "nameHe": "תושבת", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 11, "partNumber": "1109278A2008/A", "nameEn": "Bracket", "nameHe": "תושבת", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "Q1840816F37", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 4, "availability": "O", "noteHe": "" },
+        { "sn": 13, "partNumber": "Q1840820F37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 14, "partNumber": "CQ1460830", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 15, "partNumber": "1109215-4101/A", "nameEn": "Worm Drive Type Hose Clamp Type Assembly", "nameHe": "מכלול חבק צינור מסוג הנעת תולעת", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 16, "partNumber": "1109291-2008/B", "nameEn": "Connecting Rubber Hose", "nameHe": "צינור גמיש גומי מחבר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 18, "partNumber": "1109010-2008-C00/C", "nameEn": "Air Filter Assembly", "nameHe": "מכלול מסנן אוויר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": "18.1", "partNumber": "1109060-1650-C00/B", "nameEn": "Main Filter Element Assembly", "nameHe": "מכלול גלעין מסנן ראשי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": "18.2", "partNumber": "1109070-1650-C00/A", "nameEn": "Secondary Filter Cartridge Assy", "nameHe": "מכלול מחסנית מסנן משני", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 19, "partNumber": "1109371-2008/A", "nameEn": "Bracket", "nameHe": "תושבת", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 19, "partNumber": "1109372-2008/A", "nameEn": "Bracket", "nameHe": "תושבת", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 20, "partNumber": "CQ1461030", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 21, "partNumber": "Q1841085F37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 22, "partNumber": "CQ32610F37", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אומי אוגן משושים נועלים", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 23, "partNumber": "CQ679205", "nameEn": "Worm driven hose clamp disc spring compensation type", "nameHe": "חבק צינור מונע תולעת מסוג פיצוי קפיץ דיסק", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 24, "partNumber": "1109352A2008/A", "nameEn": "Air filter outlet hose", "nameHe": "צינור גמיש יציאה ממסנן אוויר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 25, "partNumber": "CQ679190", "nameEn": "Worm driven hose clamp disc spring compensation type", "nameHe": "חבק צינור מונע תולעת מסוג פיצוי קפיץ דיסק", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 26, "partNumber": "1109356-2008/C", "nameEn": "Air Intake Pipe", "nameHe": "צינור יניקת אוויר", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 27, "partNumber": "CQ679175", "nameEn": "Worm driven hose clamp disc spring compensation type", "nameHe": "חבק צינור מונע תולעת מסוג פיצוי קפיץ דיסק", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 28, "partNumber": "1109351-2008/E", "nameEn": "Connecting Rubber Hose", "nameHe": "צינור גמיש גומי מחבר", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 29, "partNumber": "CQ679120", "nameEn": "Worm driven hose clamp disc spring compensation type", "nameHe": "חבק צינור מונע תולעת מסוג פיצוי קפיץ דיסק", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 30, "partNumber": "1109368-2008/C", "nameEn": "Heat Insulation Cover", "nameHe": "מכסה בידוד תרמי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 31, "partNumber": "1109367-2008/C", "nameEn": "Fuel pipe clamp", "nameHe": "חבק צינור דלק", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 32, "partNumber": "1109361-2051/A", "nameEn": "Bracket", "nameHe": "תושבת", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 34, "partNumber": "CQ34008", "nameEn": "Hexagon Nut", "nameHe": "אום משושה", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    }
+  ]
+}

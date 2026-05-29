@@ -1,0 +1,70 @@
+{
+  "order": 2,
+  "id": "oil-supply",
+  "nameHe": "מערכת הזנת דלק",
+  "nameEn": "Oil supply car part",
+  "subAssemblies": [
+    {
+      "id": 42,
+      "nameHe": "מיכל דלק וצנרת דלק",
+      "nameEn": "Fuel tank and fuel pipeline",
+      "diagram": "sub42.png",
+      "pages": "104-105",
+      "parts": [
+        { "sn": 1, "partNumber": "1101010A2174-C00/B", "nameEn": "Main fuel tank assembly", "nameHe": "מכלול מיכל דלק ראשי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": "1.1", "partNumber": "1101015A2174-C00/A", "nameEn": "Main fuel tank sub assembly", "nameHe": "תת-מכלול מיכל דלק ראשי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": "1.2", "partNumber": "3806040-905A/A", "nameEn": "Fuel Sensor Assy", "nameHe": "מכלול חיישן דלק", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "6105901-2000/B-SP", "nameEn": "Fuel tank cap with key assembly", "nameHe": "מכלול מכסה מיכל דלק עם מפתח", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "1104301-50A/D", "nameEn": "Intake and exhaust pipe-Fuel tank", "nameHe": "צינור יניקה ופליטה - מיכל דלק", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 4, "partNumber": "3806041-61B/B", "nameEn": "Fuel Sensor Stop Gasket Assy", "nameHe": "מכלול אטם עוצר חיישן דלק", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "1101400-85T/G", "nameEn": "Band and pad assembly", "nameHe": "מכלול חבק וריפוד", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 6, "partNumber": "1101100-951A/A", "nameEn": "Bracket and pad assembly", "nameHe": "מכלול תושבת וריפוד", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "Q18414120T", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "CQ39614", "nameEn": "Hex Flange Nuts", "nameHe": "אומי אוגן משושים", "qty": 5, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "1101137-2007/D", "nameEn": "For connecting cylindrical pins, brackets, and upper ends of straps", "nameHe": "לחיבור פינים גליליים, תושבות וקצוות עליונים של רצועות", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "1101200-2060/C", "nameEn": "Fuel tank bracket and gasket assembly", "nameHe": "מכלול תושבת ואטם מיכל דלק", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 11, "partNumber": "Q1841495T", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "1104127-2000/D", "nameEn": "Fuel line guide bracket", "nameHe": "תושבת הכוונה לקו דלק", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "3724032-50A/B", "nameEn": "Rubber Protection Ring", "nameHe": "טבעת הגנה מגומי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 14, "partNumber": "Q1841430", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 15, "partNumber": "1104120A2174/A", "nameEn": "Oil Inlet Pipe Assembly-The fuel tank to fuel oil strainer", "nameHe": "מכלול צינור כניסת דלק - ממיכל הדלק אל מסנן הדלק", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 16, "partNumber": "3724116-2000-C00/B", "nameEn": "Plastic tie", "nameHe": "אזיקון פלסטיק", "qty": 6, "availability": "Y", "noteHe": "" },
+        { "sn": 17, "partNumber": "1104250A2174/A", "nameEn": "Oil return tube assembly-Fuel tank", "nameHe": "מכלול צינור החזרת דלק - מיכל דלק", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 18, "partNumber": "1104130-2026/E", "nameEn": "Oil Inlet Pipe Assembly-Fuel oil strainer to oil transfer pump", "nameHe": "מכלול צינור כניסת דלק - ממסנן הדלק אל משאבת ההזנה", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 19, "partNumber": "1101138-2007/C", "nameEn": "Bolt bracket", "nameHe": "תושבת בורג", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 20, "partNumber": "1101337-84Q/A", "nameEn": "Cylindrical pins - straps", "nameHe": "פינים גליליים - רצועות", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 43,
+      "nameHe": "דוושת גז",
+      "nameEn": "Accelerator pedal",
+      "diagram": "sub43.png",
+      "pages": "106-107",
+      "parts": [
+        { "sn": 1, "partNumber": "1108010-2076-C00/A", "nameEn": "Accelerator Pedal Assy", "nameHe": "מכלול דוושת גז", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "Q1840835M", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 3, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 44,
+      "nameHe": "מסנן דלק ראשוני",
+      "nameEn": "Fuel preliminary filter",
+      "diagram": "sub44.png",
+      "pages": "108-109",
+      "parts": [
+        { "sn": 1, "partNumber": "1105010D2007/A", "nameEn": "Fuel Filter Assembly", "nameHe": "מכלול מסנן דלק", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": "1.1", "partNumber": "1105050-2007/C", "nameEn": "Fuel filter core assembly", "nameHe": "מכלול גלעין מסנן דלק", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": "1.2", "partNumber": "1105030-2007-C00/C", "nameEn": "Cover assembly", "nameHe": "מכלול מכסה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": "1.3", "partNumber": "1105020D2007/B", "nameEn": "fuel filter base assembly", "nameHe": "מכלול בסיס מסנן דלק", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": "1.4", "partNumber": "1105038-86T/B", "nameEn": "Quick-Plug Connector", "nameHe": "מחבר חיבור מהיר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": "1.5", "partNumber": "1105075-2007/A", "nameEn": "Quick connection joint assembly", "nameHe": "מכלול מחבר חיבור מהיר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": "1.6", "partNumber": "1105150C50A/B", "nameEn": "Water level alarm assembly", "nameHe": "מכלול התרעת מפלס מים", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": "1.7", "partNumber": "1105080-2007/A", "nameEn": "Water collection cup assembly", "nameHe": "מכלול כוס איסוף מים", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": "1.8", "partNumber": "1105210-2007/B", "nameEn": "Tln", "nameHe": "Tln", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "Q1841245TF37", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 4, "availability": "O", "noteHe": "" },
+        { "sn": 3, "partNumber": "CQ39612F37", "nameEn": "Hex Flange Nuts", "nameHe": "אומי אוגן משושים", "qty": 4, "availability": "O", "noteHe": "" }
+      ]
+    }
+  ]
+}

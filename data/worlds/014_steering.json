@@ -1,0 +1,82 @@
+{
+  "order": 14,
+  "id": "steering",
+  "nameHe": "היגוי",
+  "nameEn": "Steering",
+  "subAssemblies": [
+    {
+      "id": 129,
+      "nameHe": "הגה וגלגל שיניים תמסורת היגוי",
+      "nameEn": "Steering wheel and steering transmission gear",
+      "diagram": "sub129.png",
+      "pages": "310-311",
+      "parts": [
+        { "sn": 1, "partNumber": "3402010-2040/B", "nameEn": "Steering wheel assembly", "nameHe": "מכלול הגה", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 2, "partNumber": "3403020-2001/D", "nameEn": "Steering column adjustment mechanism assembly", "nameHe": "מכלול מנגנון כוונון של עמוד היגוי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 3, "partNumber": "CQ1460825", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "3403029-2000/C", "nameEn": "Steering column lower bracket", "nameHe": "תושבת תחתונה של עמוד היגוי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "3403025-2000/E", "nameEn": "Steering column air valve switch assembly", "nameHe": "מכלול מתג שסתום אוויר של עמוד היגוי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "CQ1460820", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "Q2360820F6", "nameEn": "Cross recessed round head combination screw", "nameHe": "בורג משולב ראש עגול עם חריץ צלב", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "3403068-2000/E", "nameEn": "Pressure plate - steering drive shaft dust cover", "nameHe": "לוחית לחץ - מכסה אבק של ציר הינע היגוי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "CQ67680B", "nameEn": "Worm-driven clamp Type B", "nameHe": "תפס מונע תולעת מסוג B", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "3404010-2168/B", "nameEn": "Steering shaft and transmission shaft assembly", "nameHe": "מכלול ציר היגוי וציר תמסורת", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 14, "partNumber": "3403067-2182/A", "nameEn": "Dust cap - steering propeller shaft", "nameHe": "מכסה אבק - ציר הינע היגוי", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 130,
+      "nameHe": "מכלול לוגי של מתג בקרה בהגה",
+      "nameEn": "Steering wheel control switch logic assembly",
+      "diagram": "sub130.png",
+      "pages": "312-313",
+      "parts": [
+        { "sn": 1, "partNumber": "3735110-2000-C00/F", "nameEn": "LH Control Switch Assy of Steering Wheel", "nameHe": "מכלול מתג בקרה שמאלי של ההגה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3735120-2000-C00/F", "nameEn": "RH Control Switch Assy of Steering Wheel", "nameHe": "מכלול מתג בקרה ימני של ההגה", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 131,
+      "nameHe": "מכלול מוט הגה",
+      "nameEn": "Steering tie rod assembly",
+      "diagram": "sub131.png",
+      "pages": "314-315",
+      "parts": [
+        { "sn": 1, "partNumber": "3003010-2096/A", "nameEn": "Steering Drag Link Assembly", "nameHe": "מכלול מוט משיכה של היגוי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3003041-2183/A", "nameEn": "Steering Knuckle Arm", "nameHe": "זרוע פרק היגוי (knuckle)", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 132,
+      "nameHe": "צנרת היגוי כוח",
+      "nameEn": "Power steering line",
+      "diagram": "sub132.png",
+      "pages": "316-317",
+      "parts": [
+        { "sn": 1, "partNumber": "3408030-2000/A", "nameEn": "Power Steering Oil Tank And Tray Assembly", "nameHe": "מכלול מיכל שמן ומגש של היגוי כוח", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": "1.1", "partNumber": "3408015-716/D", "nameEn": "Filter Element With Connector Assy", "nameHe": "מכלול אלמנט סינון עם מחבר", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": "1.2", "partNumber": "3408035-716/A", "nameEn": "Oil tank cover with breathing valve assembly", "nameHe": "מכסה מיכל שמן עם מכלול שסתום נשימה", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 2, "partNumber": "3408021-2000/D", "nameEn": "Bracket - steering oil tank", "nameHe": "תושבת - מיכל שמן היגוי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "Q1851430T", "nameEn": "Hexagon Flange Bolt", "nameHe": "בורג אוגן משושה", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "Q1840820", "nameEn": "Hexagon flange bolt thick rod (standard)", "nameHe": "בורג אוגן משושה מוט עבה (סטנדרטי)", "qty": 6, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "CQ39714", "nameEn": "Hex Flange Nuts", "nameHe": "אומי אוגן משושים", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "Q1841030", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה מוט עבה (סטנדרטי)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "3406011A1066/D", "nameEn": "Oil inlet hose-Oil tank to power steering pump", "nameHe": "צינור כניסת שמן - ממיכל שמן למשאבת היגוי כוח", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 11, "partNumber": "3406030-2182/B", "nameEn": "High-pressure Oil Pipe Assembly", "nameHe": "מכלול צינור שמן בלחץ גבוה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 12, "partNumber": "3406440-2183/B", "nameEn": "Oil Return Pipe Assembly", "nameHe": "מכלול צינור החזרת שמן", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "CQ39608T1", "nameEn": "Hex Flange Nuts", "nameHe": "אומי אוגן משושים", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 14, "partNumber": "3406028-1063/B", "nameEn": "Double Pipe Clamp Cover", "nameHe": "מכסה תפס צינור כפול", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 15, "partNumber": "3406029-1063/B", "nameEn": "Double Pipe Clamp Holder", "nameHe": "מחזיק תפס צינור כפול", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 16, "partNumber": "Q1840850", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה מוט עבה (סטנדרטי)", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 17, "partNumber": "3406111-1066/D", "nameEn": "Bracket", "nameHe": "תושבת", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 18, "partNumber": "Q1841435", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה מוט עבה (סטנדרטי)", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 19, "partNumber": "CQ39614T1", "nameEn": "Hex Flange Nuts", "nameHe": "אומי אוגן משושים", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 22, "partNumber": "CQ39716", "nameEn": "Hex Flange Nuts", "nameHe": "אומי אוגן משושים", "qty": 6, "availability": "Y", "noteHe": "" },
+        { "sn": 23, "partNumber": "3403016A2010/A", "nameEn": "Tray Assembly Of Steering Gear", "nameHe": "מכלול מגש של תיבת היגוי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 24, "partNumber": "3411010A1650-C00/C", "nameEn": "Power Steering Mechanism Assy", "nameHe": "מכלול מנגנון היגוי כוח", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 25, "partNumber": "Q1851680T", "nameEn": "Hexagon Flange Bolt", "nameHe": "בורג אוגן משושה", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 26, "partNumber": "Q1851695T", "nameEn": "Hexagon Flange Bolt", "nameHe": "בורג אוגן משושה", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "order": 13,
+  "id": "front-axle",
+  "nameHe": "סרן קדמי",
+  "nameEn": "Front axle",
+  "subAssemblies": [
+    {
+      "id": 123,
+      "nameHe": "מכלול סרן קדמי",
+      "nameEn": "front axle",
+      "diagram": "sub123.png",
+      "pages": "297-298",
+      "parts": [
+        { "sn": 1, "partNumber": "3000010-P2100/C-J035", "nameEn": "Front axle instantiation assembly", "nameHe": "מכלול סרן קדמי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "3001011AB1Q/B", "nameEn": "Front Axle", "nameHe": "סרן קדמי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "CQ38724", "nameEn": "Hexagon Slotted Flat Nuts", "nameHe": "אומים שטוחים משוננים משושים", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "Q5005045", "nameEn": "Split Pin", "nameHe": "פין שסע", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "3003050-B1Q/B", "nameEn": "Steering Tie Rod Assy", "nameHe": "מכלול מוט הגה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "3501020-81T/A", "nameEn": "Right front brake assembly", "nameHe": "מכלול בלם קדמי ימני", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "3501015-81T/A", "nameEn": "F.L. Brake Assy", "nameHe": "מכלול בלם קדמי שמאלי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "3103010EA1Q-C00/A", "nameEn": "Front Wheel Hub Assy", "nameHe": "מכלול טבור גלגל קדמי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "3550360-6S/F", "nameEn": "Front wheel speed sensor assembly", "nameHe": "מכלול חיישן מהירות גלגל קדמי", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 10, "partNumber": "3550361-6S/C", "nameEn": "Front wheel speed sensor sleeve", "nameHe": "תותב חיישן מהירות גלגל קדמי", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 11, "partNumber": "3550111B1H", "nameEn": "Front wheel speed sensor base", "nameHe": "בסיס חיישן מהירות גלגל קדמי", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" }
+      ]
+    },
+    {
+      "id": 124,
+      "nameHe": "מכלול פרק היגוי (knuckle) - סרן קדמי",
+      "nameEn": "Knuckle assembly - front axle",
+      "diagram": "sub124.png",
+      "pages": "299-300",
+      "parts": [
+        { "sn": 1, "partNumber": "CQ34116", "nameEn": "Hexagon Nut", "nameHe": "אום משושה", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3001036-A0S", "nameEn": "Only Column - Knuckle", "nameHe": "עמוד עצירה - פרק היגוי (knuckle)", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "3001048-B1Q/A", "nameEn": "Main sales cover", "nameHe": "מכסה ציר ראשי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "3001088-B1Q/A", "nameEn": "O-ring", "nameHe": "טבעת O", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 5, "partNumber": "3001091-B1Q/B", "nameEn": "Fasten the screw nut", "nameHe": "אום הידוק", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "3001095-B1Q-C00/B", "nameEn": "spherical plain bearing", "nameHe": "מיסב חלק כדורי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "3001015AB1Q/C", "nameEn": "Left Steering Knuckle Assy", "nameHe": "מכלול פרק היגוי (knuckle) שמאלי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "3001020AB1Q/C", "nameEn": "Right Steering Knuckle Assy", "nameHe": "מכלול פרק היגוי (knuckle) ימני", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "3001034FB1Q/B", "nameEn": "Steering Knuckle Upper Arm", "nameHe": "זרוע עליונה של פרק היגוי (knuckle)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "Q40322", "nameEn": "Spring Washer", "nameHe": "דסקית קפיצית", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "CQ1512290T", "nameEn": "Hexagon Head Bolt", "nameHe": "בורג ראש משושה", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "3001044-B1Q/B", "nameEn": "Knuckle Pin", "nameHe": "פין פרק היגוי (knuckle)", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "3001050-B1Q-C00/B", "nameEn": "King pin oil seal", "nameHe": "אטם שמן של פין מרכזי", "qty": 4, "availability": "O", "noteHe": "" },
+        { "sn": 14, "partNumber": "3001090-B1Q-C00/B", "nameEn": "TAPERED ROLLER BEARING", "nameHe": "מיסב גלילים חרוטי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 15, "partNumber": "3001087-B1Q/A", "nameEn": "O-ring", "nameHe": "טבעת O", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 16, "partNumber": "3001047-B1Q/A", "nameEn": "Main sales cover", "nameHe": "מכסה ציר ראשי", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 125,
+      "nameHe": "טבור גלגל קדמי ודיסקת בלם",
+      "nameEn": "Front wheel hub and brake disc",
+      "diagram": "sub125.png",
+      "pages": "301-302",
+      "parts": [
+        { "sn": 1, "partNumber": "3103010EA1Q-C00/A", "nameEn": "Front Wheel Hub Assy", "nameHe": "מכלול טבור גלגל קדמי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3501871EA1Q-C00/A", "nameEn": "Front brake disc", "nameHe": "דיסקת בלם קדמית", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "3103070-828-C00/B", "nameEn": "Wheel nut and washer assembly", "nameHe": "מכלול אום גלגל ודסקית", "qty": 20, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 4, "partNumber": "3103081-2100/A", "nameEn": "Wheel bolt decorative cover", "nameHe": "מכסה דקורטיבי לבורג גלגל", "qty": 20, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "3103065AA8S-C00/D", "nameEn": "Nave Cover Assy", "nameHe": "מכלול מכסה טבור", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "3001060AA8S-C00/B", "nameEn": "Socket Lock Nut Assy", "nameHe": "מכלול אום נעילה תקע", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 126,
+      "nameHe": "בלם קדמי",
+      "nameEn": "Front brake",
+      "diagram": "sub126.png",
+      "pages": "303-304",
+      "parts": [
+        { "sn": 1, "partNumber": "3501015-81T/A", "nameEn": "F.L. Brake Assy", "nameHe": "מכלול בלם קדמי שמאלי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 1, "partNumber": "3501020-81T/A", "nameEn": "Right front brake assembly", "nameHe": "מכלול בלם קדמי ימני", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "3519015-1610/B", "nameEn": "Brake chamber with connector assembly", "nameHe": "תא בלם עם מכלול מחבר", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 6, "partNumber": "3501037-A7S/A", "nameEn": "Locking Bolt", "nameHe": "בורג נעילה", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "3501038-A1S", "nameEn": "Locking bolt - front brake", "nameHe": "בורג נעילה - בלם קדמי", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "3501405-81T/A", "nameEn": "Friction pad assembly - front brake caliper", "nameHe": "מכלול רפידת חיכוך - קליפר בלם קדמי", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 9, "partNumber": "3501025-81T/B", "nameEn": "Left front brake caliper assembly", "nameHe": "מכלול קליפר בלם קדמי שמאלי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 9, "partNumber": "3501030-81T/B", "nameEn": "Front right brake caliper assembly", "nameHe": "מכלול קליפר בלם קדמי ימני", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 127,
+      "nameHe": "תושבת חיישן מהירות גלגל קדמי",
+      "nameEn": "Front wheel speed sensor bracket",
+      "diagram": "sub127.png",
+      "pages": "305-306",
+      "parts": [
+        { "sn": 1, "partNumber": "3605369-2100/B", "nameEn": "clip", "nameHe": "תפס", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "3605363AB1Q/B", "nameEn": "Left bracket", "nameHe": "תושבת שמאלית", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 3, "partNumber": "3605364AB1Q/B", "nameEn": "Right bracket", "nameHe": "תושבת ימנית", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "Q1840612", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה מוט עבה (סטנדרטי)", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 128,
+      "nameHe": "גלגלים וצמיגים",
+      "nameEn": "Wheels and tyres",
+      "diagram": "sub128.png",
+      "pages": "307-308",
+      "parts": [
+        { "sn": 1, "partNumber": "3101010-P2197/A-J003", "nameEn": "Wheel and Tyre Assembly", "nameHe": "מכלול גלגל וצמיג", "qty": 3, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "3102010-1H/C", "nameEn": "Wheel Cover Assembly", "nameHe": "מכלול מכסה גלגל", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "3101010CP2197/A-J003", "nameEn": "Wheel and Tyre Assembly", "nameHe": "מכלול גלגל וצמיג", "qty": 4, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "3106010-720/E", "nameEn": "Tyre", "nameHe": "צמיג", "qty": 3, "availability": "O", "noteHe": "" },
+        { "sn": 5, "partNumber": "3106010-78C/A", "nameEn": "Tyre", "nameHe": "צמיג", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "3101015-828-C00/E", "nameEn": "Rim Assy", "nameHe": "מכלול חישוק", "qty": 7, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 7, "partNumber": "3845010-2000-C00/B", "nameEn": "Tire pressure sensor assembly", "nameHe": "מכלול חיישן לחץ אוויר", "qty": 7, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 8, "partNumber": "3845011-2000-C00/B", "nameEn": "Tire pressure sensor strap", "nameHe": "רצועת חיישן לחץ אוויר", "qty": 7, "availability": "Y", "noteHe": "פריט מלאי חובה" }
+      ]
+    }
+  ]
+}

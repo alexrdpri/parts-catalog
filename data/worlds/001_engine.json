@@ -1,0 +1,4292 @@
+{
+  "order": 1,
+  "id": "engine",
+  "nameHe": "מנוע",
+  "nameEn": "Engine",
+  "subAssemblies": [
+    {
+      "id": 1,
+      "nameHe": "מבט שמאל וימין של המנוע",
+      "nameEn": "Engine left and right view",
+      "diagram": "sub1.png",
+      "pages": "17-18",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1000410-4116/A-J003",
+          "nameEn": "Engine Assembly",
+          "nameHe": "מכלול מנוע",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nameHe": "תושבת מנוע קדמית",
+      "nameEn": "Engine front suspension",
+      "diagram": "sub2.png",
+      "pages": "19-20",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1001040B2100-C00/B",
+          "nameEn": "Powertrain front suspension bracket cushion assembly",
+          "nameHe": "מכלול כרית תושבת קדמית של מערכת ההנעה",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1001011-M50-02000",
+          "nameEn": "Front suspension bracket",
+          "nameHe": "תושבת מתלה קדמית",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "Q1851865TS",
+          "nameEn": "Hexagon Flange Bolt",
+          "nameHe": "בורג אוגן משושה",
+          "qty": 4,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "Q1841435TS",
+          "nameEn": "Hexagon flange bolt thick rod (standard type)",
+          "nameHe": "בורג אוגן משושה גזע עבה (תקני)",
+          "qty": 8,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "Q1841455F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "Q1841460F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nameHe": "תושבת מנוע אחורית",
+      "nameEn": "Engine rear suspension",
+      "diagram": "sub3.png",
+      "pages": "21-22",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1001060B2100-C00/C",
+          "nameEn": "Powertrain rear suspension bracket cushion assembly",
+          "nameHe": "מכלול כרית תושבת אחורית של מערכת ההנעה",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1001061-2001/E",
+          "nameEn": "Engine left rear mounting bracket",
+          "nameHe": "תושבת עיגון אחורית שמאלית של המנוע",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1001062-2001/D",
+          "nameEn": "Engine right rear suspension bracket",
+          "nameHe": "תושבת מתלה אחורית ימנית של המנוע",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "Q1851875TS",
+          "nameEn": "Hexagon Flange Bolt",
+          "nameHe": "בורג אוגן משושה",
+          "qty": 4,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "Q1841435TS",
+          "nameEn": "Hexagon flange bolt thick rod (standard type)",
+          "nameHe": "בורג אוגן משושה גזע עבה (תקני)",
+          "qty": 8,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "Q1841475T",
+          "nameEn": "Hexagon flange bolt thick rod (standard type)",
+          "nameHe": "בורג אוגן משושה גזע עבה (תקני)",
+          "qty": 4,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 7,
+          "partNumber": "Q1841460T",
+          "nameEn": "Hexagon flange bolt thick rod (standard type)",
+          "nameHe": "בורג אוגן משושה גזע עבה (תקני)",
+          "qty": 4,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "Q1841450T",
+          "nameEn": "Hexagon flange bolt thick rod (standard type)",
+          "nameHe": "בורג אוגן משושה גזע עבה (תקני)",
+          "qty": 4,
+          "availability": "Y",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nameHe": "מכלול גוף הצילינדרים",
+      "nameEn": "Cylinder body assemblies",
+      "diagram": "sub4.png",
+      "pages": "23-25",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1002015-M6S-02051W",
+          "nameEn": "Crankcase Complete Assembly",
+          "nameHe": "מכלול בלוק מנוע (קרטר) שלם",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "1002018-M66-000JY",
+          "nameEn": "Scrape carbon ring",
+          "nameHe": "טבעת גירוד פחמן",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "1002016-M6G-0000Y",
+          "nameEn": "Cylinder Sleeve",
+          "nameHe": "שרוול צילינדר",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 6,
+          "partNumber": "1002017-M50-0000",
+          "nameEn": "Rubber O-Ring Seal",
+          "nameHe": "אטם O-ring גומי",
+          "qty": 12,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 7,
+          "partNumber": "MM600000-PJZW",
+          "nameEn": "Main Bearing",
+          "nameHe": "מיסב ראשי",
+          "qty": 7,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 9,
+          "partNumber": "1002056BM50-000J",
+          "nameEn": "Front oil sealing retainer",
+          "nameHe": "מחזיק אטם שמן קדמי",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 10,
+          "partNumber": "Q1821055F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 9,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "Q1821060F36(HB)",
+          "nameEn": "Hex Flange Bolts - Thin Stem",
+          "nameHe": "ברגי אוגן משושים - גזע דק",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 12,
+          "partNumber": "1002402-M50-000J",
+          "nameEn": "Gasket - Transition joint",
+          "nameHe": "אטם - מחבר מעבר",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 13,
+          "partNumber": "1002401AM66-01613",
+          "nameEn": "Transit Connector",
+          "nameHe": "מחבר מעבר",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 14,
+          "partNumber": "Q1840820F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 15,
+          "partNumber": "Q/XC3455 16PB",
+          "nameEn": "Combination washer",
+          "nameHe": "דסקית משולבת",
+          "qty": 3,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 16,
+          "partNumber": "1003086-58F_A",
+          "nameEn": "Hexagonal head plug M18X1.5",
+          "nameHe": "פקק ראש משושה M18X1.5",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 20,
+          "partNumber": "1160404-51B_D",
+          "nameEn": "Joint (II)-circular water",
+          "nameHe": "מחבר (II) - מעגל מים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 21,
+          "partNumber": "1003107-76F_A",
+          "nameEn": "Hexagon head screw M16X1.5",
+          "nameHe": "בורג ראש משושה M16X1.5",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 22,
+          "partNumber": "Q/XC3455 18PB",
+          "nameEn": "Combination washer",
+          "nameHe": "דסקית משולבת",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 23,
+          "partNumber": "1002200AM50-0000Z",
+          "nameEn": "Piston cooling nozzle assembly",
+          "nameHe": "מכלול נחיר קירור בוכנה",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 24,
+          "partNumber": "1002214-81D_A",
+          "nameEn": "Bolt-Piston cooling jet assy",
+          "nameHe": "בורג - מכלול נחיר קירור בוכנה",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 25,
+          "partNumber": "1002076CM50-000J",
+          "nameEn": "Plate of gear casing cover",
+          "nameHe": "לוחית מכסה בית גלגלי השיניים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 26,
+          "partNumber": "1002036-M50-000J",
+          "nameEn": "Main Bearing Axial",
+          "nameHe": "מיסב ראשי צירי",
+          "qty": 4,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 27,
+          "partNumber": "1002061B2183_A",
+          "nameEn": "Flywheel housing",
+          "nameHe": "בית גלגל תנופה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 28,
+          "partNumber": "1002067-29D_B",
+          "nameEn": "Cover - Flywheel Housing",
+          "nameHe": "מכסה - בית גלגל תנופה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 29,
+          "partNumber": "Q1840762F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 30,
+          "partNumber": "Q18214120F36(HB)",
+          "nameEn": "Hex Flange Bolts - Thin Stem",
+          "nameHe": "ברגי אוגן משושים - גזע דק",
+          "qty": 11,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 31,
+          "partNumber": "Q1201070F36S(HB)",
+          "nameEn": "Stud, Double End Plain",
+          "nameHe": "בורג נעיצה דו-קצותי חלק",
+          "qty": 12,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 32,
+          "partNumber": "Q1841085F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 33,
+          "partNumber": "Q18214110F36(HB)",
+          "nameEn": "Hex Flange Bolts - Thin Stem",
+          "nameHe": "ברגי אוגן משושים - גזע דק",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 34,
+          "partNumber": "1002066-29D_B",
+          "nameEn": "Pointer flywheel housing",
+          "nameHe": "מחוון בית גלגל תנופה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 35,
+          "partNumber": "1002083-81D",
+          "nameEn": "Pre coated cross groove pan head screw M6X6",
+          "nameHe": "בורג ראש עגול חריץ צלב מצופה מראש M6X6",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 36,
+          "partNumber": "1002068-29D_B",
+          "nameEn": "Blockage - flywheel housing",
+          "nameHe": "פקק - בית גלגל תנופה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 37,
+          "partNumber": "Q1840816F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 38,
+          "partNumber": "1002044-M60-0000",
+          "nameEn": "Engine rear suspension ear",
+          "nameHe": "אוזן מתלה אחורי של המנוע",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 39,
+          "partNumber": "Q1841025F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 10,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nameHe": "רכיבי בלוק הצילינדרים",
+      "nameEn": "Cylinder block components",
+      "diagram": "sub5.png",
+      "pages": "26-27",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1002015-M6S-02051W",
+          "nameEn": "Crankcase Complete Assembly",
+          "nameHe": "מכלול בלוק מנוע (קרטר) שלם",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "Q5210814(HB)",
+          "nameEn": "Cylindrical pin",
+          "nameHe": "פין גלילי",
+          "qty": 14,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "Q72240F36(HB)",
+          "nameEn": "Bowl plug",
+          "nameHe": "פקק קערה",
+          "qty": 10,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "Q72232F36(HB)",
+          "nameEn": "Cup Plug Sheet",
+          "nameHe": "פקק כוס",
+          "qty": 3,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1002021-53D",
+          "nameEn": "Lifting bolt",
+          "nameHe": "בורג הרמה",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "1002013A53D",
+          "nameEn": "Main Bearing Bolt",
+          "nameHe": "בורג מיסב ראשי",
+          "qty": 14,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 14,
+          "partNumber": "1002452-M50-21587J",
+          "nameEn": "Screw-in joint - EGR water intake cover",
+          "nameHe": "מחבר מתברג - מכסה כניסת מים EGR",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 15,
+          "partNumber": "1002024-M50-000J",
+          "nameEn": "Cover plate EGR water intake hole",
+          "nameHe": "לוחית מכסה לפתח כניסת מים EGR",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 16,
+          "partNumber": "1002025-M50-000J",
+          "nameEn": "Gasket - EGR water intake hole",
+          "nameHe": "אטם - פתח כניסת מים EGR",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 17,
+          "partNumber": "1002081-2001_B",
+          "nameEn": "Trapezoidal frame",
+          "nameHe": "מסגרת טרפזית",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 18,
+          "partNumber": "1002082AM5B-02001",
+          "nameEn": "Bolt trapezoidal frame",
+          "nameHe": "בורג מסגרת טרפזית",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 19,
+          "partNumber": "Q1841030TF2(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 18,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "nameHe": "מכלול ראש הצילינדרים",
+      "nameEn": "Cylinder head assembly",
+      "diagram": "sub6.png",
+      "pages": "28-30",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1003031AM50-02000",
+          "nameEn": "Cylinder head cover",
+          "nameHe": "מכסה ראש הצילינדרים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 2,
+          "partNumber": "1003038-88F_A",
+          "nameEn": "Sealing ring - oil inlet cap",
+          "nameHe": "טבעת אטימה - מכסה כניסת שמן",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 3,
+          "partNumber": "1003037-29D_B",
+          "nameEn": "Add oil cap",
+          "nameHe": "מכסה מילוי שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 4,
+          "partNumber": "1003058-M65-02018",
+          "nameEn": "Front lifting eye-cylinder",
+          "nameHe": "אוזן הרמה קדמית - ראש צילינדרים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "Q1841025F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 6,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1003064B81D",
+          "nameEn": "Half-moon cover",
+          "nameHe": "מכסה חצי-סהר",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 7,
+          "partNumber": "1003081-81D",
+          "nameEn": "Pre coated hexagonal cone plug 03",
+          "nameHe": "פקק חרוטי משושה מצופה מראש 03",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "1003072-M6G-0000",
+          "nameEn": "Camshaft tile",
+          "nameHe": "מעטפת מיסב גל זיזים עליונה",
+          "qty": 7,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 9,
+          "partNumber": "1003073-M6G-0000",
+          "nameEn": "Camshaft lower tile",
+          "nameHe": "מעטפת מיסב גל זיזים תחתונה",
+          "qty": 7,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "1003041BM50-0000GY",
+          "nameEn": "Cylinder head cover sealing strip",
+          "nameHe": "רצועת אטימה למכסה ראש הצילינדרים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "1003020AM6G-0000R",
+          "nameEn": "Cylinder head gasket assembly",
+          "nameHe": "מכלול אטם ראש הצילינדרים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": "גרסה R"
+        },
+        {
+          "sn": 11,
+          "partNumber": "1003020BM6G-0000Y",
+          "nameEn": "Cylinder head gasket assembly",
+          "nameHe": "מכלול אטם ראש הצילינדרים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": "גרסה Y"
+        },
+        {
+          "sn": 12,
+          "partNumber": "Q72226F36(HB)",
+          "nameEn": "Cup Plug Sheet",
+          "nameHe": "פקק כוס",
+          "qty": 18,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 13,
+          "partNumber": "1003093-81DW",
+          "nameEn": "O-ring seal 16.9×1.83",
+          "nameHe": "אטם O-ring 16.9×1.83",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 14,
+          "partNumber": "1003091A81D",
+          "nameEn": "Camshaft gear sensor cover",
+          "nameHe": "מכסה חיישן גלגל גל הזיזים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 15,
+          "partNumber": "Q1840612F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 16,
+          "partNumber": "1003052A81D",
+          "nameEn": "Gasket - gear chamber cover plate",
+          "nameHe": "אטם - לוחית מכסה תא גלגלי השיניים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 17,
+          "partNumber": "1003051-M60-01607",
+          "nameEn": "Gear cover plate",
+          "nameHe": "לוחית מכסה גלגלי שיניים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 18,
+          "partNumber": "Q/WC3403-1994 8X14",
+          "nameEn": "Copper washer 8X14",
+          "nameHe": "דסקית נחושת 8X14",
+          "qty": 3,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 19,
+          "partNumber": "1003082-81D",
+          "nameEn": "Pre coated bolt M8X25",
+          "nameHe": "בורג מצופה מראש M8X25",
+          "qty": 3,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 20,
+          "partNumber": "Q1840845TF2(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 21,
+          "partNumber": "1003069-81D",
+          "nameEn": "Casing-cover bolt",
+          "nameHe": "בורג בית-מכסה",
+          "qty": 17,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 24,
+          "partNumber": "1003048-M60-0000",
+          "nameEn": "Cylinder head short bolt",
+          "nameHe": "בורג קצר לראש הצילינדרים",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 25,
+          "partNumber": "1003047-M60-0000",
+          "nameEn": "Bolt Cylinderhead",
+          "nameHe": "בורג ראש צילינדרים",
+          "qty": 20,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 26,
+          "partNumber": "MM6G0000BPJGG",
+          "nameEn": "Cylinder Head Assy",
+          "nameHe": "מכלול ראש צילינדרים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "nameHe": "מכלול ראש צילינדרים (תת-מכלול)",
+      "nameEn": "Cylinder head assembly",
+      "diagram": "sub7.png",
+      "pages": "31-32",
+      "parts": [
+        {
+          "sn": 2,
+          "partNumber": "1003018-29DN",
+          "nameEn": "O-ring",
+          "nameHe": "טבעת O",
+          "qty": 6,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1003018C29D",
+          "nameEn": "O-ring",
+          "nameHe": "טבעת O",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1003016-M60-0000",
+          "nameEn": "Fuel injector steel sleeve",
+          "nameHe": "שרוול פלדה למזרק דלק",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1003016-M60-0000J",
+          "nameEn": "Fuel injector steel sleeve",
+          "nameHe": "שרוול פלדה למזרק דלק",
+          "qty": 6,
+          "availability": "O",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 4,
+          "partNumber": "Q72248F36(HB)",
+          "nameEn": "Cup Plug Sheet",
+          "nameHe": "פקק כוס",
+          "qty": 8,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "Q72226F36(HB)",
+          "nameEn": "Cup Plug Sheet",
+          "nameHe": "פקק כוס",
+          "qty": 18,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1003014-M6G-0000A",
+          "nameEn": "Valve guide",
+          "nameHe": "מוביל שסתום",
+          "qty": 24,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1003014-M6G-0000Y",
+          "nameEn": "Valve guide",
+          "nameHe": "מוביל שסתום",
+          "qty": 24,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "1003012-M6G-0000A",
+          "nameEn": "Valve-Seat Insert Intake",
+          "nameHe": "תותב מושב שסתום כניסה",
+          "qty": 12,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "1003012-M6G-0000Y",
+          "nameEn": "Valve-Seat Insert Intake",
+          "nameHe": "תותב מושב שסתום כניסה",
+          "qty": 12,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "1003013-M6G-0000A",
+          "nameEn": "Valve-Seat Insert Exhaust",
+          "nameHe": "תותב מושב שסתום פליטה",
+          "qty": 12,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "1003013-M6G-0000Y",
+          "nameEn": "Valve-Seat Insert Exhaust",
+          "nameHe": "תותב מושב שסתום פליטה",
+          "qty": 12,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "nameHe": "בוכנה ומוט בוכנה",
+      "nameEn": "Piston and connecting rod",
+      "diagram": "sub8.png",
+      "pages": "33-34",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "MM6G0000A-PJHZ",
+          "nameEn": "Piston ring accessories",
+          "nameHe": "אביזרי טבעות בוכנה",
+          "qty": 6,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1004019B81D",
+          "nameEn": "Collar piston pin",
+          "nameHe": "טבעת נעילה לפין בוכנה",
+          "qty": 12,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 3,
+          "partNumber": "1004018-M60-0000",
+          "nameEn": "Pin, Piston",
+          "nameHe": "פין בוכנה",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 4,
+          "partNumber": "1004011-56F_A",
+          "nameEn": "Piston-Eng",
+          "nameHe": "בוכנה",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "1004024-M50-0000",
+          "nameEn": "Bush",
+          "nameHe": "תותב ראש קטן של מוט הבוכנה",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1004020BM50-0000",
+          "nameEn": "Connecting rod assy",
+          "nameHe": "מכלול מוט בוכנה",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 7,
+          "partNumber": "MM660000-PJLW",
+          "nameEn": "CA6DM3-50E6 connecting rod bearing (auxiliary) accessories",
+          "nameHe": "אביזרי מיסב מוט בוכנה CA6DM3-50E6 (משני)",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "1004027-81D",
+          "nameEn": "Conrod Bolt",
+          "nameHe": "בורג מוט בוכנה",
+          "qty": 12,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "1004027-81DB",
+          "nameEn": "Conrod Bolt",
+          "nameHe": "בורג מוט בוכנה",
+          "qty": 12,
+          "availability": "Y",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "nameHe": "מכלול גל ארכובה וגלגל תנופה",
+      "nameEn": "Crankshaft and flywheel assembly",
+      "diagram": "sub9.png",
+      "pages": "35-36",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1005048-M50-0000",
+          "nameEn": "Shock absorber bolt",
+          "nameHe": "בורג בולם רעידות",
+          "qty": 8,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 1,
+          "partNumber": "1005048-M50-0000B",
+          "nameEn": "Shock absorber bolt",
+          "nameHe": "בורג בולם רעידות",
+          "qty": 8,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1005046-M50-0000",
+          "nameEn": "Crankshaft multi-ribbed pulley",
+          "nameHe": "גלגלת רב-חריצית של גל הארכובה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1005190-M60-0000Y",
+          "nameEn": "Silicone oil shock absorber",
+          "nameHe": "בולם רעידות שמן סיליקון",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1005190-M6A-0000H",
+          "nameEn": "Silicone oil shock absorber",
+          "nameHe": "בולם רעידות שמן סיליקון",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "1005050-80F_A-C01",
+          "nameEn": "Front crankshaft oil seal assembly",
+          "nameHe": "מכלול אטם שמן קדמי של גל הארכובה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "1005039-M50-0000",
+          "nameEn": "Lubricating Pump Driving Gear-Crankshaft",
+          "nameHe": "גלגל שיניים מניע למשאבת סיכה - גל ארכובה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1005015-M6G-0000",
+          "nameEn": "Crankshaft with oil pump drive gear assembly",
+          "nameHe": "מכלול גל ארכובה עם גלגל שיניים מניע למשאבת שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 7,
+          "partNumber": "1005037-81D",
+          "nameEn": "Crankshaft Timing Gear",
+          "nameHe": "גלגל שיניים תזמון של גל הארכובה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "1005060-80F_A-C01",
+          "nameEn": "Rear oil seal assembly of crankshaft",
+          "nameHe": "מכלול אטם שמן אחורי של גל הארכובה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 9,
+          "partNumber": "1005124-56F_A-C01",
+          "nameEn": "Rolling bearing 6305",
+          "nameHe": "מיסב גלילים 6305",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "1005122-53D",
+          "nameEn": "Gear Ring-Flywheel",
+          "nameHe": "טבעת שיניים - גלגל תנופה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "1005120-806C_A",
+          "nameEn": "Flywheel with toothed ring assembly",
+          "nameHe": "מכלול גלגל תנופה עם טבעת שיניים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 12,
+          "partNumber": "1005031-29D",
+          "nameEn": "Pin-driving gear and flywheel",
+          "nameHe": "פין - גלגל שיניים מניע וגלגל תנופה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 13,
+          "partNumber": "1005071-M5B-02001",
+          "nameEn": "Flywheel Bolt",
+          "nameHe": "בורג גלגל תנופה",
+          "qty": 12,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 14,
+          "partNumber": "Q1841025F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 12,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "nameHe": "גל זיזים וגלגלי תזמון",
+      "nameEn": "Camshaft and timing gear",
+      "diagram": "sub10.png",
+      "pages": "37-38",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1006016-56F_A",
+          "nameEn": "Camshaft",
+          "nameHe": "גל זיזים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 1,
+          "partNumber": "1006016-56F_A-C02",
+          "nameEn": "Camshaft",
+          "nameHe": "גל זיזים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1006021A81D",
+          "nameEn": "Camshaft Gear",
+          "nameHe": "גלגל שיניים של גל הזיזים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1006017-53D_B",
+          "nameEn": "Bolt-camshaft timing gear",
+          "nameHe": "בורג - גלגל תזמון של גל הזיזים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1006017-53DB",
+          "nameEn": "Bolt-camshaft timing gear",
+          "nameHe": "בורג - גלגל תזמון של גל הזיזים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "Q5210614(HB)",
+          "nameEn": "Cylindrical pin",
+          "nameHe": "פין גלילי",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "Q5210616(HB)",
+          "nameEn": "Cylindrical pin",
+          "nameHe": "פין גלילי",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1006056-81D",
+          "nameEn": "Thrust pad - timing intermediate gear shaft (II)",
+          "nameHe": "דסקית מאמץ - ציר גלגל ביניים לתזמון (II)",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 7,
+          "partNumber": "1006070-81D",
+          "nameEn": "Timing intermediate gear assembly (II)",
+          "nameHe": "מכלול גלגל ביניים לתזמון (II)",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": "7.1",
+          "partNumber": "1006074-81D",
+          "nameEn": "Sleeve - intermediate timing gear",
+          "nameHe": "תותב - גלגל ביניים לתזמון",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "1006057A81D",
+          "nameEn": "Timing intermediate gear shaft (III)",
+          "nameHe": "ציר גלגל ביניים לתזמון (III)",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 9,
+          "partNumber": "Q1840840TF2(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 3,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "1006060-81D",
+          "nameEn": "Timing intermediate gear assembly (I)",
+          "nameHe": "מכלול גלגל ביניים לתזמון (I)",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": "10.1",
+          "partNumber": "1006064-81D",
+          "nameEn": "Sleeve - intermediate timing gear",
+          "nameHe": "תותב - גלגל ביניים לתזמון",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "1006053-81D",
+          "nameEn": "Timing intermedia gear shaft(2)",
+          "nameHe": "ציר גלגל ביניים לתזמון (2)",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 12,
+          "partNumber": "Q218B1040TF2(HB)",
+          "nameEn": "Hexagon socket head cap screws",
+          "nameHe": "ברגי שקע משושה ראש גלילי",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 13,
+          "partNumber": "1006040-81D",
+          "nameEn": "Intermediate overlapping timing gear assembly",
+          "nameHe": "מכלול גלגלי תזמון חופפים אמצעיים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": "13.1",
+          "partNumber": "1006044-81D",
+          "nameEn": "Sleeve - intermediate overlapping timing gear",
+          "nameHe": "תותב - גלגל תזמון חופף אמצעי",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 14,
+          "partNumber": "1006051-81D",
+          "nameEn": "Intermediate overlapping timing gear shaft",
+          "nameHe": "ציר גלגל תזמון חופף אמצעי",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 15,
+          "partNumber": "Q218B1070TF2(HB)",
+          "nameEn": "Hexagon socket head cap screws",
+          "nameHe": "ברגי שקע משושה ראש גלילי",
+          "qty": 5,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 16,
+          "partNumber": "1006047-81D",
+          "nameEn": "Driven gear-air compress pump",
+          "nameHe": "גלגל שיניים מונע - מדחס אוויר",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "nameHe": "רכיבי מנגנון השסתומים",
+      "nameEn": "Valve mechanism components",
+      "diagram": "sub11.png",
+      "pages": "39-41",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1007016-M50-0000",
+          "nameEn": "Valve Exhaust",
+          "nameHe": "שסתום פליטה",
+          "qty": 12,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 2,
+          "partNumber": "1007035B81D",
+          "nameEn": "Valve guide pipe seal",
+          "nameHe": "אטם צינור מוביל שסתום",
+          "qty": 24,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 2,
+          "partNumber": "1007035A81DK",
+          "nameEn": "Valve guide oil seal assembly",
+          "nameHe": "מכלול אטם שמן למוביל שסתום",
+          "qty": 24,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1007021-81D",
+          "nameEn": "Intake Valve Spring",
+          "nameHe": "קפיץ שסתום כניסה",
+          "qty": 24,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 4,
+          "partNumber": "1007023-81D",
+          "nameEn": "Exhaust valve inner spring",
+          "nameHe": "קפיץ פנימי לשסתום פליטה",
+          "qty": 12,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 5,
+          "partNumber": "1007028-81D",
+          "nameEn": "Valve split collet",
+          "nameHe": "חצאי נועל שסתום",
+          "qty": 48,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "1007028-53D",
+          "nameEn": "Valve split collet",
+          "nameHe": "חצאי נועל שסתום",
+          "qty": 48,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1007024-81D",
+          "nameEn": "Retainer, Valve Spring",
+          "nameHe": "מחזיק קפיץ שסתום",
+          "qty": 24,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1007024-81DC",
+          "nameEn": "Retainer, Valve Spring",
+          "nameHe": "מחזיק קפיץ שסתום",
+          "qty": 24,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 7,
+          "partNumber": "1007015A81DZ",
+          "nameEn": "Exhaust valve bridge assembly",
+          "nameHe": "מכלול גשר שסתומי פליטה",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 8,
+          "partNumber": "1007011-M50-0000",
+          "nameEn": "Intake Valve",
+          "nameHe": "שסתום כניסה",
+          "qty": 12,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 9,
+          "partNumber": "1007012A81D",
+          "nameEn": "Intake valve bridge assembly",
+          "nameHe": "מכלול גשר שסתומי כניסה",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 10,
+          "partNumber": "1007100-2100_B",
+          "nameEn": "Components of rocker arm mechanism",
+          "nameHe": "רכיבי מנגנון זרוע ההינע",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "1007226-M50-000Y",
+          "nameEn": "Spring Bar Spacer",
+          "nameHe": "מרווח מוט קפיץ",
+          "qty": 7,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 12,
+          "partNumber": "1007220AM50-000Y",
+          "nameEn": "Spring Bar Assembly",
+          "nameHe": "מכלול מוט קפיץ",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 13,
+          "partNumber": "Q1840816F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 14,
+          "partNumber": "Q1840840F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 5,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 15,
+          "partNumber": "1007163-M50-000Y",
+          "nameEn": "Rockshaft sleeve",
+          "nameHe": "תותב ציר זרוע ההינע",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 16,
+          "partNumber": "1007110-M50-000Y",
+          "nameEn": "Rocker Arm (Intake)",
+          "nameHe": "זרוע הינע (כניסה)",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 17,
+          "partNumber": "1007120BM50-000Y",
+          "nameEn": "Rocker Arm Assembly",
+          "nameHe": "מכלול זרוע הינע",
+          "qty": 6,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 18,
+          "partNumber": "1007210-M50-000Y",
+          "nameEn": "Brake rocker arm assembly",
+          "nameHe": "מכלול זרוע הינע לבלם מנוע",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 19,
+          "partNumber": "1007165-M50-000Y",
+          "nameEn": "Rockshaft assembly (1,2,3 cylinder)",
+          "nameHe": "מכלול ציר זרוע הינע (צילינדרים 1,2,3)",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 20,
+          "partNumber": "Q1841060TF2(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 10,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 21,
+          "partNumber": "Q1841080TF2(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 22,
+          "partNumber": "Q218B0612TF2(HB)",
+          "nameEn": "Hexagon socket cylindrical head bolt",
+          "nameHe": "בורג שקע משושה ראש גלילי",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 23,
+          "partNumber": "1007160-2110_A",
+          "nameEn": "Solenoid Valve Assembly",
+          "nameHe": "מכלול שסתום סולנואיד",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 24,
+          "partNumber": "1007265-2100_C",
+          "nameEn": "Electromagnetic valve seat and pressure relief valve assembly",
+          "nameHe": "מכלול מושב שסתום אלקטרומגנטי ושסתום שחרור לחץ",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 25,
+          "partNumber": "Q/WC3403-1994 8X14",
+          "nameEn": "Copper washer 8X14",
+          "nameHe": "דסקית נחושת 8X14",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 26,
+          "partNumber": "Q617B08F36(HB)",
+          "nameEn": "Hexagon-headed plug",
+          "nameHe": "פקק ראש משושה",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 27,
+          "partNumber": "1007175-M50-000Y",
+          "nameEn": "Rockshaft assembly (4,5,6 cylinder)",
+          "nameHe": "מכלול ציר זרוע הינע (צילינדרים 4,5,6)",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "nameHe": "מכלול סעפות יניקה ופליטה",
+      "nameEn": "Inlet and exhaust pipe assembly",
+      "diagram": "sub12.png",
+      "pages": "42-43",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1008049-53D_B",
+          "nameEn": "Bolt",
+          "nameHe": "בורג קיבוע סעפת פליטה",
+          "qty": 15,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1008048-29D_A",
+          "nameEn": "Exhaust manifold long bolt sleeve",
+          "nameHe": "תותב לבורג ארוך של סעפת הפליטה",
+          "qty": 15,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1008055-56F_A",
+          "nameEn": "Rear section assembly of exhaust manifold",
+          "nameHe": "מכלול מקטע אחורי של סעפת הפליטה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 7,
+          "partNumber": "1008044-56F_A",
+          "nameEn": "Exhaust Manifold Gasket",
+          "nameHe": "אטם סעפת פליטה",
+          "qty": 6,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "Q1840816F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 10,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 9,
+          "partNumber": "1008018-M50-2000",
+          "nameEn": "Intake manifold cover plate",
+          "nameHe": "לוחית מכסה לסעפת היניקה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "1008019A81D",
+          "nameEn": "Pad - intake manifold cover plate",
+          "nameHe": "אטם - לוחית מכסה סעפת יניקה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 11,
+          "partNumber": "1008071-M6G-0000",
+          "nameEn": "Exhaust manifold corrugated pipe V-clamp",
+          "nameHe": "חבק V לצינור הגלי של סעפת הפליטה",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 12,
+          "partNumber": "1008068-M6G-0000",
+          "nameEn": "Exhaust manifold bellows gasket",
+          "nameHe": "אטם מפוח לסעפת הפליטה",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 13,
+          "partNumber": "1008043-56F_A",
+          "nameEn": "Exhaust manifold (middle section)",
+          "nameHe": "סעפת פליטה (מקטע אמצעי)",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 14,
+          "partNumber": "1008026A81D",
+          "nameEn": "Gasket",
+          "nameHe": "אטם",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 15,
+          "partNumber": "1008022-M6G-0000",
+          "nameEn": "Preheater gasket",
+          "nameHe": "אטם מחמם מקדים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 16,
+          "partNumber": "1008024-M6G-0000",
+          "nameEn": "Front section of intake manifold",
+          "nameHe": "מקטע קדמי של סעפת היניקה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 17,
+          "partNumber": "Q1840830F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 18,
+          "partNumber": "8103023-E00-0000",
+          "nameEn": "Hexagonal flange bolt M8X95",
+          "nameHe": "בורג אוגן משושה M8X95",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 19,
+          "partNumber": "1008028-44F_A",
+          "nameEn": "Throttle valve sealing gasket",
+          "nameHe": "אטם שסתום מצערת",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 20,
+          "partNumber": "3603210-44F_A-C02",
+          "nameEn": "Electronic throttle body assembly",
+          "nameHe": "מכלול מצערת אלקטרונית",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 21,
+          "partNumber": "Q1840620F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 22,
+          "partNumber": "1008050-56F_A",
+          "nameEn": "Front section assembly of exhaust manifold",
+          "nameHe": "מכלול מקטע קדמי של סעפת הפליטה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 23,
+          "partNumber": "1008061-56F_A",
+          "nameEn": "Front section of exhaust manifold heat shield",
+          "nameHe": "מקטע קדמי של מגן חום לסעפת הפליטה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 24,
+          "partNumber": "1008062-56F_A",
+          "nameEn": "Middle section of exhaust manifold heat shield",
+          "nameHe": "מקטע אמצעי של מגן חום לסעפת הפליטה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 25,
+          "partNumber": "1008063-M6G-0000",
+          "nameEn": "Rear section of exhaust manifold heat shield",
+          "nameHe": "מקטע אחורי של מגן חום לסעפת הפליטה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "nameHe": "מכלול אגן השמן",
+      "nameEn": "Oil pan component",
+      "diagram": "sub13.png",
+      "pages": "44-45",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1009026-M50-02000",
+          "nameEn": "Turning pad 1 - oil pan",
+          "nameHe": "רפידת כיפוף 1 - אגן שמן",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 1,
+          "partNumber": "1009027-M50-02000",
+          "nameEn": "Turning pad 2 - oil pan",
+          "nameHe": "רפידת כיפוף 2 - אגן שמן",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 2,
+          "partNumber": "1009031-M54-082T",
+          "nameEn": "Seal Gasket, Oil Pan",
+          "nameHe": "אטם אגן שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 3,
+          "partNumber": "1009023-M50-02000",
+          "nameEn": "Plate in the middle 1 - oil pan",
+          "nameHe": "לוחית אמצעית 1 - אגן שמן",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 4,
+          "partNumber": "1009024-M50-02000",
+          "nameEn": "Plate in the middle 2 - oil pan",
+          "nameHe": "לוחית אמצעית 2 - אגן שמן",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 5,
+          "partNumber": "1009095-70N/C",
+          "nameEn": "Dipstick",
+          "nameHe": "מוט מדידת שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 6,
+          "partNumber": "1009075-M54-086GJ",
+          "nameEn": "Oil dipstick tube bracket assembly",
+          "nameHe": "מכלול תושבת צינור מוט השמן",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 7,
+          "partNumber": "Q1840612F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "1009060-M65-070N",
+          "nameEn": "Lower oil dipstick tube assembly",
+          "nameHe": "מכלול צינור תחתון למוט השמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 9,
+          "partNumber": "1009032-M60-0000",
+          "nameEn": "Oil pan bolt M8X25",
+          "nameHe": "בורג אגן שמן M8X25",
+          "qty": 34,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "1009010BM60-0000",
+          "nameEn": "Oil Pan Assy",
+          "nameHe": "מכלול אגן שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 11,
+          "partNumber": "1009022-81D",
+          "nameEn": "Oil drain plug",
+          "nameHe": "פקק ניקוז שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 12,
+          "partNumber": "Q72320(HB)",
+          "nameEn": "Washer, Sealing",
+          "nameHe": "דסקית אטימה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "nameHe": "מוט וצינור מדידת שמן",
+      "nameEn": "Oil dipstick",
+      "diagram": "sub14.png",
+      "pages": "46-47",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1009095-70N/C",
+          "nameEn": "Dipstick",
+          "nameHe": "מוט מדידת שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 2,
+          "partNumber": "1009090-70N/G",
+          "nameEn": "Tube GP - oil scale",
+          "nameHe": "מכלול צינור מוט השמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "Q1840616",
+          "nameEn": "Hexagon flange bolt thick rod (standard type)",
+          "nameHe": "בורג אוגן משושה גזע עבה (תקני)",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "nameHe": "אוסף שמן (מסננת יניקה)",
+      "nameEn": "Oil collector",
+      "diagram": "sub15.png",
+      "pages": "48-49",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "Q32008F36(HB)",
+          "nameEn": "Hex Flange Nuts",
+          "nameHe": "אומי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1010023-81D",
+          "nameEn": "Oil pipe bush",
+          "nameHe": "תותב צינור שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1010012-M65-0000",
+          "nameEn": "Gasket - oil collector",
+          "nameHe": "אטם - אוסף שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 4,
+          "partNumber": "1010010-M65-0000",
+          "nameEn": "Oil Collector Assembly",
+          "nameHe": "מכלול אוסף שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "Q1841035TF2(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "Q1841025F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 7,
+          "partNumber": "1010020-M5B-02001",
+          "nameEn": "Fixing Bracket Assy",
+          "nameHe": "מכלול תושבת קיבוע",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "1010017B81D",
+          "nameEn": "Oil suction bracket",
+          "nameHe": "תושבת יניקת שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 9,
+          "partNumber": "Q1840820F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "Q1840825F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "nameHe": "משאבת שמן",
+      "nameEn": "Oil pump",
+      "diagram": "sub16.png",
+      "pages": "50-51",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1011010-56F",
+          "nameEn": "Oil pump assembly",
+          "nameHe": "מכלול משאבת שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "Q1841060TF2(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "Q1841070TF2(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "1011042-81D",
+          "nameEn": "Seal Ring",
+          "nameHe": "טבעת אטימה",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 5,
+          "partNumber": "1011041-M5B-02001",
+          "nameEn": "Oil Pump Outlet Pipe",
+          "nameHe": "צינור מוצא של משאבת השמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1011052-M5B-02001",
+          "nameEn": "Rubber o-ring",
+          "nameHe": "טבעת O גומי",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 7,
+          "partNumber": "1011051AM5B-02001",
+          "nameEn": "Oil Pump Outlet Pipe Connector",
+          "nameHe": "מחבר צינור מוצא של משאבת השמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "1118073-88F_A",
+          "nameEn": "Nut - Supercharger",
+          "nameHe": "אום - מגדש על (טורבו)",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 9,
+          "partNumber": "Q/WC3403-1994 24X32",
+          "nameEn": "Copper washer 24X32",
+          "nameHe": "דסקית נחושת 24X32",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "Q/WC3410-1994 M24X1.5",
+          "nameEn": "Hexagon socket plug M24X1.5",
+          "nameHe": "פקק שקע משושה M24X1.5",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "nameHe": "מכלול מסנן שמן זרימה-מלאה",
+      "nameEn": "Full flow oil filter assembly",
+      "diagram": "sub17.png",
+      "pages": "52-53",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1012010-M18-054W",
+          "nameEn": "Full-flow lubricating oil filter assembly",
+          "nameHe": "מכלול מסנן שמן סיכה זרימה-מלאה",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 1,
+          "partNumber": "1012010-M18-054WWF",
+          "nameEn": "Full-flow lubricating oil filter assembly",
+          "nameHe": "מכלול מסנן שמן סיכה זרימה-מלאה",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 1,
+          "partNumber": "1012010AM18-054WF",
+          "nameEn": "Full-flow lubricating oil filter assembly",
+          "nameHe": "מכלול מסנן שמן סיכה זרימה-מלאה",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "nameHe": "מצנן שמן",
+      "nameEn": "Oil cooler",
+      "diagram": "sub18.png",
+      "pages": "54-55",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1013012-81D",
+          "nameEn": "Oil cooler body gasket",
+          "nameHe": "אטם גוף מצנן השמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 2,
+          "partNumber": "1013100-56F",
+          "nameEn": "Oil cooler components",
+          "nameHe": "רכיבי מצנן השמן",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "Q1820855F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 11,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "Q18208100F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 3,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "Q1820860F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "Q1820850F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 3,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 7,
+          "partNumber": "Q1820845F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "nameHe": "רכיבי מצנן השמן",
+      "nameEn": "Oil cooler components",
+      "diagram": "sub19.png",
+      "pages": "56-57",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1013011-008DA_A-C01",
+          "nameEn": "Oil cooler body",
+          "nameHe": "גוף מצנן השמן",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1013070-92F",
+          "nameEn": "Oil temperature control valve",
+          "nameHe": "שסתום בקרת טמפרטורת שמן",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 1,
+          "partNumber": "1013011-56F",
+          "nameEn": "Oil cooler body",
+          "nameHe": "גוף מצנן השמן",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "1013010-M54-0000NY",
+          "nameEn": "Oil Cooler Assy",
+          "nameHe": "מכלול מצנן שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 10,
+          "partNumber": "1013010-M54-0000NH",
+          "nameEn": "Oil Cooler Assy",
+          "nameHe": "מכלול מצנן שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "Q1821085F36(HB)",
+          "nameEn": "Hex Flange Bolts - Thin Stem",
+          "nameHe": "ברגי אוגן משושים - גזע דק",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 12,
+          "partNumber": "1013044-M54-082T",
+          "nameEn": "O-ring 47.2x3.4",
+          "nameHe": "טבעת O 47.2x3.4",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 13,
+          "partNumber": "1013039-29D",
+          "nameEn": "Plug",
+          "nameHe": "פקק",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 14,
+          "partNumber": "Q/XC3455 27PB",
+          "nameEn": "Combination washer",
+          "nameHe": "דסקית משולבת",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 16,
+          "partNumber": "1013066-81D",
+          "nameEn": "Seal copper washer",
+          "nameHe": "דסקית נחושת אוטמת",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 17,
+          "partNumber": "1013060-81D",
+          "nameEn": "Pressure-Adjusting Valve Assy",
+          "nameHe": "מכלול שסתום ויסות לחץ",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 18,
+          "partNumber": "1013041A53D",
+          "nameEn": "Connecting bolt",
+          "nameHe": "בורג חיבור",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": "",
+          "partNumber": "1013046-92F",
+          "nameEn": "Installation seat for oil temperature and pressure sensor",
+          "nameHe": "מושב התקנה לחיישן טמפרטורה ולחץ שמן",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": "",
+          "partNumber": "1013069-92F",
+          "nameEn": "Temperature control valve sealing gasket",
+          "nameHe": "אטם שסתום בקרת טמפרטורה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "nameHe": "אוורור בית הארכובה",
+      "nameEn": "Crankcase ventilation",
+      "diagram": "sub20.png",
+      "pages": "58-59",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1014010-80F_A-C01",
+          "nameEn": "Oil-Gas Separator Assembly",
+          "nameHe": "מכלול מפריד שמן-גז",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "Q1840825F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1014037AM60-0000",
+          "nameEn": "Oil and gas separator outlet pipe",
+          "nameHe": "צינור מוצא של מפריד השמן-גז",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "Q67638F36(HB)",
+          "nameEn": "Worm driven hose hoop",
+          "nameHe": "חבק צינור בהינע תולעת",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "Q/XC3455 16PB",
+          "nameEn": "Combination washer",
+          "nameHe": "דסקית משולבת",
+          "qty": 3,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 7,
+          "partNumber": "1014022A32F_B",
+          "nameEn": "Hollow bolt M16X1.5",
+          "nameHe": "בורג חלול M16X1.5",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "Q1840812F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 9,
+          "partNumber": "1014020-M60-0000A",
+          "nameEn": "Oil inlet pipe assembly - oil-gas separator",
+          "nameHe": "מכלול צינור כניסת שמן - מפריד שמן-גז",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "1014038-M60-0000",
+          "nameEn": "Type A screw in connector 12",
+          "nameHe": "מחבר מתברג מסוג A 12",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "1014031-44F_C",
+          "nameEn": "Oil and gas separator inlet pipe",
+          "nameHe": "צינור כניסה של מפריד השמן-גז",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 12,
+          "partNumber": "Q1841040F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 13,
+          "partNumber": "1014025CM60-0000",
+          "nameEn": "Pre separator",
+          "nameHe": "מפריד מקדים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 14,
+          "partNumber": "1014026BM60-0000",
+          "nameEn": "Gasket pre separator",
+          "nameHe": "אטם מפריד מקדים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": "פריט מלאי חובה"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "nameHe": "מסנן שמן צנטריפוגלי",
+      "nameEn": "Centrifugal oil filter",
+      "diagram": "sub21.png",
+      "pages": "60-61",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1017010-91E_B",
+          "nameEn": "Spin-on lubricating oil filter assy",
+          "nameHe": "מכלול מסנן שמן סיכה מסוג spin-on",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": "1.1",
+          "partNumber": "1017015-29D_B",
+          "nameEn": "Rotor assembly",
+          "nameHe": "מכלול רוטור",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 2,
+          "partNumber": "1017022-81D",
+          "nameEn": "Gasket - Spin-on filter assembly",
+          "nameHe": "אטם - מכלול מסנן spin-on",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 6,
+          "partNumber": "Q1840840TF2(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "nameHe": "מכלול גלגלת מותחן",
+      "nameEn": "Tensioning wheel assembly",
+      "diagram": "sub22.png",
+      "pages": "62-63",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1023011-2100_B",
+          "nameEn": "Bracket of front wheel train",
+          "nameHe": "תושבת מערך הגלגלות הקדמי",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "Q1841025F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 5,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1023010-MA0-02100",
+          "nameEn": "Automatic tension wheel assembly",
+          "nameHe": "מכלול גלגלת מותחן אוטומטית",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "1023015-MA0-02100",
+          "nameEn": "Flat Idler Assembly",
+          "nameHe": "מכלול גלגלת ביניים שטוחה",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "1023021-M6G-0721A",
+          "nameEn": "Multi wedge belt",
+          "nameHe": "רצועה רב-חריצית",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "nameHe": "מכלול צנרת דלק לחץ-נמוך",
+      "nameEn": "Low pressure oil pipe assembly",
+      "diagram": "sub23.png",
+      "pages": "64-65",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1104050AM50-000J",
+          "nameEn": "Oil Return Pipe Assembly",
+          "nameHe": "מכלול צינור החזר דלק",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "Q/XC3455 10PB",
+          "nameEn": "Combination washer",
+          "nameHe": "דסקית משולבת",
+          "qty": 8,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1104083-81D_A",
+          "nameEn": "Hollow Bolt",
+          "nameHe": "בורג חלול",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "1104084-81D",
+          "nameEn": "Hinged bolt M16X1.5",
+          "nameHe": "בורג מפרקי M16X1.5",
+          "qty": 4,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1104082-81D",
+          "nameEn": "Hinge bolt M12X1.25",
+          "nameHe": "בורג מפרקי M12X1.25",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "1104070AM50-000J",
+          "nameEn": "Oil Inlet Pipe Assembly",
+          "nameHe": "מכלול צינור כניסת דלק",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "1104070-M50-000JG",
+          "nameEn": "Oil Inlet Pipe Assembly",
+          "nameHe": "מכלול צינור כניסת דלק",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "1104081-81D",
+          "nameEn": "Hinge bolt M10X1",
+          "nameHe": "בורג מפרקי M10X1",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "1104084AM39_A",
+          "nameEn": "Quick-Plug Connector",
+          "nameHe": "מחבר חיבור-מהיר",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 12,
+          "partNumber": "1104040-M6G-0721A",
+          "nameEn": "Oil inlet pipe assembly - diesel filter connected to high-pressure oil pump",
+          "nameHe": "מכלול צינור כניסה - ממסנן הסולר אל משאבת הלחץ הגבוה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 13,
+          "partNumber": "1104030-M6P-0000",
+          "nameEn": "Oil inlet pipe assembly - fine filter connected to fuel pump",
+          "nameHe": "מכלול צינור כניסה - מהמסנן העדין אל משאבת הדלק",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "nameHe": "מכלול צנרת דלק לחץ-גבוה",
+      "nameEn": "High pressure oil pipe assembly",
+      "diagram": "sub24.png",
+      "pages": "66-67",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1129010BM50-0000",
+          "nameEn": "First cylinder high-pressure oil pipe assembly",
+          "nameHe": "מכלול צינור לחץ-גבוה צילינדר ראשון",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1129111-M50-0000",
+          "nameEn": "Block of the high pressure rail assy",
+          "nameHe": "בלוק של מסילת הלחץ הגבוה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "1129110-M50-0000",
+          "nameEn": "High Pressure Common Rail Assy",
+          "nameHe": "מכלול מסילה משותפת לחץ-גבוה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 5,
+          "partNumber": "Q1840840F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 3,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1129080AM50-000J",
+          "nameEn": "High-pressure oil pipe assembly II - high-pressure oil pump to high-pressure oil guide",
+          "nameHe": "מכלול צינור לחץ-גבוה II - ממשאבת הלחץ הגבוה אל מוביל הלחץ הגבוה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 7,
+          "partNumber": "1129090-73D",
+          "nameEn": "High pressure oil pipe clamp assembly 1",
+          "nameHe": "מכלול חבק לצינור לחץ-גבוה 1",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 7,
+          "partNumber": "1129065AM60-0000",
+          "nameEn": "HP oil tubing clamp assembly",
+          "nameHe": "מכלול חבק לצנרת לחץ-גבוה",
+          "qty": 4,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "1129070AM50-000J",
+          "nameEn": "High-pressure oil pipe assembly I - high-pressure oil pump to high-pressure oil guide",
+          "nameHe": "מכלול צינור לחץ-גבוה I - ממשאבת הלחץ הגבוה אל מוביל הלחץ הגבוה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 9,
+          "partNumber": "1129020BM50-0000",
+          "nameEn": "Second cylinder high-pressure oil pipe assembly",
+          "nameHe": "מכלול צינור לחץ-גבוה צילינדר שני",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "1129030BM50-0000",
+          "nameEn": "Third cylinder high-pressure oil pipe assembly",
+          "nameHe": "מכלול צינור לחץ-גבוה צילינדר שלישי",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "1129040BM50-0000",
+          "nameEn": "Fourth cylinder high-pressure oil pipe assembly",
+          "nameHe": "מכלול צינור לחץ-גבוה צילינדר רביעי",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 12,
+          "partNumber": "1129050BM50-0000",
+          "nameEn": "Fifth cylinder high-pressure oil pipe assembly",
+          "nameHe": "מכלול צינור לחץ-גבוה צילינדר חמישי",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 13,
+          "partNumber": "1129060BM50-0000",
+          "nameEn": "Sixth cylinder high-pressure oil pipe assembly",
+          "nameHe": "מכלול צינור לחץ-גבוה צילינדר שישי",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "nameHe": "מכלול משאבת הזרקת דלק",
+      "nameEn": "Fuel injection pump assembly",
+      "diagram": "sub25.png",
+      "pages": "68-69",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1111012-81D",
+          "nameEn": "Pre-glued bolt",
+          "nameHe": "בורג מודבק-מראש",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1111216-81D",
+          "nameEn": "Injection pump gear",
+          "nameHe": "גלגל שיניים של משאבת ההזרקה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1111229-82T_B",
+          "nameEn": "O-shaped rubber sealing ring 155X3.8",
+          "nameHe": "טבעת אטימה גומי O 155X3.8",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "1111228AM50-000J",
+          "nameEn": "Flange - injection drive",
+          "nameHe": "אוגן - הינע ההזרקה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "Q1841040F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 3,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1111011-73D",
+          "nameEn": "O-ring, fuel injector pump",
+          "nameHe": "טבעת O - משאבת מזרק דלק",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 7,
+          "partNumber": "Q1201035F36S(HB)",
+          "nameEn": "Stud, Double End Plain",
+          "nameHe": "בורג נעיצה דו-קצותי חלק",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "1111010-M50-0000",
+          "nameEn": "High pressure jet pump assembly",
+          "nameHe": "מכלול משאבת הזרקה בלחץ גבוה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": "8.1",
+          "partNumber": "1111017-M50-0000",
+          "nameEn": "Oil metering proportional valve",
+          "nameHe": "שסתום מינון יחסי לדלק",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": "8.2",
+          "partNumber": "3602120-59D_A-C01",
+          "nameEn": "Speed sensor",
+          "nameHe": "חיישן מהירות",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 9,
+          "partNumber": "Q32010F36(HB)",
+          "nameEn": "Hex Flange Nuts",
+          "nameHe": "אומי אוגן משושים",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "1104089-630-0000",
+          "nameEn": "Dowel, Pin",
+          "nameHe": "פין מיקום",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "1104088-630-0000",
+          "nameEn": "Sleeve",
+          "nameHe": "תותב",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "nameHe": "מכלול מזרק",
+      "nameEn": "Injector assembly",
+      "diagram": "sub26.png",
+      "pages": "70-71",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1112010-56F_A",
+          "nameEn": "Injector",
+          "nameHe": "מזרק דלק",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1112030-M50-0000",
+          "nameEn": "High pressure connector pipeline assembly",
+          "nameHe": "מכלול צנרת מחבר לחץ-גבוה",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1112031-M6G-0000",
+          "nameEn": "Middle compression nut",
+          "nameHe": "אום הידוק אמצעי",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "1112011-81DF",
+          "nameEn": "Injector pressing plate",
+          "nameHe": "לוחית לחיצה למזרק",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "1112014-81D_B",
+          "nameEn": "Balling Washer",
+          "nameHe": "דסקית כדורית",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1112013-81D",
+          "nameEn": "Injector Pressure Plate Bolt",
+          "nameHe": "בורג לוחית לחיצה למזרק",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 7,
+          "partNumber": "1112306-73D",
+          "nameEn": "Fuel injector sealing gasket",
+          "nameHe": "אטם מזרק דלק",
+          "qty": 6,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "nameHe": "מכלול מסנן דלק",
+      "nameEn": "Fuel filter assembly",
+      "diagram": "sub27.png",
+      "pages": "72-73",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "Q1841030F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1117120-M6R-093N",
+          "nameEn": "Fuel filter Bracket Assembly",
+          "nameHe": "מכלול תושבת מסנן דלק",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "Q1841020F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "1117010AM6R-093N",
+          "nameEn": "Rotary fuel filter assy",
+          "nameHe": "מכלול מסנן דלק מסתובב",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "1117050-M50-02000WF",
+          "nameEn": "Fuel precision filter element assy",
+          "nameHe": "מכלול אלמנט סינון עדין לדלק",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "1117050AM50-02000",
+          "nameEn": "Fuel precision filter element assy",
+          "nameHe": "מכלול אלמנט סינון עדין לדלק",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "nameHe": "מגדש-על (טורבו)",
+      "nameEn": "Turbocharger",
+      "diagram": "sub28.png",
+      "pages": "74-76",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1118010-56F_B-C01",
+          "nameEn": "Kit Turbocharger",
+          "nameHe": "ערכת מגדש-על (טורבו)",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1118071-53D_A",
+          "nameEn": "Hollow Bolt",
+          "nameHe": "בורג חלול",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "Q/XC3455 16PB",
+          "nameEn": "Combination washer",
+          "nameHe": "דסקית משולבת",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "1118060-M65-02018",
+          "nameEn": "Oil-in pipe assembly turbocharger",
+          "nameHe": "מכלול צינור כניסת שמן לטורבו",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 5,
+          "partNumber": "Q1840820F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "1118063-D6_A",
+          "nameEn": "Supercharger Oil Filler Pipe Shim",
+          "nameHe": "טבעת אטם לצינור מילוי שמן של הטורבו",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 7,
+          "partNumber": "1118094-81D_A",
+          "nameEn": "Gasket for oil return pipe of turbocharger",
+          "nameHe": "אטם לצינור החזר שמן של הטורבו",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 9,
+          "partNumber": "1118080-56F_B-C01",
+          "nameEn": "Oil flow pipe turbocharger",
+          "nameHe": "צינור החזר שמן של הטורבו",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "1118083-81D_B",
+          "nameEn": "Press plate - oil flow pipe",
+          "nameHe": "לוחית לחיצה - צינור זרימת שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "Q1840812F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 12,
+          "partNumber": "1118013-56F_A-C01",
+          "nameEn": "Gasket - turbocharger",
+          "nameHe": "אטם - טורבו",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 13,
+          "partNumber": "1118051-53D_A",
+          "nameEn": "Turbocharger double headed screw",
+          "nameHe": "בורג נעיצה דו-קצותי לטורבו",
+          "qty": 4,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 14,
+          "partNumber": "1118014-88F_A",
+          "nameEn": "Sleeve turbocharger",
+          "nameHe": "תותב טורבו",
+          "qty": 4,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 15,
+          "partNumber": "1118073-88F_A",
+          "nameEn": "Nut - Supercharger",
+          "nameHe": "אום - טורבו",
+          "qty": 4,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 16,
+          "partNumber": "1118145-M60-0000N",
+          "nameEn": "Exhaust gas control valve bracket",
+          "nameHe": "תושבת שסתום בקרת גזי פליטה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 17,
+          "partNumber": "3506645-1500_B",
+          "nameEn": "Bent through quick connector assembly nylon tube connection (D10-8)",
+          "nameHe": "מכלול מחבר מהיר כפוף - חיבור צינור ניילון (Φ10-8)",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 18,
+          "partNumber": "Q676B12F36(HB)",
+          "nameEn": "Clamp",
+          "nameHe": "חבק",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 19,
+          "partNumber": "3515055-1500_B",
+          "nameEn": "Transition joint (M16-NG8)",
+          "nameHe": "מחבר מעבר (M16-NG8)",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 20,
+          "partNumber": "1118040-54F_A-C01",
+          "nameEn": "Exhaust gas control valve assembly",
+          "nameHe": "מכלול שסתום בקרת גזי פליטה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 21,
+          "partNumber": "Q1840880F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 3,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 22,
+          "partNumber": "1118070-735A_A",
+          "nameEn": "Exhaust gas bypass control valve intake pipe assembly",
+          "nameHe": "מכלול צינור כניסה לשסתום בקרת מעקף גזי פליטה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": "",
+          "partNumber": "1118011-56F_B",
+          "nameEn": "Rubber hose for turbocharger vent valve",
+          "nameHe": "צינור גומי לשסתום אוורור הטורבו",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": "",
+          "partNumber": "1118031-56F_A",
+          "nameEn": "Heat Insulating Board, Turbocharger",
+          "nameHe": "לוח בידוד חום, טורבו",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "nameHe": "מתג ניקוז מים",
+      "nameEn": "Drain switch",
+      "diagram": "sub29.png",
+      "pages": "77-78",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1305010-81D_A",
+          "nameEn": "Water Drain Switch",
+          "nameHe": "מתג ניקוז מים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1305012-M6K-0000",
+          "nameEn": "Drain Cock Connector",
+          "nameHe": "מחבר ברז ניקוז",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "nameHe": "רכיבי תרמוסטט",
+      "nameEn": "Thermostat components",
+      "diagram": "sub30.png",
+      "pages": "79-80",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1306021-M6S-02070",
+          "nameEn": "Thermostat housing",
+          "nameHe": "בית תרמוסטט",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1306013-M5B-02001",
+          "nameEn": "Thermostat cover",
+          "nameHe": "מכסה תרמוסטט",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "Q1840820F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 6,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "8103023-E00-0000",
+          "nameEn": "Hexagonal flange bolt M8X95",
+          "nameHe": "בורג אוגן משושה M8X95",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "1306010-81D",
+          "nameEn": "Thermostat",
+          "nameHe": "תרמוסטט",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 6,
+          "partNumber": "1306011A29D",
+          "nameEn": "Sealing ring - thermostat",
+          "nameHe": "טבעת אטימה - תרמוסטט",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "nameHe": "משאבת היגוי",
+      "nameEn": "Steering pump",
+      "diagram": "sub31.png",
+      "pages": "81-82",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "Q1841070F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "3407020B2010_B-C00",
+          "nameEn": "Power Steering Pump Assembly",
+          "nameHe": "מכלול משאבת היגוי כוח",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "3407024-26D_C",
+          "nameEn": "Seal gasket - power steering pump",
+          "nameHe": "אטם - משאבת היגוי כוח",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 4,
+          "partNumber": "Q1841025F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "nameHe": "חיישני מערכת הבקרה האלקטרונית",
+      "nameEn": "Electronic control system sensors",
+      "diagram": "sub32.png",
+      "pages": "83-84",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "3602105-44F_A-C01",
+          "nameEn": "Intake pressure and temperature sensor assembly",
+          "nameHe": "מכלול חיישן לחץ וטמפרטורת יניקה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "3602120-82T_A-C01",
+          "nameEn": "Speed sensor",
+          "nameHe": "חיישן מהירות",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 3,
+          "partNumber": "3602155-60D_A-C02",
+          "nameEn": "Temperature Sensor Assembly",
+          "nameHe": "מכלול חיישן טמפרטורה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "3602205-92F_C-C01",
+          "nameEn": "Oil pressure and temperature sensor assembly",
+          "nameHe": "מכלול חיישן לחץ וטמפרטורת שמן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "Q1840616F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "nameHe": "תרמוסטט",
+      "nameEn": "Thermostat",
+      "diagram": "sub33.png",
+      "pages": "85-86",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "Q1840820F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 6,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1160404-88F_A",
+          "nameEn": "Joint (II) - circular water",
+          "nameHe": "מחבר (II) - מעגל מים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "1160404-51B_D",
+          "nameEn": "Joint (II) - circular water",
+          "nameHe": "מחבר (II) - מעגל מים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "1306013-M5B-02001",
+          "nameEn": "Thermostat cover",
+          "nameHe": "מכסה תרמוסטט",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "1306010-81D",
+          "nameEn": "Thermostat",
+          "nameHe": "תרמוסטט",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 5,
+          "partNumber": "1306010-81DF",
+          "nameEn": "Thermostat",
+          "nameHe": "תרמוסטט",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 6,
+          "partNumber": "1306011A29D",
+          "nameEn": "Sealing ring - thermostat",
+          "nameHe": "טבעת אטימה - תרמוסטט",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": "פריט מלאי חובה"
+        },
+        {
+          "sn": 7,
+          "partNumber": "1306021-M6S-02070",
+          "nameEn": "Thermostat housing",
+          "nameHe": "בית תרמוסטט",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "Q618B06F36(HB)",
+          "nameEn": "Hexagon Tapered Plug",
+          "nameHe": "פקק חרוטי משושה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 9,
+          "partNumber": "1306063-M5B-02001",
+          "nameEn": "Bolt - thermostat",
+          "nameHe": "בורג - תרמוסטט",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "1306062-81D",
+          "nameEn": "Bolt thermostat",
+          "nameHe": "בורג תרמוסטט",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "1306043-M54-082T",
+          "nameEn": "O-ring rubber seal 45.8X5.3",
+          "nameHe": "טבעת אטימה גומי O 45.8X5.3",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 12,
+          "partNumber": "1306023-53D",
+          "nameEn": "Intermediate connecting pipe - Thermostat seat and cylinder head",
+          "nameHe": "צינור חיבור אמצעי - מושב התרמוסטט וראש הצילינדרים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 13,
+          "partNumber": "1002401AM66-01613",
+          "nameEn": "Transit Connector",
+          "nameHe": "מחבר מעבר",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 14,
+          "partNumber": "1306042-M54-082T",
+          "nameEn": "O-type rubber seal ring 39.2X3.55",
+          "nameHe": "טבעת אטימה גומי O 39.2X3.55",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 15,
+          "partNumber": "1160401-82T_C",
+          "nameEn": "Urea water return connector",
+          "nameHe": "מחבר החזר מי-אוריאה",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "nameHe": "משאבת מים",
+      "nameEn": "Water pump",
+      "diagram": "sub34.png",
+      "pages": "87-88",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "1307010BM50-091R",
+          "nameEn": "Water Pump Assembly",
+          "nameHe": "מכלול משאבת מים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1109023-625-2100",
+          "nameEn": "Bolt M10X105",
+          "nameHe": "בורג M10X105",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "Q1841070F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "1307046-M50-0000",
+          "nameEn": "Water pump bracket",
+          "nameHe": "תושבת משאבת מים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 9,
+          "partNumber": "Q1841025F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "nameHe": "מדחס אוויר",
+      "nameEn": "Air compressor",
+      "diagram": "sub35.png",
+      "pages": "89-90",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "3509286BM66-02008",
+          "nameEn": "Air compressor intake pipe",
+          "nameHe": "צינור יניקה למדחס האוויר",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "1104084-81D",
+          "nameEn": "Hinged bolt M16X1.5",
+          "nameHe": "בורג מפרקי M16X1.5",
+          "qty": 4,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "Q/WC3403-1994 10X16",
+          "nameEn": "Copper washer 10X16",
+          "nameHe": "דסקית נחושת 10X16",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "3509020AM50-01306",
+          "nameEn": "Return pipe assembly of air compressor pump",
+          "nameHe": "מכלול צינור החזר של משאבת מדחס האוויר",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "3509061AM50-02000",
+          "nameEn": "Screw in connector - air pump outlet pipe",
+          "nameHe": "מחבר מתברג - צינור מוצא של משאבת האוויר",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 6,
+          "partNumber": "3509010BM65-073N",
+          "nameEn": "Air compressor assembly",
+          "nameHe": "מכלול מדחס אוויר",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 7,
+          "partNumber": "Q/XC3451.1-2002 M12X1.5",
+          "nameEn": "Hinge bolt M12X1.5",
+          "nameHe": "בורג מפרקי M12X1.5",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "Q/WC3403-1994 12X18",
+          "nameEn": "Copper washer 12X18",
+          "nameHe": "דסקית נחושת 12X18",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 9,
+          "partNumber": "3509220-2006_A",
+          "nameEn": "Energy saving steel pipe with pipe clamp assembly for air compressor",
+          "nameHe": "צינור פלדה חוסך-אנרגיה עם מכלול חבק למדחס האוויר",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "3509030CM5B-21301J",
+          "nameEn": "Air compressor pump inlet pipe assembly",
+          "nameHe": "מכלול צינור כניסה למשאבת מדחס האוויר",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "Q/WC3403-1994 18X24",
+          "nameEn": "Copper washer 18X24",
+          "nameHe": "דסקית נחושת 18X24",
+          "qty": 3,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 12,
+          "partNumber": "3509053-81D",
+          "nameEn": "Hinge bolt M10X1.5",
+          "nameHe": "בורג מפרקי M10X1.5",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 13,
+          "partNumber": "3509050AM5B-21301J",
+          "nameEn": "Lubricating oil inlet pipe assembly - air compressor pump",
+          "nameHe": "מכלול צינור כניסת שמן סיכה - משאבת מדחס האוויר",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 14,
+          "partNumber": "3509284AM65-073N",
+          "nameEn": "Air compressor intake hose",
+          "nameHe": "צינור גמיש ליניקת מדחס האוויר",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 15,
+          "partNumber": "Q1840810F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "nameHe": "יחידת בקרת מנוע (ECU)",
+      "nameEn": "Engine control unit",
+      "diagram": "sub36.png",
+      "pages": "91-92",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "Q1840650TF2(HB)",
+          "nameEn": "Hexagon head flange bolts",
+          "nameHe": "ברגי אוגן ראש משושה",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "Q402B08F36(HB)",
+          "nameEn": "Large Washer",
+          "nameHe": "דסקית גדולה",
+          "qty": 4,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "3601115-32F_C",
+          "nameEn": "Engine ECU",
+          "nameHe": "יחידת בקרת מנוע (ECU)",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": "פריט מלאי חובה"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "nameHe": "אלטרנטור",
+      "nameEn": "Alternator",
+      "diagram": "sub37.png",
+      "pages": "93-94",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "3701327-M50-02000",
+          "nameEn": "Bolt - for fastening AC generator",
+          "nameHe": "בורג - לקיבוע האלטרנטור",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "3701010-2183_B-C01",
+          "nameEn": "Generator Assembly",
+          "nameHe": "מכלול אלטרנטור",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "Q32010F36(HB)",
+          "nameEn": "Hex Flange Nuts",
+          "nameHe": "אומי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "3724185H44F_B",
+          "nameEn": "Wire harness assembly - starter generator",
+          "nameHe": "מכלול צרור חוטים - מתנע/אלטרנטור",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "nameHe": "מכלול מתנע",
+      "nameEn": "Starter assembly",
+      "diagram": "sub38.png",
+      "pages": "95-96",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "3708010-2183_B-C01",
+          "nameEn": "Starter assembly",
+          "nameHe": "מכלול מתנע",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "Q1841435F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "Q32014F36(HB)",
+          "nameEn": "Hex Flange Nuts",
+          "nameHe": "אומי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "Q1841455F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "Q1841440F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "nameHe": "מחמם אוויר",
+      "nameEn": "Air heater",
+      "diagram": "sub39.png",
+      "pages": "97-98",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "3750010AM6G-0000",
+          "nameEn": "Air heater intake connection assembly",
+          "nameHe": "מכלול חיבור יניקה למחמם האוויר",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "Q32008F36(HB)",
+          "nameEn": "Hex Flange Nuts",
+          "nameHe": "אומי אוגן משושים",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "Q1840870F36(HB)",
+          "nameEn": "Hexagon flange bolts",
+          "nameHe": "ברגי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "3750029-M6G-0000",
+          "nameEn": "Bolt M8X120",
+          "nameHe": "בורג M8X120",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "nameHe": "מדחס מיזוג אוויר",
+      "nameEn": "Cold air compressor",
+      "diagram": "sub40.png",
+      "pages": "99-100",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "3701327-53D",
+          "nameEn": "Bolt - for fastening AC generator",
+          "nameHe": "בורג - לקיבוע מדחס המיזוג",
+          "qty": 2,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "8103020-1066_D-C01",
+          "nameEn": "Air conditioning compressor assembly",
+          "nameHe": "מכלול מדחס מיזוג אוויר",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 3,
+          "partNumber": "Q32010F36(HB)",
+          "nameEn": "Hex Flange Nuts",
+          "nameHe": "אומי אוגן משושים",
+          "qty": 2,
+          "availability": "O",
+          "noteHe": ""
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "nameHe": "צרור חוטים של המנוע",
+      "nameEn": "Engine wire harness",
+      "diagram": "sub41.png",
+      "pages": "101-102",
+      "parts": [
+        {
+          "sn": 1,
+          "partNumber": "3724027BM60-0000",
+          "nameEn": "Engine wiring harness bracket 7",
+          "nameHe": "תושבת צרור חוטים של המנוע 7",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 2,
+          "partNumber": "3724030DM50-02000Y",
+          "nameEn": "Injector harness assembly",
+          "nameHe": "מכלול צרור חוטים למזרקים",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": "פריט מלאי לבחירה"
+        },
+        {
+          "sn": 3,
+          "partNumber": "3724410B92F_B",
+          "nameEn": "Engine wiring harness assembly",
+          "nameHe": "מכלול צרור חוטים של המנוע",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 4,
+          "partNumber": "3724110AM60-0000",
+          "nameEn": "Crankshaft position sensor bracket assembly",
+          "nameHe": "מכלול תושבת חיישן מיקום גל הארכובה",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 5,
+          "partNumber": "3724411-M6G-0000",
+          "nameEn": "Engine harness bracket 1",
+          "nameHe": "תושבת צרור חוטים של המנוע 1",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 8,
+          "partNumber": "3724411EM60-0000",
+          "nameEn": "Engine harness bracket 1",
+          "nameHe": "תושבת צרור חוטים של המנוע 1",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 9,
+          "partNumber": "3724415H44F_B",
+          "nameEn": "Engine wiring harness bracket assembly",
+          "nameHe": "מכלול תושבת צרור חוטים של המנוע",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 10,
+          "partNumber": "3724417-52F_D",
+          "nameEn": "Engine wiring harness bracket",
+          "nameHe": "תושבת צרור חוטים של המנוע",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 11,
+          "partNumber": "3724415-M60-0000",
+          "nameEn": "Engine wiring harness bracket assembly",
+          "nameHe": "מכלול תושבת צרור חוטים של המנוע",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 12,
+          "partNumber": "3724416AM6G-0000",
+          "nameEn": "Engine wiring harness bracket 6",
+          "nameHe": "תושבת צרור חוטים של המנוע 6",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 14,
+          "partNumber": "3724449-M60-0000",
+          "nameEn": "Engine wiring harness bracket 9",
+          "nameHe": "תושבת צרור חוטים של המנוע 9",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        },
+        {
+          "sn": 14,
+          "partNumber": "3724419-M6G-0000",
+          "nameEn": "Engine wiring harness bracket 9",
+          "nameHe": "תושבת צרור חוטים של המנוע 9",
+          "qty": 1,
+          "availability": "O",
+          "noteHe": ""
+        },
+        {
+          "sn": 15,
+          "partNumber": "3724545CM60-0000",
+          "nameEn": "Nitrogen and oxygen sensor bracket assembly",
+          "nameHe": "מכלול תושבת חיישן חנקן-חמצן",
+          "qty": 1,
+          "availability": "Y",
+          "noteHe": ""
+        }
+      ]
+    }
+  ]
+}

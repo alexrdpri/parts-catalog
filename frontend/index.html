@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>קטלוג חלפים | FAW Jiefang CA4180P77K25E6</title>
+  <link rel="icon" type="image/jpeg" href="logo.jpg" />
+  <link rel="apple-touch-icon" href="logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===== Top bar ===== -->
+  <header class="topbar">
+    <div class="brand">
+      <img class="brand-logo" src="logo.jpg" alt="Horizon" />
+      <div class="brand-text">
+        <span class="brand-title">קטלוג חלפים אלקטרוני</span>
+        <span class="brand-sub">FAW Jiefang · CA4180P77K25E6</span>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/></svg>
+      <input id="search" type="search" placeholder="חיפוש מק&quot;ט או שם חלק…" autocomplete="off" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+
+    <div class="sync-ctl">
+      <button id="sync-btn" class="sync-btn" title="רענון נתונים מול מערכת Priority">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v5h-5"/></svg>
+        <span>רענון נתונים</span>
+      </button>
+      <span id="last-sync" class="last-sync"></span>
+    </div>
+    <div class="vehicle-chip" id="vehicle-chip">טוען…</div>
+    <div id="user-chip" class="user-chip" hidden>
+      <span id="user-name"></span>
+      <button id="logout-btn" title="התנתק">יציאה</button>
+    </div>
+  </header>
+
+  <!-- Login overlay -->
+  <div id="login-overlay" class="login-overlay" hidden>
+    <form id="login-form" class="login-card" autocomplete="off">
+      <img class="login-logo" src="logo.jpg" alt="Horizon" />
+      <h1>קטלוג חלפים אלקטרוני</h1>
+      <p class="login-sub">התחברות למערכת</p>
+      <label class="login-field">
+        <span>שם משתמש</span>
+        <input id="login-user" type="text" autocomplete="username" required />
+      </label>
+      <label class="login-field">
+        <span>סיסמה</span>
+        <input id="login-pass" type="password" autocomplete="current-password" required />
+      </label>
+      <button id="login-submit" type="submit" class="login-btn">התחבר</button>
+      <div id="login-msg" class="login-msg"></div>
+    </form>
+  </div>
+
+  <div class="layout">
+    <!-- ===== Sidebar: worlds ===== -->
+    <aside class="sidebar">
+      <div class="areas">
+        <div class="menu-title">תפריט</div>
+        <button class="area-btn active" data-area="catalog">
+          <span class="area-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg></span>
+          <span>קטלוג חלפים</span>
+        </button>
+        <button class="area-btn" data-area="order">
+          <span class="area-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M2.5 3.5h2l2.2 11a1.4 1.4 0 0 0 1.4 1.1h8a1.4 1.4 0 0 0 1.4-1.1L20 7.5H6"/></svg></span>
+          <span>עגלת קניות</span>
+          <span class="order-badge" id="order-badge" hidden>0</span>
+        </button>
+        <button class="area-btn" data-area="orders">
+          <span class="area-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 9h6M9 13h6M9 17h4"/></svg></span>
+          <span>פרטים על הזמנות</span>
+        </button>
+      </div>
+      <div id="worlds-section" class="worlds-section">
+        <div class="worlds-title">מכלולי אב</div>
+        <nav id="worlds" class="worlds"></nav>
+      </div>
+      <div class="sidebar-foot">
+        <div class="legend-title">מקרא זמינות</div>
+        <div class="legend"><span class="badge badge-Y">Y</span> זמין</div>
+        <div class="legend"><span class="badge badge-O">O</span> בבירור</div>
+        <div class="legend"><span class="badge badge-N">N</span> לא זמין</div>
+      </div>
+    </aside>
+
+    <!-- ===== Main ===== -->
+    <main class="main">
+      <div id="breadcrumb" class="breadcrumb"></div>
+
+      <!-- Sub-assembly grid (world overview) -->
+      <section id="sa-grid" class="sa-grid"></section>
+
+      <!-- Sub-assembly detail -->
+      <section id="sa-detail" class="sa-detail" hidden>
+        <div class="diagram-pane">
+          <div class="diagram-toolbar">
+            <button class="tool-btn" id="zoom-out" title="הקטן">−</button>
+            <span id="zoom-level">100%</span>
+            <button class="tool-btn" id="zoom-in" title="הגדל">+</button>
+            <button class="tool-btn" id="zoom-reset" title="איפוס">⟲</button>
+          </div>
+          <div class="diagram-viewport" id="diagram-viewport">
+            <img id="diagram-img" alt="דיאגרמת פיצוץ" draggable="false" />
+          </div>
+          <div class="diagram-caption" id="diagram-caption"></div>
+        </div>
+
+        <div class="parts-pane">
+          <div class="parts-head">
+            <h2 id="sa-title"></h2>
+            <span id="sa-count" class="parts-count"></span>
+          </div>
+          <div class="parts-table-wrap">
+            <table class="parts-table">
+              <thead>
+                <tr>
+                  <th class="col-sn">מס׳</th>
+                  <th class="col-pn">מק״ט</th>
+                  <th class="col-name">תיאור</th>
+                  <th class="col-qty">כמות</th>
+                  <th class="col-av">זמינות</th>
+                  <th class="col-stock">יתרה במלאי</th>
+                  <th class="col-order">הזמן</th>
+                </tr>
+              </thead>
+              <tbody id="parts-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Parts ordering area -->
+      <section id="order-view" class="order-view" hidden>
+        <div class="order-head">
+          <h2>עגלת קניות</h2>
+          <div class="order-actions">
+            <button id="order-submit" class="ord-btn ord-primary">שדר הזמנה למערכת היבואן</button>
+            <button id="order-export" class="ord-btn">ייצוא ל-Excel</button>
+            <button id="order-print" class="ord-btn">הדפסה</button>
+            <button id="order-clear" class="ord-btn ord-danger">נקה הזמנה</button>
+          </div>
+        </div>
+        <div class="order-meta">
+          <label for="order-ref">מספר הזמנה מרכז שרות</label>
+          <input id="order-ref" type="text" maxlength="12" inputmode="latin" autocomplete="off"
+                 placeholder="עד 12 תווים (אותיות ומספרים)" />
+        </div>
+        <div class="order-table-wrap">
+          <table class="parts-table order-table">
+            <thead>
+              <tr>
+                <th class="col-pn">מק״ט</th>
+                <th class="col-name">תיאור</th>
+                <th>מכלול אב</th>
+                <th class="col-oqty">כמות להזמנה</th>
+                <th class="col-rm"></th>
+              </tr>
+            </thead>
+            <tbody id="order-body"></tbody>
+          </table>
+        </div>
+        <div id="order-empty" class="empty-state" hidden>ההזמנה ריקה. הוסף חלקים מתוך קטלוג החלפים בעזרת כפתור ➕.</div>
+        <div class="order-foot">
+          <span id="order-summary"></span>
+        </div>
+      </section>
+
+      <!-- Orders details area (placeholder — content TBD) -->
+      <section id="orders-view" class="orders-view" hidden>
+        <div class="order-head">
+          <h2>פרטים על הזמנות</h2>
+          <div class="view-toggle">
+            <button class="vt-btn" data-view="cards">כרטיסיות</button>
+            <button class="vt-btn" data-view="table">טבלה</button>
+          </div>
+        </div>
+        <div id="orders-list" class="orders-list"></div>
+        <div id="orders-empty" class="empty-state" hidden>לא שודרו הזמנות עדיין. שדר הזמנה מתוך עגלת הקניות.</div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ===== Doron AI ===== -->
+  <button id="doron-fab" class="doron-fab" title="שאל את דורון">
+    <span class="doron-avatar">ד</span>
+    <span class="doron-fab-text">שאל את דורון</span>
+  </button>
+
+  <div id="doron-panel" class="doron-panel" hidden>
+    <div class="doron-header">
+      <div class="doron-id">
+        <span class="doron-avatar lg">ד</span>
+        <div>
+          <div class="doron-name">דורון</div>
+          <div class="doron-role" id="doron-status">עוזר אישי לקטלוג</div>
+        </div>
+      </div>
+      <button id="doron-close" class="doron-close" title="סגור">✕</button>
+    </div>
+    <div id="doron-messages" class="doron-messages"></div>
+    <form id="doron-form" class="doron-input">
+      <input id="doron-text" type="text" placeholder="שאל את דורון על חלק או מכלול…" autocomplete="off" />
+      <button type="submit" id="doron-send" title="שלח">➤</button>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

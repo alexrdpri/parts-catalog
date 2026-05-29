@@ -1,0 +1,419 @@
+{
+  "order": 16,
+  "id": "electric",
+  "nameHe": "חשמל",
+  "nameEn": "Electric",
+  "subAssemblies": [
+    {
+      "id": 147,
+      "nameHe": "חיישני טיפול-אחרי ותושבות",
+      "nameEn": "Post processing sensors and brackets",
+      "diagram": "sub147.png",
+      "pages": "350-351",
+      "parts": [
+        { "sn": 1, "partNumber": "3602505-32F-C00/E", "nameEn": "High temperature sensor assembly", "nameHe": "מכלול חיישן טמפרטורה גבוהה", "qty": 4, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "3602549-19W/B", "nameEn": "High temperature resistant single line pipe clamp", "nameHe": "תפס צינור חד-קווי עמיד בטמפרטורה גבוהה", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "Q1840616", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "ברגי אוגן משושים גזע עבה (טיפוס תקני)", "qty": 12, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "3602545A60P/C", "nameEn": "Post processing sensor bracket assembly", "nameHe": "מכלול תושבת חיישן טיפול-אחרי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "3602549A60P/B", "nameEn": "Post processing sensor transition bracket", "nameHe": "תושבת מעבר חיישן טיפול-אחרי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "3602510-44F-C00/C", "nameEn": "Nitrogen Oxide Sensor Assy", "nameHe": "מכלול חיישן תחמוצת חנקן", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "Q68608", "nameEn": "Single tube clamp", "nameHe": "תפס צינור יחיד", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "Q1840820", "nameEn": "Hexagon flange bolt thick rod (standard)", "nameHe": "ברגי אוגן משושים גזע עבה (תקני)", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "3602566-60P/B", "nameEn": "Post processing sensor protective cover", "nameHe": "מכסה מגן לחיישן טיפול-אחרי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "3602535-44F-C00/B", "nameEn": "Exhaust pressure differential sensor assembly", "nameHe": "מכלול חיישן הפרש לחץ פליטה", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 148,
+      "nameHe": "מכלול לוגי של חיישן טמפרטורת אוויר",
+      "nameEn": "Logic assembly of atmospheric temperature sensor",
+      "diagram": "sub148.png",
+      "pages": "352-353",
+      "parts": [
+        { "sn": 1, "partNumber": "3602155-60D-C00/C", "nameEn": "Atmospheric temperature sensor assembly", "nameHe": "מכלול חיישן טמפרטורת אוויר", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 2, "partNumber": "3602520-2001/E", "nameEn": "Sensor, Temperature Bracket Assembly", "nameHe": "מכלול תושבת חיישן טמפרטורה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "CQ1501030", "nameEn": "Bolt", "nameHe": "בורג", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "Q40110", "nameEn": "Washer", "nameHe": "דסקית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "CQ34010", "nameEn": "Hexagon Nut", "nameHe": "אום משושה", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 149,
+      "nameHe": "מכלול לוגי של מצבר ופריטי קיבוע",
+      "nameEn": "Battery and Fixture Logic Assembly",
+      "diagram": "sub149.png",
+      "pages": "354-355",
+      "parts": [
+        { "sn": 1, "partNumber": "3703010-80S-C00/D", "nameEn": "Battery Assy", "nameHe": "מכלול מצבר", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3703160-2026/C", "nameEn": "Battery Platen Assembly", "nameHe": "מכלול לוח לחיצה למצבר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "Q40108", "nameEn": "Washer", "nameHe": "דסקית", "qty": 6, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "Q40308", "nameEn": "Spring Washer", "nameHe": "דסקית קפיצית", "qty": 6, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "Q1840616", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "ברגי אוגן משושים גזע עבה (טיפוס תקני)", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "3703163-40A/C", "nameEn": "Battery fastening thru-bolt", "nameHe": "בורג מעבר לקיבוע מצבר", "qty": 3, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "3703163-80S/A", "nameEn": "Battery lower baffle", "nameHe": "מחיצה תחתונה למצבר", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "CQ32606", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אומי אוגן משושים נועלים", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "3703164-92W/C", "nameEn": "Battery Partition", "nameHe": "מחיצת מצבר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "3703166-80S/B", "nameEn": "Battery fastening bolts", "nameHe": "ברגי קיבוע מצבר", "qty": 3, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 150,
+      "nameHe": "פנס משולב קדמי",
+      "nameEn": "Front combination Lamp",
+      "diagram": "sub150.png",
+      "pages": "356-357",
+      "parts": [
+        { "sn": 1, "partNumber": "3711020-2001-C00/B", "nameEn": "Front Right Combination Lamp Assy", "nameHe": "מכלול פנס משולב קדמי ימני", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3711015-2001-C00/B", "nameEn": "Front Left Combination Lamp Assy", "nameHe": "מכלול פנס משולב קדמי שמאלי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "CQ1460635B", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 8, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ1460620B", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 151,
+      "nameHe": "פנס משולב אחורי",
+      "nameEn": "Rear combination lamp",
+      "diagram": "sub151.png",
+      "pages": "358-359",
+      "parts": [
+        { "sn": 1, "partNumber": "3716020-2001-C00/B", "nameEn": "Right Rear Combination Lamp Assy", "nameHe": "מכלול פנס משולב אחורי ימני", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3716015-2001-C00/B", "nameEn": "Left combined tail light assembly", "nameHe": "מכלול פנס אחורי משולב שמאלי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "CQ32608", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אומי אוגן משושים נועלים", "qty": 4, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 152,
+      "nameHe": "מכלול לוגי של פנס רוחב קדמי",
+      "nameEn": "Front clearance lamp logic assembly",
+      "diagram": "sub152.png",
+      "pages": "360-361",
+      "parts": [
+        { "sn": 1, "partNumber": "3731015-2000-C00/E", "nameEn": "Left Clearance Lamp Assembly", "nameHe": "מכלול פנס רוחב שמאלי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "3731020-2000-C00/E", "nameEn": "Right Clearance Lamp Assembly", "nameHe": "מכלול פנס רוחב ימני", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 3, "partNumber": "Q2360630F6", "nameEn": "Cross recessed round head combination screw", "nameHe": "בורג משולב ראש עגול עם חריץ צלב", "qty": 4, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 153,
+      "nameHe": "פנס ערפל קדמי",
+      "nameEn": "Front fog lamp",
+      "diagram": "sub153.png",
+      "pages": "362-363",
+      "parts": [
+        { "sn": 1, "partNumber": "3732020-2001-C00/A", "nameEn": "Front Right Fog Lamp Assy", "nameHe": "מכלול פנס ערפל קדמי ימני", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3732015-2001-C00/A", "nameEn": "Left Front Fog Lamp Assembly", "nameHe": "מכלול פנס ערפל קדמי שמאלי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "CQ1460620B", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 6, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 154,
+      "nameHe": "מכלול לוגי של פנס סימון צד",
+      "nameEn": "Side marker lamp logic assembly",
+      "diagram": "sub154.png",
+      "pages": "364-365",
+      "parts": [
+        { "sn": 1, "partNumber": "3733010-1509-C00/D", "nameEn": "Side Sign Lamp Assy", "nameHe": "מכלול פנס סימון צד", "qty": 4, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "Q40104", "nameEn": "Washer", "nameHe": "דסקית", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "Q40304", "nameEn": "Spring Washer", "nameHe": "דסקית קפיצית", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ34004", "nameEn": "Hexagon Nut", "nameHe": "אום משושה", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "3733012-2000/C", "nameEn": "Side Mark Lamp Bracket", "nameHe": "תושבת פנס סימון צד", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "CQ1460620", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 4, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 155,
+      "nameHe": "מחוון פנייה צידי",
+      "nameEn": "Side turn signal",
+      "diagram": "sub155.png",
+      "pages": "366-367",
+      "parts": [
+        { "sn": 1, "partNumber": "3726015-2000-C00/F", "nameEn": "Left turn signal light", "nameHe": "מחוון פנייה שמאלי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 1, "partNumber": "3726020-2000-C00/F", "nameEn": "Right turn signal light", "nameHe": "מחוון פנייה ימני", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "CQ39605", "nameEn": "Hex Flange Nuts", "nameHe": "אומי אוגן משושים", "qty": 4, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 156,
+      "nameHe": "מכלול לוגי של פנס עבודה אחורי",
+      "nameEn": "Rear work light logic assembly",
+      "diagram": "sub156.png",
+      "pages": "368-369",
+      "parts": [
+        { "sn": 1, "partNumber": "3715010-2000-C00/D", "nameEn": "Rear Hand Lamp Assembly", "nameHe": "מכלול פנס עבודה אחורי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "CQ39608", "nameEn": "Hex Flange Nuts", "nameHe": "אומי אוגן משושים", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 157,
+      "nameHe": "מכלול לוגי של קופסת נתיכים בשלדה",
+      "nameEn": "Chassis fuse box logic assembly",
+      "diagram": "sub157.png",
+      "pages": "370-371",
+      "parts": [
+        { "sn": 1, "partNumber": "3722151-2262-C00/A", "nameEn": "Chassis Fusible Link Box Cover", "nameHe": "מכסה קופסת נתיכי שלדה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 1, "partNumber": "3722161-2000/E", "nameEn": "Chassis fuse box cover", "nameHe": "מכסה קופסת נתיכים בשלדה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3722150-2008-C00/A", "nameEn": "Chassis Fusible Link Box Assembly", "nameHe": "מכלול קופסת נתיכי שלדה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "Q2360520", "nameEn": "Cross Recessed Pan Head Screw", "nameHe": "בורג ראש שטוח עם חריץ צלב", "qty": 5, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "3722160-2000/G", "nameEn": "Chassis fuse box bracket assembly", "nameHe": "מכלול תושבת קופסת נתיכים בשלדה", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 158,
+      "nameHe": "מכלול לוגי של שקע חשמל לגרור עבור ABS",
+      "nameEn": "Trailer power socket logic assembly for ABS",
+      "diagram": "sub158.png",
+      "pages": "372-373",
+      "parts": [
+        { "sn": 1, "partNumber": "3730010-2197-C00/C", "nameEn": "Trailer main power socket assembly", "nameHe": "מכלול שקע חשמל ראשי לגרור", "qty": 1, "availability": "O", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "3730045-2197/A", "nameEn": "ABS spiral line socket", "nameHe": "שקע קו ספירלי ל-ABS", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 3, "partNumber": "3730030-2197/A", "nameEn": "ABS power spiral assembly", "nameHe": "מכלול ספירלת חשמל ל-ABS", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 3, "partNumber": "3724760-98T-C00/B", "nameEn": "Four core spiral cable connector socket assembly", "nameHe": "מכלול שקע מחבר כבל ספירלי ארבעה גידים", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ1460825", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "CQ39608", "nameEn": "Hex Flange Nuts", "nameHe": "אומי אוגן משושים", "qty": 4, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 159,
+      "nameHe": "מכלול מתג AMT",
+      "nameEn": "AMT switch assembly",
+      "diagram": "sub159.png",
+      "pages": "374-375",
+      "parts": [
+        { "sn": 1, "partNumber": "3779040-2000-C00/D", "nameEn": "AMT shift switch", "nameHe": "מתג הילוכים AMT", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" }
+      ]
+    },
+    {
+      "id": 160,
+      "nameHe": "מכלול לוגי של מודול ESC",
+      "nameEn": "ESC module logic assembly",
+      "diagram": "sub160.png",
+      "pages": "376-377",
+      "parts": [
+        { "sn": 1, "partNumber": "3605220A1051/D", "nameEn": "ESC module assembly", "nameHe": "מכלול מודול ESC", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 2, "partNumber": "CQ32608", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אומי אוגן משושים נועלים", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 161,
+      "nameHe": "מכלול מתג התנעה בלחיצה אחת",
+      "nameEn": "One click start switch assembly",
+      "diagram": "sub161.png",
+      "pages": "378-379",
+      "parts": [
+        { "sn": 1, "partNumber": "3778045-2100-C00/B", "nameEn": "One key start switch assembly", "nameHe": "מכלול מתג התנעה בלחיצה אחת", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 162,
+      "nameHe": "מתג פונקציות",
+      "nameEn": "Function switch",
+      "diagram": "sub162.png",
+      "pages": "380-381",
+      "parts": [
+        { "sn": 1, "partNumber": "3739510-2000-C00/E", "nameEn": "Sleeper area five link function switch assembly", "nameHe": "מכלול מתג פונקציות חמש-יחידתי לאזור התא", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3739530-2001-C00/D", "nameEn": "Two function switch assembly 2", "nameHe": "מכלול מתג שתי פונקציות 2", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 3, "partNumber": "3739525-2000-C00/D", "nameEn": "Two-Link Functiaon Switch Assembly 1", "nameHe": "מכלול מתג שתי פונקציות 1", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 4, "partNumber": "3739515-2001-C00/D", "nameEn": "Elevated box five link function switch assembly", "nameHe": "מכלול מתג פונקציות חמש-יחידתי לתא מוגבה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 5, "partNumber": "3739520-2008-C00/C", "nameEn": "Quadruple Switch Assembly Functiaon", "nameHe": "מכלול מתג פונקציות מרובע", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "3739505A2060-C00/B", "nameEn": "Five link function switch assembly", "nameHe": "מכלול מתג פונקציות חמש-יחידתי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "3739500A2262-C00/B", "nameEn": "Five link function switch assembly", "nameHe": "מכלול מתג פונקציות חמש-יחידתי", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 163,
+      "nameHe": "זמזם נסיעה לאחור",
+      "nameEn": "Reverse buzzer",
+      "diagram": "sub163.png",
+      "pages": "382-383",
+      "parts": [
+        { "sn": 1, "partNumber": "3729050-2000-C00/C", "nameEn": "Reversing Buzzer Assembly", "nameHe": "מכלול זמזם נסיעה לאחור", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "CQ1501430", "nameEn": "Hexagon Head Bolt", "nameHe": "בורג ראש משושה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "CQ32614", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אומי אוגן משושים נועלים", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 164,
+      "nameHe": "צרור חוטים בשלדה",
+      "nameEn": "Chassis wiring harness",
+      "diagram": "sub164.png",
+      "pages": "384-386",
+      "parts": [
+        { "sn": 2, "partNumber": "3703010-80S-C00/D", "nameEn": "Battery Assy", "nameHe": "מכלול מצבר", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "3724290-2035/B", "nameEn": "Left bumper wire harness assembly", "nameHe": "מכלול צרור חוטים לפגוש שמאלי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 8, "partNumber": "3708020-92W/C", "nameEn": "Large Power Relay Assembly", "nameHe": "מכלול ממסר הספק גבוה", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 9, "partNumber": "3711015-2001-C00/B", "nameEn": "Front Left Combination Lamp Assy", "nameHe": "מכלול פנס משולב קדמי שמאלי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "3711020-2001-C00/B", "nameEn": "Front Right Combination Lamp Assy", "nameHe": "מכלול פנס משולב קדמי ימני", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "3715010-2000-C00/D", "nameEn": "Rear Hand Lamp Assembly", "nameHe": "מכלול פנס עבודה אחורי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 14, "partNumber": "3720010-2000-C00/D", "nameEn": "Brake Lamp Switch Assembly", "nameHe": "מכלול מתג פנס בלם", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 15, "partNumber": "3721010-2000-C00/E", "nameEn": "High-pitched Horn Assembly", "nameHe": "מכלול צופר גובה צליל", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 16, "partNumber": "3721040-2026/B", "nameEn": "Air Horn Bracket Assembly", "nameHe": "מכלול תושבת צופר אוויר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 17, "partNumber": "3721115-1500/D", "nameEn": "Air Horn Assembly", "nameHe": "מכלול צופר אוויר", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 18, "partNumber": "3721211-2000/A", "nameEn": "Electric Horn Bracket", "nameHe": "תושבת צופר חשמלי", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 26, "partNumber": "3724255-2000/I", "nameEn": "Wiring harness assembly, bumper", "nameHe": "מכלול צרור חוטים לפגוש", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 27, "partNumber": "3724260-4120/C-J001", "nameEn": "Left chassis harness assembly", "nameHe": "מכלול צרור חוטים שלדה שמאלי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 29, "partNumber": "3724265-4120/B-J001", "nameEn": "Right Chassis Wire Harness Assembly", "nameHe": "מכלול צרור חוטים שלדה ימני", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 31, "partNumber": "3724270-2197/D", "nameEn": "Trailer Work Platform Wire Harness Assembly", "nameHe": "מכלול צרור חוטים לפלטפורמת עבודה של גרור", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 32, "partNumber": "3724345-85P/C", "nameEn": "Rear processing wire harness assembly", "nameHe": "מכלול צרור חוטים לטיפול-אחרי", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 34, "partNumber": "3729050-2000-C00/C", "nameEn": "Reversing Buzzer Assembly", "nameHe": "מכלול זמזם נסיעה לאחור", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 36, "partNumber": "3730010-2197-C00/B", "nameEn": "Trailer main power socket assembly", "nameHe": "מכלול שקע חשמל ראשי לגרור", "qty": 1, "availability": "O", "noteHe": "פריט מלאי חובה" },
+        { "sn": 37, "partNumber": "3730020-2197-C00/B", "nameEn": "Fifteen core spiral cable connection assembly", "nameHe": "מכלול חיבור כבל ספירלי חמישה-עשר גידים", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 38, "partNumber": "3730030-2197/A", "nameEn": "ABS power spiral assembly", "nameHe": "מכלול ספירלת חשמל ל-ABS", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 39, "partNumber": "3730035-2197-C00/B", "nameEn": "Trailer Emply Socket Assembly", "nameHe": "מכלול שקע ריק לגרור", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 40, "partNumber": "3730045-2197/A", "nameEn": "ABS spiral line socket", "nameHe": "שקע קו ספירלי ל-ABS", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 41, "partNumber": "3732015-2001-C00/A", "nameEn": "Left Front Fog Lamp Assembly", "nameHe": "מכלול פנס ערפל קדמי שמאלי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 42, "partNumber": "3732020-2001-C00/A", "nameEn": "Front Right Fog Lamp Assy", "nameHe": "מכלול פנס ערפל קדמי ימני", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 43, "partNumber": "3733010-1509-C00/D", "nameEn": "Side Sign Lamp Assy", "nameHe": "מכלול פנס סימון צד", "qty": 4, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 44, "partNumber": "3730025-2197/A", "nameEn": "Trailer socket wiring harness assembly for ABS", "nameHe": "מכלול צרור חוטים לשקע גרור עבור ABS", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 45, "partNumber": "3739720-2036/B", "nameEn": "ADR power switch assembly", "nameHe": "מכלול מתג חשמל ADR", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 47, "partNumber": "3724105A2026/H", "nameEn": "Inverter wiring harness assembly", "nameHe": "מכלול צרור חוטים למהפך", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 54, "partNumber": "3754010-2060/A", "nameEn": "Two solenoid valve bracket assembly", "nameHe": "מכלול תושבת שני שסתומים סולנואידיים", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 58, "partNumber": "3757050A2000-C00/B", "nameEn": "Hand Brake Warning Switch Assembly", "nameHe": "מכלול מתג אזהרת בלם יד", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" }
+      ]
+    },
+    {
+      "id": 165,
+      "nameHe": "מכלול צרור חוטים למתלה אחורי",
+      "nameEn": "Rear suspension wire harness assembly",
+      "diagram": "sub165.png",
+      "pages": "387-388",
+      "parts": [
+        { "sn": 1, "partNumber": "3724350-2183/A", "nameEn": "Rear Mounting Wire Harness Assembly", "nameHe": "מכלול צרור חוטים למתלה אחורי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3506426-52C/D", "nameEn": "Protective Ring", "nameHe": "טבעת מגן", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "Q1841435", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "ברגי אוגן משושים גזע עבה (טיפוס תקני)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ32614", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אומי אוגן משושים נועלים", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 166,
+      "nameHe": "מכלול לוגי של חוט זרם גבוה וחוט הארקה",
+      "nameEn": "High current wire and grounding wire logic assembly",
+      "diagram": "sub166.png",
+      "pages": "389-390",
+      "parts": [
+        { "sn": 1, "partNumber": "3724175-2174/A", "nameEn": "Power Wire Assy", "nameHe": "מכלול חוט חשמל", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "3724180-2026/C", "nameEn": "Wire Assembly-Connected Battery", "nameHe": "מכלול חוט - מחובר למצבר", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 3, "partNumber": "3724190E2174/A", "nameEn": "Power Wire Assy", "nameHe": "מכלול חוט חשמל", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "3724240-2091/A", "nameEn": "Bonding Strap Assembly-Engine To Battery Negative", "nameHe": "מכלול רצועת הארקה - מנוע אל שלילי המצבר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "3724245-728A/B", "nameEn": "Power cord assembly - air heater connected to preheating relay", "nameHe": "מכלול חוט חשמל - מחמם אוויר מחובר לממסר חימום מקדים", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 167,
+      "nameHe": "יחידת בקרת רכב",
+      "nameEn": "Vehicle control unit",
+      "diagram": "sub167.png",
+      "pages": "391-392",
+      "parts": [
+        { "sn": 1, "partNumber": "3601130-2000/E", "nameEn": "Internet Of Vehicies Fixing Bracket", "nameHe": "תושבת קיבוע לאינטרנט של הרכב", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "Q1840820F6", "nameEn": "Hexagon flange bolt thick rod (standard)", "nameHe": "ברגי אוגן משושים גזע עבה (תקני)", "qty": 5, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "3601135-2100/A", "nameEn": "Controller Bracket Assembly", "nameHe": "מכלול תושבת בקר", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "3610115-2100-C00/B", "nameEn": "Vehicle control unit assembly", "nameHe": "מכלול יחידת בקרת רכב", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 5, "partNumber": "Q1840630", "nameEn": "Hexagon Flange Bolt", "nameHe": "ברגי אוגן משושים", "qty": 4, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 168,
+      "nameHe": "מכלול חיישן זווית הגה",
+      "nameEn": "Steering wheel angle sensor assembly",
+      "diagram": "sub168.png",
+      "pages": "393-394",
+      "parts": [
+        { "sn": 1, "partNumber": "3605230A1050/C", "nameEn": "Steering wheel angle sensor assembly", "nameHe": "מכלול חיישן זווית הגה", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "Q2360310", "nameEn": "Cross recessed round head combination screw", "nameHe": "בורג משולב ראש עגול עם חריץ צלב", "qty": 3, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 169,
+      "nameHe": "מכלול מתז שמשה",
+      "nameEn": "Scrubber Assembly",
+      "diagram": "sub169.png",
+      "pages": "395-396",
+      "parts": [
+        { "sn": 1, "partNumber": "CQ39606", "nameEn": "Hex Flange Nuts", "nameHe": "אומי אוגן משושים", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "CQ40206", "nameEn": "Large washer grade A", "nameHe": "דסקית גדולה דרגה A", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "5207010BB90-C00/F", "nameEn": "Windshield Scrubber Assy", "nameHe": "מכלול מתז שמשה קדמית", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 4, "partNumber": "3724012-A01/C", "nameEn": "Cable tie type harness clip II", "nameHe": "תפס צרור חוטים מסוג אזיקון II", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "T67414646", "nameEn": "Plastic band", "nameHe": "רצועת פלסטיק", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "5207130-B90-C00/H", "nameEn": "Water pipe assembly for scrubber", "nameHe": "מכלול צינור מים למתז", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "5207311BB90/A", "nameEn": "Scrubber buffer sleeve", "nameHe": "שרוול בולם למתז", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "5207210BB90/B", "nameEn": "Scrubber bracket assembly", "nameHe": "מכלול תושבת מתז", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 170,
+      "nameHe": "מכלול חיישן גשם ואור שמש",
+      "nameEn": "Rain and sunlight sensor assembly",
+      "diagram": "sub170.png",
+      "pages": "397-398",
+      "parts": [
+        { "sn": 1, "partNumber": "3835010-72G-C00/D", "nameEn": "Rainfall and Sunshine Sensor Assembly", "nameHe": "מכלול חיישן כמות גשם ואור שמש", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3835012-72G/B", "nameEn": "Rain and sunlight sensor decorative cover", "nameHe": "מכסה קישוט לחיישן גשם ואור שמש", "qty": 1, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 171,
+      "nameHe": "צופר חשמלי",
+      "nameEn": "Electric horn",
+      "diagram": "sub171.png",
+      "pages": "399-400",
+      "parts": [
+        { "sn": 1, "partNumber": "3721010-2000-C00/E", "nameEn": "High-pitched Horn Assembly", "nameHe": "מכלול צופר גובה צליל", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "3721211-2000/A", "nameEn": "Electric Horn Bracket", "nameHe": "תושבת צופר חשמלי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "CQ34008", "nameEn": "Hexagon Nut", "nameHe": "אום משושה", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "Q1840820", "nameEn": "Hexagon flange bolt thick rod (standard)", "nameHe": "ברגי אוגן משושים גזע עבה (תקני)", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "Q1840825", "nameEn": "Hexagon flange bolt thick rod (standard)", "nameHe": "ברגי אוגן משושים גזע עבה (תקני)", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 172,
+      "nameHe": "מכלול יחידת בקרת בלם אלקטרוני",
+      "nameEn": "Electronic brake control unit assembly",
+      "diagram": "sub172.png",
+      "pages": "401-402",
+      "parts": [
+        { "sn": 1, "partNumber": "3605115A1051/D", "nameEn": "ABS Control Unit Assembly", "nameHe": "מכלול יחידת בקרת ABS", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 2, "partNumber": "Q2360616", "nameEn": "Cross recessed round head combination screw", "nameHe": "בורג משולב ראש עגול עם חריץ צלב", "qty": 4, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 173,
+      "nameHe": "מכלול יחידת בקרת מתלה אוויר אלקטרוני",
+      "nameEn": "Electronic control air suspension control unit assembly",
+      "diagram": "sub173.png",
+      "pages": "403-404",
+      "parts": [
+        { "sn": 1, "partNumber": "3614115-1051/C", "nameEn": "Electronic control air suspension control unit assembly", "nameHe": "מכלול יחידת בקרת מתלה אוויר אלקטרוני", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 2, "partNumber": "3614120-2001/A", "nameEn": "Air suspension control unit bracket assembly", "nameHe": "מכלול תושבת יחידת בקרת מתלה אוויר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "CQ39606", "nameEn": "Hex Flange Nuts", "nameHe": "אומי אוגן משושים", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "Q1840616", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "ברגי אוגן משושים גזע עבה (טיפוס תקני)", "qty": 3, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 174,
+      "nameHe": "מתג חשמל ראשי ADR בתא הנהג",
+      "nameEn": "Driver's cab ADR power main switch",
+      "diagram": "sub174.png",
+      "pages": "405-406",
+      "parts": [
+        { "sn": 1, "partNumber": "3739720-2036/B", "nameEn": "ADR power switch assembly", "nameHe": "מכלול מתג חשמל ADR", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3736011-2174/A", "nameEn": "Power Master Switch Bracket", "nameHe": "תושבת מתג חשמל ראשי", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 175,
+      "nameHe": "מכלול בקר חשמל ADR",
+      "nameEn": "ADR power controller assembly",
+      "diagram": "sub175.png",
+      "pages": "407-408",
+      "parts": [
+        { "sn": 1, "partNumber": "3736035-2036/B", "nameEn": "ADR power controller assembly", "nameHe": "מכלול בקר חשמל ADR", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "3736010-2036/B", "nameEn": "ADR outdoor control switch assembly", "nameHe": "מכלול מתג בקרה חיצוני ADR", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "Q1840855", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "ברגי אוגן משושים גזע עבה (טיפוס תקני)", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "Q1841435", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "ברגי אוגן משושים גזע עבה (טיפוס תקני)", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "CQ32608", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אומי אוגן משושים נועלים", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "CQ32614", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אומי אוגן משושים נועלים", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "3736012-2174/A", "nameEn": "ADR controller bracket", "nameHe": "תושבת בקר ADR", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    }
+  ]
+}

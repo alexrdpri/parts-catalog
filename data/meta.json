@@ -1,0 +1,31 @@
+{
+  "vehicle": {
+    "model": "CA4180P77K25E6",
+    "type": "4X2 flat head tractor",
+    "typeHe": "משאית גרר ראש שטוח 4X2",
+    "manufacturer": "China First Automobile Co., Ltd. (FAW Jiefang)",
+    "manufacturerHe": "יצרנית הרכב הראשונה של סין (FAW Jiefang / 解放)",
+    "engine": "CA6DM3-56E66",
+    "transmission": "ZF-12TX2661TD",
+    "catalogDate": "2025-09",
+    "sourcePages": 737
+  },
+  "availabilityLegend": {
+    "Y": {
+      "labelHe": "זמין",
+      "descHe": "החלק זמין לאספקה"
+    },
+    "N": {
+      "labelHe": "לא זמין",
+      "descHe": "החלק אינו זמין לאספקה"
+    },
+    "O": {
+      "labelHe": "בבירור",
+      "descHe": "זמינות החלק טעונה בירור מול היצרן"
+    }
+  },
+  "noteMap": {
+    "选储件/Select-have Parts": "פריט מלאי לבחירה",
+    "必储件/Must-have Parts": "פריט מלאי חובה"
+  }
+}

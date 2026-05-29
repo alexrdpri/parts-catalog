@@ -1,0 +1,232 @@
+{
+  "order": 18,
+  "id": "cab-mounting",
+  "nameHe": "תליית תא הנהג",
+  "nameEn": "Cab mounting",
+  "subAssemblies": [
+    {
+      "id": 208,
+      "nameHe": "מתקן תלייה קדמית של תא הנהג (1)",
+      "nameEn": "Cab front mounting device(1)",
+      "diagram": "sub208.png",
+      "pages": "477-478",
+      "parts": [
+        { "sn": 1, "partNumber": "5001010AJ90/A", "nameEn": "Front suspension assembly", "nameHe": "מכלול תלייה קדמית", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "Q1841435TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 4, "availability": "O", "noteHe": "" },
+        { "sn": 3, "partNumber": "Q1841230TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 4, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "Q1841250TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 4, "availability": "O", "noteHe": "" },
+        { "sn": 6, "partNumber": "5001026-1063/E", "nameEn": "Gasket For Fixing Front Suspension Shock Absorber", "nameHe": "אטם לקיבוע בולם זעזועים של תלייה קדמית", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "Q1841650TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 8, "partNumber": "5001025A2000-C00/F", "nameEn": "Front suspension air spring and shock absorber assembly", "nameHe": "מכלול קפיץ אוויר ובולם זעזועים של תלייה קדמית", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" }
+      ]
+    },
+    {
+      "id": 209,
+      "nameHe": "מתקן תלייה קדמית של תא הנהג (2)",
+      "nameEn": "Cab front mounting device(2)",
+      "diagram": "sub209.png",
+      "pages": "479-480",
+      "parts": [
+        { "sn": 1, "partNumber": "5001091-B90/A", "nameEn": "Front Suspension Upper Left Bracket", "nameHe": "תושבת עליונה שמאלית של תלייה קדמית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "5001092-B90/A", "nameEn": "Front Suspension Upper Right Bracket", "nameHe": "תושבת עליונה ימנית של תלייה קדמית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "5001036-B90-C00/D", "nameEn": "Front Articulated Cushion Assembly − Front Suspension", "nameHe": "מכלול כרית מפרקית קדמית − תלייה קדמית", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "5001105AB90/E", "nameEn": "Front Suspension Stabilizer Rod And Lower Swing Arm Assy", "nameHe": "מכלול מוט מייצב וזרוע נדנדה תחתונה של תלייה קדמית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "5001305-J90/A", "nameEn": "Front suspension rear hinged left upper bracket assembly", "nameHe": "מכלול תושבת עליונה שמאלית מפרקית אחורית של תלייה קדמית", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "Q18416115TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 8, "partNumber": "CQ39616F37K", "nameEn": "Hex Flange Nuts", "nameHe": "אום אוגן משושה", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 9, "partNumber": "5001046-D04-C00/B", "nameEn": "Rear Articulated Cushion Assembly − Front Suspension", "nameHe": "מכלול כרית מפרקית אחורית − תלייה קדמית", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "5001047-B90/B", "nameEn": "Rear Articulated Cushion Assembly − Front Suspension", "nameHe": "מכלול כרית מפרקית אחורית − תלייה קדמית", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "Q1841225T", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 8, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 210,
+      "nameHe": "מתקן תלייה אחורית של תא הנהג",
+      "nameEn": "Rear suspension device of the driver's cab",
+      "diagram": "sub210.png",
+      "pages": "481-482",
+      "parts": [
+        { "sn": 1, "partNumber": "5001425-B90/F", "nameEn": "Locking bolt bracket welding assembly", "nameHe": "מכלול ריתוך תושבת בורג נעילה", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "Q1841230", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 6, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "5001441-B45/C", "nameEn": "Lock Slanting Support", "nameHe": "תמיכה אלכסונית לנעילה", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "5001435-B90/F", "nameEn": "Hydraulic lock bolt and guide sleeve assembly", "nameHe": "מכלול בורג נעילה הידראולי ושרוול הכוונה", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 5, "partNumber": "Q1841025", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "CQ32714F37K", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אום נעילה אוגן ראש משושה", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "T18514130F37K", "nameEn": "Hexagon Flange Bolts Truncated Cone Pilot", "nameHe": "בורג אוגן משושה עם פילוט חרוט קטום", "qty": 2, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 211,
+      "nameHe": "מתקן תמיכה הידראולי של תא הנהג (1)",
+      "nameEn": "Cab hydraulic support device(1)",
+      "diagram": "sub211.png",
+      "pages": "483-484",
+      "parts": [
+        { "sn": 1, "partNumber": "5002020-2000-C00/H", "nameEn": "Cab Flip Hydraulic Cylinder Assembly", "nameHe": "מכלול בוכנה הידראולית להטיית תא הנהג", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "T18416120TF37K", "nameEn": "Hexagon Flange Bolts Truncated Cone Pilot", "nameHe": "בורג אוגן משושה עם פילוט חרוט קטום", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 3, "partNumber": "Q32918TF37K", "nameEn": "Type 1 Non-Metallic Insert Hex Lock Nuts", "nameHe": "אום נעילה משושה עם תוספת לא מתכתית סוג 1", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "5002671-2000/A", "nameEn": "Cushion block (fixed point under flip support)", "nameHe": "בלוק כרית (נקודת קיבוע מתחת לתמיכת ההטיה)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 5, "partNumber": "5002027-A01/B", "nameEn": "Soft cushion - hydraulic cylinder lower fixing point", "nameHe": "כרית רכה - נקודת קיבוע תחתונה של הבוכנה ההידראולית", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 6, "partNumber": "5002030-1063/A", "nameEn": "Hydraulic Cylinder Lower Bracket Assembly", "nameHe": "מכלול תושבת תחתונה של הבוכנה ההידראולית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "CQ32616F37K", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אום נעילה אוגן ראש משושה", "qty": 4, "availability": "O", "noteHe": "" },
+        { "sn": 8, "partNumber": "Q18416120TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 3, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 212,
+      "nameHe": "מתקן תמיכה הידראולי של תא הנהג (2)",
+      "nameEn": "Cab hydraulic support device(2)",
+      "diagram": "sub212.png",
+      "pages": "485-486",
+      "parts": [
+        { "sn": 1, "partNumber": "5002010-B45/E", "nameEn": "Hydraulic Cylinder Upper Bracket Assy", "nameHe": "מכלול תושבת עליונה של הבוכנה ההידראולית", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "Q1841230T", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 4, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 213,
+      "nameHe": "מתקן בקרת הטיה של תא הנהג",
+      "nameEn": "Driver's cab overturning control device",
+      "diagram": "sub213.png",
+      "pages": "487-489",
+      "parts": [
+        { "sn": 1, "partNumber": "5002060-2000-C00/J", "nameEn": "Driver's cab flipping electric hand pump assembly", "nameHe": "מכלול משאבה ידנית חשמלית להטיית תא הנהג", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "Q1840620F41", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "Q1840616F41", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "5002645-2183/A", "nameEn": "Bracket Assy", "nameHe": "מכלול תושבת", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "5002360-B90-C00/A", "nameEn": "Cab flipping operation handle and bracket assembly", "nameHe": "מכלול ידית הפעלה ותושבת להטיית תא הנהג", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "Q1840820F37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "5002642-2065/B", "nameEn": "Bracket", "nameHe": "תושבת", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "Q1841225F37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 8, "partNumber": "5002643-2065/C", "nameEn": "Bracket (mudguard bracket fixed B)", "nameHe": "תושבת (קיבוע תושבת מגן בוץ B)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 9, "partNumber": "5002415-2065-C00/C", "nameEn": "Oil pipe assembly (connecting manual pump push port and tee joint)", "nameHe": "מכלול צינור שמן (מחבר את פתח הדחיפה של המשאבה הידנית למחבר טי)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "5002425-2065-C00/D", "nameEn": "Oil pipe assembly (connecting manual pump oil port and straight connector)", "nameHe": "מכלול צינור שמן (מחבר את פתח השמן של המשאבה הידנית למחבר ישר)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 11, "partNumber": "5002646-2065/A", "nameEn": "Bracket (three-way positioning)", "nameHe": "תושבת (מיקום שלושה כיוונים)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 12, "partNumber": "5002157-2000/B", "nameEn": "Direct Tubing Joint Body", "nameHe": "גוף מחבר צינור ישר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "5002403-2065/B", "nameEn": "Three-way Tubing Joint Body", "nameHe": "גוף מחבר צינור שלושה כיוונים", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 14, "partNumber": "CQ35112F37K", "nameEn": "Hexagon Thin Nuts", "nameHe": "אום משושה דק", "qty": 3, "availability": "O", "noteHe": "" },
+        { "sn": 15, "partNumber": "5002651-2053/A", "nameEn": "Oil pipe fixing bracket", "nameHe": "תושבת קיבוע לצינור שמן", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 16, "partNumber": "Q1841430F37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 17, "partNumber": "CQ39614F37K", "nameEn": "Hex Flange Nuts", "nameHe": "אום אוגן משושה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 18, "partNumber": "5002410-2065-C00/C", "nameEn": "Oil pipe assembly (connecting hydraulic cylinder push port)", "nameHe": "מכלול צינור שמן (מחבר את פתח הדחיפה של הבוכנה ההידראולית)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 19, "partNumber": "5002420-2065-C00/C", "nameEn": "Oil pipe assembly (connecting hydraulic cylinder oil port)", "nameHe": "מכלול צינור שמן (מחבר את פתח השמן של הבוכנה ההידראולית)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 20, "partNumber": "5002644-2065/C", "nameEn": "Bracket (fixed under the rear suspension bracket)", "nameHe": "תושבת (מקובעת מתחת לתושבת התלייה האחורית)", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 22, "partNumber": "3724651-2063/C", "nameEn": "Wire harness bracket", "nameHe": "תושבת לצרור חוטים", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 23, "partNumber": "Q1840830F37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 24, "partNumber": "5002156-1063/B", "nameEn": "Three-way Tubing Joint Body", "nameHe": "גוף מחבר צינור שלושה כיוונים", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 26, "partNumber": "5004125-2036-C00/A", "nameEn": "Oil pipe assembly - Connect the left hydraulic lock to the tee joint", "nameHe": "מכלול צינור שמן - מחבר את נעילת ההידראוליקה השמאלית למחבר טי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 27, "partNumber": "5004130-2000-C00/A", "nameEn": "Oil pipe assembly - connect right hydraulic lock and tee joint", "nameHe": "מכלול צינור שמן - מחבר את נעילת ההידראוליקה הימנית ומחבר טי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 28, "partNumber": "5002460-2065-C00/C", "nameEn": "Oil pipe assembly (connecting two or three joints)", "nameHe": "מכלול צינור שמן (מחבר שניים או שלושה מחברים)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 29, "partNumber": "T67414646", "nameEn": "Plastic band", "nameHe": "רצועת פלסטיק", "qty": 5, "availability": "Y", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 214,
+      "nameHe": "מתג הטיה הידראולי של תא הנהג",
+      "nameEn": "Cab hydraulic flip switch",
+      "diagram": "sub214.png",
+      "pages": "490-491",
+      "parts": [
+        { "sn": 1, "partNumber": "5002645-2183/A", "nameEn": "Bracket Assy", "nameHe": "מכלול תושבת", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "Q1840620F41", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "5002366-B90-C00/A", "nameEn": "Driver's cab flip joystick bracket", "nameHe": "תושבת ג'ויסטיק הטיה של תא הנהג", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "Q1840616F41", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "5002365-B90-C00/A", "nameEn": "Control handle assembly for cab overturning", "nameHe": "מכלול ידית בקרה להטיית תא הנהג", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "T67414646", "nameEn": "Plastic band", "nameHe": "רצועת פלסטיק", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "5002367-B90/B", "nameEn": "Joystick cable bracket", "nameHe": "תושבת לכבל ג'ויסטיק", "qty": 1, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 215,
+      "nameHe": "מתקן תלייה קדמית של תא הנהג (חלק תחתון 1)",
+      "nameEn": "Front suspension device of the cab (lower part 1)",
+      "diagram": "sub215.png",
+      "pages": "492-493",
+      "parts": [
+        { "sn": 1, "partNumber": "5001161-2017/D", "nameEn": "Front suspension shock absorber lower bracket", "nameHe": "תושבת תחתונה לבולם זעזועים של תלייה קדמית", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "5001186-2000/A", "nameEn": "Bolt-Suspension", "nameHe": "בורג-תלייה", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "5001187-2000/A", "nameEn": "Bush", "nameHe": "תותב", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ39716", "nameEn": "Hex Flange Nuts", "nameHe": "אום אוגן משושה", "qty": 12, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "5001181-2017/D", "nameEn": "Front suspension rear hinged lower bracket", "nameHe": "תושבת תחתונה מפרקית אחורית של תלייה קדמית", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "5001186-1650/A", "nameEn": "Bolt-Suspension", "nameHe": "בורג-תלייה", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "Q1851695T", "nameEn": "Hexagon Flange Bolt", "nameHe": "בורג אוגן משושה", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 8, "partNumber": "Q18516115T", "nameEn": "Hexagon Flange Bolt", "nameHe": "בורג אוגן משושה", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "5001141A2035/C", "nameEn": "Front suspension left height valve fixing bracket", "nameHe": "תושבת קיבוע שמאלית לשסתום גובה של תלייה קדמית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "5001142A2035/C", "nameEn": "Front suspension right height valve fixing bracket", "nameHe": "תושבת קיבוע ימנית לשסתום גובה של תלייה קדמית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "Q1840825", "nameEn": "Hexagon flange bolt thick rod (standard)", "nameHe": "בורג אוגן משושה גזע עבה (תקני)", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 13, "partNumber": "CQ39608", "nameEn": "Hex Flange Nuts", "nameHe": "אום אוגן משושה", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 14, "partNumber": "5001075A2000-C00/C", "nameEn": "Height Adjustment Valve Assy", "nameHe": "מכלול שסתום כוונון גובה", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 15, "partNumber": "Q1840850F37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 4, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 216,
+      "nameHe": "מתקן תלייה קדמית של תא הנהג (חלק תחתון 2)",
+      "nameEn": "Front suspension device of the cab (lower part 2)",
+      "diagram": "sub216.png",
+      "pages": "494-495",
+      "parts": [
+        { "sn": 17, "partNumber": "Q18416140TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 4, "availability": "O", "noteHe": "" },
+        { "sn": 18, "partNumber": "CQ39616F37K", "nameEn": "Hex Flange Nuts", "nameHe": "אום אוגן משושה", "qty": 4, "availability": "O", "noteHe": "" },
+        { "sn": 19, "partNumber": "T1841490TF37K", "nameEn": "Hexagon Flange Bolts Truncated Cone Pilot", "nameHe": "בורג אוגן משושה עם פילוט חרוט קטום", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 20, "partNumber": "CQ39614F37K", "nameEn": "Hex Flange Nuts", "nameHe": "אום אוגן משושה", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 21, "partNumber": "CQ39608F37K", "nameEn": "Hex Flange Nuts", "nameHe": "אום אוגן משושה", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 22, "partNumber": "5001151A2000/F", "nameEn": "Air Pipe-Height Valve to Air Spring", "nameHe": "צינור אוויר-משסתום גובה לקפיץ אוויר", "qty": 2, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 217,
+      "nameHe": "מתקן תלייה אחורית של תא הנהג (חלק תחתון 1)",
+      "nameEn": "Rear suspension device of the cab (lower part 1)",
+      "diagram": "sub217.png",
+      "pages": "496-497",
+      "parts": [
+        { "sn": 1, "partNumber": "5001450A2197/C", "nameEn": "Rear suspension lower assembly assembly", "nameHe": "מכלול חלק תחתון של תלייה אחורית", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "Q1841450TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "CQ39614F37K", "nameEn": "Hex Flange Nuts", "nameHe": "אום אוגן משושה", "qty": 8, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 218,
+      "nameHe": "מתקן תלייה אחורית של תא הנהג (חלק תחתון 2)",
+      "nameEn": "Rear suspension device of the cab (lower part 2)",
+      "diagram": "sub218.png",
+      "pages": "498-499",
+      "parts": [
+        { "sn": 1, "partNumber": "5001315A2000-C00/F", "nameEn": "Rear suspension air spring and shock absorber assembly", "nameHe": "מכלול קפיץ אוויר ובולם זעזועים של תלייה אחורית", "qty": 2, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 2, "partNumber": "5001335CA01/C", "nameEn": "Fixed bracket assembly-Height regulating valve", "nameHe": "מכלול תושבת קיבוע-שסתום ויסות גובה", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "Q1841475TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "CQ39614F37K", "nameEn": "Hex Flange Nuts", "nameHe": "אום אוגן משושה", "qty": 6, "availability": "O", "noteHe": "" },
+        { "sn": 5, "partNumber": "Q18414100TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 4, "availability": "O", "noteHe": "" },
+        { "sn": 6, "partNumber": "5001307-1063/C", "nameEn": "Interior Sleeve − Hydraulic Lock Cushion", "nameHe": "שרוול פנימי − כרית נעילה הידראולית", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 7, "partNumber": "5001306-1063/D", "nameEn": "Hydraulic lock connection cushion", "nameHe": "כרית חיבור לנעילה הידראולית", "qty": 4, "availability": "Y", "noteHe": "פריט מלאי לבחירה" },
+        { "sn": 8, "partNumber": "5004055-1063-C00/E", "nameEn": "Cab Hydraulic Lock Assembly", "nameHe": "מכלול נעילה הידראולית של תא הנהג", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 8, "partNumber": "5004055-79H-C00/A", "nameEn": "Cab Hydraulic Lock Assembly", "nameHe": "מכלול נעילה הידראולית של תא הנהג", "qty": 1, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 10, "partNumber": "5001325A2000/G", "nameEn": "Air pipe assembly - connecting rear suspension height valve and air spring", "nameHe": "מכלול צינור אוויר - מחבר את שסתום הגובה של התלייה האחורית לקפיץ האוויר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "5001580-2308-C00/A", "nameEn": "Rear suspension height valve assembly", "nameHe": "מכלול שסתום גובה של תלייה אחורית", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 12, "partNumber": "Q1840880F37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 2, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 219,
+      "nameHe": "מתקן תלייה אחורית של תא הנהג (חלק תחתון 3)",
+      "nameEn": "Rear suspension device of the cab (lower part 3)",
+      "diagram": "sub219.png",
+      "pages": "500-501",
+      "parts": [
+        { "sn": 1, "partNumber": "5001281-2000/D", "nameEn": "Rear suspension lower bracket", "nameHe": "תושבת תחתונה של תלייה אחורית", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "5001286-2000/C", "nameEn": "Transition Bracket", "nameHe": "תושבת מעבר", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "5001297-2000/B", "nameEn": "Limit Sleeve-Rear Suspension", "nameHe": "שרוול הגבלה-תלייה אחורית", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "5001298-2000/A", "nameEn": "Limit Sleeve-Rear Suspension", "nameHe": "שרוול הגבלה-תלייה אחורית", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "5001299-2000/A", "nameEn": "Rear mount connecting sleeve", "nameHe": "שרוול חיבור לתלייה אחורית", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 5, "partNumber": "Q1841460TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 8, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "CQ39614F37K", "nameEn": "Hex Flange Nuts", "nameHe": "אום אוגן משושה", "qty": 8, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "Q1841280TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 3, "availability": "O", "noteHe": "" },
+        { "sn": 8, "partNumber": "CQ39612F37K", "nameEn": "Hex Flange Nuts", "nameHe": "אום אוגן משושה", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 9, "partNumber": "5001290-2000/B", "nameEn": "Rear Suspension Cross Member And Sleeve Assembly", "nameHe": "מכלול קורת רוחב ושרוול של תלייה אחורית", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "Q1841480TF37K", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג תקני)", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 11, "partNumber": "5001485-2197/A", "nameEn": "Rear suspension bracket assembly", "nameHe": "מכלול תושבת של תלייה אחורית", "qty": 2, "availability": "O", "noteHe": "" }
+      ]
+    }
+  ]
+}

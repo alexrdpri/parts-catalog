@@ -1,0 +1,53 @@
+{
+  "order": 5,
+  "id": "exhaust",
+  "nameHe": "פליטה",
+  "nameEn": "Exhaust part",
+  "subAssemblies": [
+    {
+      "id": 49,
+      "nameHe": "מערכת פליטה",
+      "nameEn": "Exhaust system",
+      "diagram": "sub49.png",
+      "pages": "122-123",
+      "parts": [
+        { "sn": 1, "partNumber": "1203071-2051/B", "nameEn": "Connecting pipe", "nameHe": "צינור מחבר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 2, "partNumber": "1203025-12T/B", "nameEn": "Gasket Assembly", "nameHe": "מכלול אטם", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "1203075-12T/C", "nameEn": "Snap ring assembly", "nameHe": "מכלול טבעת תפס", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 4, "partNumber": "1203515A4182/A", "nameEn": "Rear section assembly of intake pipe", "nameHe": "מכלול חלק אחורי של צינור יניקה", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 5, "partNumber": "CQ35008F41", "nameEn": "Hexagon Thin Nuts", "nameHe": "אומים משושים דקים", "qty": 6, "availability": "O", "noteHe": "" },
+        { "sn": 6, "partNumber": "1204028-4182/B", "nameEn": "Heat Insulation Cover-Rear Processer", "nameHe": "מכסה בידוד תרמי - מעבד אחורי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 7, "partNumber": "1203080-4182/A", "nameEn": "Tail pipe assembly - rear processer", "nameHe": "מכלול צינור זנב - מעבד אחורי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 8, "partNumber": "1203057-4182/B", "nameEn": "Bracket", "nameHe": "תושבת", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 9, "partNumber": "1204038-33N/A", "nameEn": "Upper Heat Insulation Cover-Rear Processer", "nameHe": "מכסה בידוד תרמי עליון - מעבד אחורי", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 10, "partNumber": "CQ1460820F37", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 6, "availability": "O", "noteHe": "" },
+        { "sn": 11, "partNumber": "1203075-1548/E", "nameEn": "Snap ring assembly", "nameHe": "מכלול טבעת תפס", "qty": 4, "availability": "Y", "noteHe": "" },
+        { "sn": 12, "partNumber": "1203056-4182/B", "nameEn": "Bracket", "nameHe": "תושבת", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 13, "partNumber": "1210010-4182-C00/B", "nameEn": "Rear Processer Assy", "nameHe": "מכלול מעבד אחורי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 14, "partNumber": "1203025-1548/D", "nameEn": "Gasket Assembly", "nameHe": "מכלול אטם", "qty": 3, "availability": "Y", "noteHe": "פריט מלאי חובה" },
+        { "sn": 15, "partNumber": "CQ1461025F37", "nameEn": "Assembling Bolt", "nameHe": "בורג הרכבה", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 16, "partNumber": "1203041-274/D", "nameEn": "Hoop-Muffler", "nameHe": "חבק - משתיק קול", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 17, "partNumber": "Q1841430", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 2, "availability": "Y", "noteHe": "" },
+        { "sn": 18, "partNumber": "1203033A2051/A", "nameEn": "Bracket-Air Intake Pipe", "nameHe": "תושבת - צינור יניקת אוויר", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 19, "partNumber": "1203030-18W-C00/D", "nameEn": "Composite corrugated pipe assembly", "nameHe": "מכלול צינור גלי מורכב", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 20, "partNumber": "Q1841040F37", "nameEn": "Hexagon flange bolt thick rod (standard type)", "nameHe": "בורג אוגן משושה גזע עבה (סוג סטנדרטי)", "qty": 2, "availability": "O", "noteHe": "" },
+        { "sn": 21, "partNumber": "CQ32610F37", "nameEn": "Hex Head Flange Lock Nuts", "nameHe": "אומי אוגן משושים נועלים", "qty": 2, "availability": "O", "noteHe": "" }
+      ]
+    },
+    {
+      "id": 50,
+      "nameHe": "מכלול מעבד אחורי (פוסט-פרוססור)",
+      "nameEn": "Post processor assembly",
+      "diagram": "sub50.png",
+      "pages": "124-125",
+      "parts": [
+        { "sn": 1, "partNumber": "1205010A74QS-C02/B", "nameEn": "Catalytic converter assembly", "nameHe": "מכלול ממיר קטליטי", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 2, "partNumber": "1208010A74QS-C02/A", "nameEn": "Select catalytic reduction post processor assembly", "nameHe": "מכלול מעבד אחורי להפחתה קטליטית סלקטיבית (SCR)", "qty": 1, "availability": "Y", "noteHe": "" },
+        { "sn": 3, "partNumber": "1208020A74QS-C02/B", "nameEn": "Mixer assembly", "nameHe": "מכלול מערבל", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 4, "partNumber": "1209010A74QS-C02/A", "nameEn": "Particle filter processor assembly", "nameHe": "מכלול מעבד מסנן חלקיקים", "qty": 1, "availability": "O", "noteHe": "" },
+        { "sn": 5, "partNumber": "1209025-74Q-C02/A", "nameEn": "DPF V-type clamp gasket assembly", "nameHe": "מכלול אטם חבק מסוג V ל-DPF", "qty": 3, "availability": "Y", "noteHe": "" },
+        { "sn": 6, "partNumber": "1209075-74Q-C02/B", "nameEn": "DPF V-type clamp assembly", "nameHe": "מכלול חבק מסוג V ל-DPF", "qty": 3, "availability": "O", "noteHe": "" }
+      ]
+    }
+  ]
+}
