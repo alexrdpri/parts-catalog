@@ -315,11 +315,47 @@ function renderDetail() {
       <td class="cell-order"><button class="add-btn" title="הוסף להזמנה">+</button></td>`;
     tr.onmouseenter = () => tr.classList.add('hl');
     tr.onmouseleave = () => tr.classList.remove('hl');
+    tr.onclick = () => selectCallout(p);
     const addBtn = tr.querySelector('.add-btn');
-    addBtn.onclick = () => addToOrder(p, w.nameHe, addBtn);
+    addBtn.onclick = (e) => { e.stopPropagation(); addToOrder(p, w.nameHe, addBtn); };
     body.appendChild(tr);
   }
+  hideCallout();  // fresh sub-assembly: clear any previous marker / selection
   loadStock(sa);
+}
+
+// Highlight a part: mark all rows sharing its S/N + draw a red marker on the diagram.
+function selectCallout(part) {
+  const body = $('#parts-body');
+  body.querySelectorAll('tr.sel').forEach((r) => r.classList.remove('sel'));
+  const sn = String(part.sn);
+  body.querySelectorAll(`tr[data-sn="${CSS.escape(sn)}"]`).forEach((r) => r.classList.add('sel'));
+  showCallout(sn);
+}
+
+function showCallout(sn) {
+  const marker = $('#callout-marker');
+  const w = getWorld(state.worldId);
+  const sa = w && getSA(w, state.saId);
+  const c = sa && sa.callouts && sa.callouts[String(sn)];
+  if (!c) { marker.hidden = true; return; }
+  // Slight padding so the ring sits AROUND the digit, not on top of it.
+  const pad = 0.012;
+  marker.style.left = ((c.x - pad) * 100) + '%';
+  marker.style.top = ((c.y - pad) * 100) + '%';
+  marker.style.width = ((c.w + pad * 2) * 100) + '%';
+  marker.style.height = ((c.h + pad * 2) * 100) + '%';
+  marker.hidden = false;
+  // Retrigger the pulse animation
+  marker.style.animation = 'none';
+  void marker.offsetWidth;
+  marker.style.animation = '';
+}
+
+function hideCallout() {
+  const marker = $('#callout-marker');
+  if (marker) marker.hidden = true;
+  document.querySelectorAll('#parts-body tr.sel').forEach((r) => r.classList.remove('sel'));
 }
 
 // Fetch live stock balances from Priority for the parts in this sub-assembly.
@@ -355,8 +391,8 @@ async function loadStock(sa) {
 // ============ Diagram zoom + pan ============
 const zoom = { scale: 1, x: 0, y: 0, dragging: false, sx: 0, sy: 0 };
 function applyZoom() {
-  const img = $('#diagram-img');
-  img.style.transform = `translate(${zoom.x}px, ${zoom.y}px) scale(${zoom.scale})`;
+  const stage = $('#diagram-stage');
+  stage.style.transform = `translate(${zoom.x}px, ${zoom.y}px) scale(${zoom.scale})`;
   $('#zoom-level').textContent = Math.round(zoom.scale * 100) + '%';
 }
 function resetZoom() { zoom.scale = 1; zoom.x = 0; zoom.y = 0; applyZoom(); }

@@ -393,12 +393,28 @@ input { font-family: inherit; }
   display: grid; place-items: center;
 }
 .diagram-viewport.grabbing { cursor: grabbing; }
-#diagram-img {
-  max-width: 100%; max-height: 100%;
+.diagram-stage {
+  position: relative; display: flex;
   transform-origin: center center;
   transition: transform .08s linear;
   user-select: none;
 }
+#diagram-img { display: block; max-width: 100%; max-height: 520px; user-select: none; }
+.callout-marker {
+  position: absolute; pointer-events: none;
+  border: 3px solid #e5534b; border-radius: 50%;
+  box-shadow: 0 0 0 2px rgba(229, 83, 75, .25), 0 0 12px rgba(229, 83, 75, .35);
+  animation: callout-pulse 1.2s ease-out 0s 2;
+}
+@keyframes callout-pulse {
+  0%   { transform: scale(0.6); opacity: 0.4; }
+  50%  { transform: scale(1.15); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+.cell-sn { cursor: pointer; transition: background .12s, color .12s; }
+.cell-sn:hover { background: var(--accent-soft); color: var(--accent-2); }
+.parts-table tbody tr.sel { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+.parts-table tbody tr.sel .cell-sn { background: var(--accent); color: #06222a; }
 .diagram-caption { padding: 10px 14px; font-size: 13px; color: var(--text-dim); border-top: 1px solid var(--line); background: var(--bg-2); }
 
 .parts-pane { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }

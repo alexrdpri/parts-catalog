@@ -109,7 +109,10 @@
             <button class="tool-btn" id="zoom-reset" title="איפוס">⟲</button>
           </div>
           <div class="diagram-viewport" id="diagram-viewport">
-            <img id="diagram-img" alt="דיאגרמת פיצוץ" draggable="false" />
+            <div class="diagram-stage" id="diagram-stage">
+              <img id="diagram-img" alt="דיאגרמת פיצוץ" draggable="false" />
+              <div id="callout-marker" class="callout-marker" hidden></div>
+            </div>
           </div>
           <div class="diagram-caption" id="diagram-caption"></div>
         </div>

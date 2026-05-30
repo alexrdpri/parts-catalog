@@ -15,6 +15,7 @@ const ROOT = path.join(__dirname, '..', '..');
 const DATA_DIR = path.join(ROOT, 'data');
 const FRONTEND_DIR = path.join(ROOT, 'frontend');
 const CATALOG_PATH = path.join(DATA_DIR, 'catalog.json');
+const CALLOUTS_PATH = path.join(DATA_DIR, 'callouts.json');
 
 const app = express();
 // Behind Render/Fly/etc. so req.ip & secure cookies use X-Forwarded-* correctly.
@@ -122,6 +123,12 @@ let catalog = null;
 function loadCatalog() {
   try {
     catalog = JSON.parse(fs.readFileSync(CATALOG_PATH, 'utf8'));
+    // Optionally enrich each sub-assembly with diagram callout coordinates.
+    let callouts = {};
+    try { callouts = JSON.parse(fs.readFileSync(CALLOUTS_PATH, 'utf8')); } catch {}
+    for (const w of catalog.worlds)
+      for (const sa of w.subAssemblies)
+        sa.callouts = callouts[sa.id] || {};
   } catch (err) {
     console.error('Failed to load catalog.json:', err.message);
     catalog = null;
