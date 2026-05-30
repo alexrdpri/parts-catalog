@@ -82,6 +82,20 @@ Save → Render redeploys automatically (~2 minutes).
 
 ---
 
+## 5. Keep the service always-on (free)
+
+Render Free puts the service to sleep after 15 min of inactivity (first request after sleep takes ~50s). To avoid this, set up a free uptime monitor that pings the app every 5 min:
+
+1. Sign up free at https://uptimerobot.com (no credit card).
+2. **Add New Monitor** → type: **HTTP(s)**.
+3. URL: `https://<name>.onrender.com/api/auth/config` (lightweight endpoint, doesn't require login).
+4. Monitoring interval: **5 minutes**.
+5. Save.
+
+That's it — the app will receive a request every 5 min, never sleep, and be always reachable. Independent of your laptop / Wi-Fi / sleep mode.
+
+---
+
 ## Pushing future updates
 
 Just commit and push to `main`:
