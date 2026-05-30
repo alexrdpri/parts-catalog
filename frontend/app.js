@@ -802,7 +802,10 @@ function initDoron() {
   const form = $('#doron-form');
   const text = $('#doron-text');
   const send = $('#doron-send');
-  const history = [];
+  // Conversation history persists across page reloads (localStorage).
+  const HISTORY_KEY = 'pc_doron_chat';
+  const HISTORY_CAP = 40; // last 40 messages = ~20 turns
+  const history = (() => { try { return JSON.parse(localStorage.getItem(HISTORY_KEY) || '[]'); } catch { return []; } })();
   let enabled = true;
 
   function addMsg(role, content) {
@@ -811,21 +814,42 @@ function initDoron() {
     messages.scrollTop = messages.scrollHeight;
     return m;
   }
+  function saveHistory() {
+    while (history.length > HISTORY_CAP) history.shift();
+    try { localStorage.setItem(HISTORY_KEY, JSON.stringify(history)); } catch {}
+  }
+  function showWelcome() {
+    addMsg('bot', 'שלום, אני דורון 👋 העוזר האישי שלך לקטלוג החלפים. אפשר לשאול אותי על חלק, מק״ט או מכלול — למשל: "איפה נמצא שרוול הצילינדר?"');
+  }
+  function clearConversation() {
+    if (history.length && !confirm('להתחיל שיחה חדשה? ההיסטוריה הקודמת תימחק.')) return;
+    history.length = 0;
+    try { localStorage.removeItem(HISTORY_KEY); } catch {}
+    messages.innerHTML = '';
+    showWelcome();
+    text.focus();
+  }
 
   fab.onclick = async () => {
     panel.hidden = false; fab.style.display = 'none';
     if (!messages.childElementCount) {
-      addMsg('bot', 'שלום, אני דורון 👋 העוזר האישי שלך לקטלוג החלפים. אפשר לשאול אותי על חלק, מק״ט או מכלול — למשל: "איפה נמצא שרוול הצילינדר?"');
+      if (history.length) {
+        // Replay prior conversation visually
+        for (const m of history) addMsg(m.role === 'user' ? 'user' : 'bot', m.content);
+      } else {
+        showWelcome();
+      }
       try {
         const s = await (await fetch('/api/doron/status')).json();
         enabled = s.enabled;
         $('#doron-status').textContent = enabled ? `עוזר אישי · ${s.model}` : 'לא פעיל — חסר מפתח API';
-        if (!enabled) addMsg('bot', 'שים לב: דורון עדיין לא הופעל. יש להגדיר ANTHROPIC_API_KEY בקובץ .env בשרת ולהפעיל אותו מחדש.');
+        if (!enabled && !history.length) addMsg('bot', 'שים לב: דורון עדיין לא הופעל. יש להגדיר ANTHROPIC_API_KEY בקובץ .env בשרת ולהפעיל אותו מחדש.');
       } catch {}
     }
     text.focus();
   };
   $('#doron-close').onclick = () => { panel.hidden = true; fab.style.display = ''; };
+  $('#doron-clear').onclick = clearConversation;
 
   form.onsubmit = async (e) => {
     e.preventDefault();
@@ -833,6 +857,7 @@ function initDoron() {
     if (!q) return;
     addMsg('user', q);
     history.push({ role: 'user', content: q });
+    saveHistory();
     text.value = '';
     send.disabled = true;
 
@@ -852,6 +877,7 @@ function initDoron() {
       } else {
         addMsg('bot', data.reply);
         history.push({ role: 'assistant', content: data.reply });
+        saveHistory();
       }
     } catch {
       typing.remove();

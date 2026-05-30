@@ -12,7 +12,9 @@ services:
     branch: main
     buildCommand: cd backend && npm install
     startCommand: cd backend && node src/server.js
-    healthCheckPath: /api/catalog
+    # /api/auth/config is the only endpoint outside the auth gate; safe for Render's
+    # unauthenticated health check (returns 200 + {"enabled":true}).
+    healthCheckPath: /api/auth/config
     envVars:
       - key: NODE_VERSION
         value: "22"

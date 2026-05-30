@@ -4,8 +4,12 @@ const path = require('path');
 const fs = require('fs');
 const express = require('express');
 
-// Load .env from the project root (one level above /backend)
-require('dotenv').config({ path: path.join(__dirname, '..', '..', '.env') });
+// Load .env from the project root (one level above /backend).
+// override:true so the .env file wins over shell-level vars that may be set to
+// empty strings by parent processes (e.g. Claude Code sets ANTHROPIC_API_KEY="").
+// In real deployments (Render etc.) there's no .env file, so platform-provided
+// env vars are still used as-is.
+require('dotenv').config({ path: path.join(__dirname, '..', '..', '.env'), override: true });
 
 const PORT = process.env.PORT || 3201;
 const MODEL = process.env.ANTHROPIC_MODEL || 'claude-sonnet-4-6';
@@ -136,8 +140,8 @@ function loadCatalog() {
 }
 loadCatalog();
 
-// Build a compact text summary of the catalog for Doron's context.
-function buildCatalogContext() {
+// Static catalog text (no live stock) for Doron's system prompt — built once.
+function buildStaticCatalogText() {
   if (!catalog) return 'הקטלוג אינו זמין כעת.';
   const lines = [];
   lines.push(
@@ -150,14 +154,26 @@ function buildCatalogContext() {
       lines.push(`## ${sa.id}. ${sa.nameHe} — ${sa.nameEn} (עמ' ${sa.pages})`);
       for (const p of sa.parts) {
         lines.push(
-          `  - מק"ט ${p.partNumber} | ${p.nameHe} (${p.nameEn}) | כמות ${p.qty} | זמינות ${p.availability}`
+          `  - מק"ט ${p.partNumber} | ${p.nameHe} (${p.nameEn}) | כמות במכלול ${p.qty} | זמינות ${p.availability}`
         );
       }
     }
   }
   return lines.join('\n');
 }
-let catalogContext = buildCatalogContext();
+let STATIC_CATALOG_TEXT = buildStaticCatalogText();
+
+// Live stock text built per chat from stockCache (kept separate so the catalog
+// block above stays prompt-cacheable even when stock changes).
+function buildStockText() {
+  if (stockCache.size === 0) {
+    return 'מלאי בפועל לכל מק"ט (Priority): טרם נטען. אם השרת רק עלה, ייתכן שהמשיכה מ-Priority עדיין בעיבוד — נסה שוב בעוד דקה.';
+  }
+  const entries = [...stockCache.entries()].sort((a, b) => (a[0] < b[0] ? -1 : 1));
+  const lines = ['מלאי בפועל לכל מק"ט (מתוך מערכת ה-ERP - Priority):'];
+  for (const [pn, e] of entries) lines.push(`  ${pn}: ${e.balance}`);
+  return lines.join('\n');
+}
 
 // ---- API: catalog ----------------------------------------------------------
 app.get('/api/catalog', (_req, res) => {
@@ -197,7 +213,19 @@ const DORON_SYSTEM = `אתה "דורון" — עוזר אישי חכם בקטל�
 תפקידך לעזור לטכנאים ולמשתמשים למצוא חלקים, להבין מכלולים, ולהסביר על הרכב.
 ענה תמיד בעברית, בקצרה ולעניין. כשמתאים, ציין מק"ט מדויק, שם החלק, והמכלול שבו הוא נמצא.
 אם המידע אינו בקטלוג שברשותך, אמור זאת בכנות ואל תמציא מק"טים.
-להלן נתוני הקטלוג הזמינים לך:
+
+**שני מקורות נתונים נפרדים מסופקים לך בהמשך בבלוקים מובחנים:**
+
+בלוק A — "=== קטלוג סטטי ===" : מבנה הרכב הקבוע. שדה "כמות במכלול" כאן = כמות הנדרשת לרכב (מפרט הנדסי, לא מלאי). שדה "זמינות Y/O/N" = סטטוס זמינות כללי (Y=זמין, O=בבירור, N=לא זמין).
+
+בלוק B — "=== מלאי בפועל ===" : היתרה האמיתית במחסני היבואן מ-ERP Priority, בפורמט "מק"ט: מספר".
+
+**חוקי תשובה למלאי — חובה לעקוב:**
+- כל שאלה הכוללת אחת מהמילים: "מלאי", "יתרה", "כמה יחידות", "כמה יש", "כמה נשארו", "במחסן", "זמינות במלאי", "stock", "balance" — חובה לחפש כל מק"ט בבלוק B ולענות את המספר המופיע אחרי הנקודתיים.
+- **אסור** להחזיר את "כמה במכלול" מבלוק A כתשובה לשאלת מלאי. השדה הזה הוא מפרט הנדסי, לא מלאי.
+- אם נשאלת על מספר מק"טים במלאי — ענה לכל אחד בנפרד עם המספר מבלוק B.
+- אם מק"ט לא מופיע בבלוק B — אמור "אין נתון מלאי זמין למק"ט הזה כרגע".
+- בתשובת מלאי, פתח ב-"מלאי בפועל:" ואז ציין את המספר. אל תוסיף עמודות מ-בלוק A אלא אם המשתמש ביקש.
 `;
 
 app.get('/api/doron/status', (_req, res) => {
@@ -235,8 +263,14 @@ app.post('/api/doron/chat', async (req, res) => {
       max_tokens: 1024,
       system: [
         { type: 'text', text: DORON_SYSTEM },
-        // Cache the (large, stable) catalog context across requests.
-        { type: 'text', text: catalogContext, cache_control: { type: 'ephemeral' } },
+        // Stable catalog structure — cached across requests (changes only on restart).
+        {
+          type: 'text',
+          text: '=== קטלוג סטטי ===\n' + STATIC_CATALOG_TEXT,
+          cache_control: { type: 'ephemeral' },
+        },
+        // Live stock from Priority — not cached (refreshes via /api/stock/clear).
+        { type: 'text', text: '=== מלאי בפועל ===\n' + buildStockText() },
       ],
       messages: safeMessages,
     });
@@ -292,6 +326,46 @@ async function fetchBalances(partNumbers) {
     return out;
   } finally {
     clearTimeout(timer);
+  }
+}
+
+// Prewarm stockCache for every part in the catalog so Doron can answer
+// "how many in stock?" without waiting for the user to open each assembly.
+// Fire-and-forget: failures are logged but don't block startup.
+let prewarmInFlight = false;
+async function prewarmStock() {
+  if (!catalog || !priorityConfigured() || prewarmInFlight) return;
+  prewarmInFlight = true;
+  try {
+    const all = new Set();
+    for (const w of catalog.worlds)
+      for (const sa of w.subAssemblies)
+        for (const p of sa.parts)
+          if (p.partNumber) all.add(String(p.partNumber));
+    const list = [...all];
+    // 25 parts per batch keeps the OData $filter URL well under 2KB (IIS/Priority
+    // limit). 80 was hitting HTTP 404 on prewarm because part numbers like
+    // "1004011-56F_A" produce ~35-char clauses, so 80*35 + base ≈ 2.9KB.
+    const BATCH = 25;
+    const now = Date.now();
+    let ok = 0, fail = 0;
+    for (let i = 0; i < list.length; i += BATCH) {
+      const chunk = list.slice(i, i + BATCH);
+      try {
+        const found = await fetchBalances(chunk);
+        for (const pn of chunk) {
+          const bal = found.has(pn) ? found.get(pn) : 0;
+          stockCache.set(pn, { balance: bal, ts: now });
+        }
+        ok += chunk.length;
+      } catch (err) {
+        fail += chunk.length;
+        console.error('prewarmStock batch failed:', err && err.message ? err.message : err);
+      }
+    }
+    console.log(`prewarmStock: cached ${ok} parts (${fail} failed) out of ${list.length}`);
+  } finally {
+    prewarmInFlight = false;
   }
 }
 
@@ -406,6 +480,8 @@ app.post('/api/order/submit', async (req, res) => {
 // ---- Sync: clear stock cache + refresh order statuses -----------------------
 app.post('/api/stock/clear', (_req, res) => {
   stockCache.clear();
+  // Re-prewarm in the background so Doron's next answer reflects the refresh.
+  prewarmStock().catch((e) => console.error('prewarm after clear failed:', e && e.message));
   res.json({ ok: true });
 });
 
@@ -527,4 +603,7 @@ app.listen(PORT, () => {
   console.log(`Doron AI: ${API_KEY ? 'enabled' : 'DISABLED (set ANTHROPIC_API_KEY in .env)'}`);
   console.log(`Priority stock: ${priorityConfigured() ? 'enabled' : 'DISABLED (set PRIORITY_* in .env)'}`);
   console.log(`App login: ${AUTH_ENABLED ? `ENFORCED (user "${APP_USERNAME}")` : 'OPEN (set APP_USERNAME + APP_PASSWORD_HASH + SESSION_SECRET)'}`);
+  // Kick off stock prewarm so Doron can answer balance questions for any part
+  // without first opening the assembly. Fire-and-forget — errors are logged.
+  prewarmStock().catch((e) => console.error('prewarmStock failed:', e && e.message));
 });
